@@ -1,0 +1,4 @@
+# The Wheelbarrows
+Use Node 20 or newer, npm, Bash, FFmpeg, Python 3 and a WebGL2-capable Chromium runtime. Run `npm install` then `npm run studio` to edit or `npm run render` in a fresh output directory. Remotion may fetch its browser. The master copies the rendered video stream and processes audio only. The supplied WAV tracks, caption cues, voice envelope and 615-frame composition are synchronized at 30 fps.
+
+Acting.ts controls pose curves. Art.tsx paints the articulated character drawings onto separate curved head and body meshes. Lens.tsx uses the camera depth buffer for selective focus and line work. Gatehouse.tsx controls the camera, hand anchors, blocking and cuts. World.tsx and Workshop.tsx build the sets. Props.tsx contains the cart, sand and tools. Dimensions, light powers and rig values are authored calibration choices.

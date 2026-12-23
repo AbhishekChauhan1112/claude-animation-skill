@@ -1,0 +1,86 @@
+{
+  "original": {
+    "id": "VKsamN3Fk4U",
+    "token_index": "111",
+    "token": "wow,",
+    "start": "29.94",
+    "end": "29.94",
+    "reason": "invalid duration"
+  },
+  "clip_start": 27.94,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " at",
+      "start": 27.94,
+      "end": 28.06,
+      "probability": 0.38325291872024536
+    },
+    {
+      "word": " the",
+      "start": 28.06,
+      "end": 28.12,
+      "probability": 0.9673206806182861
+    },
+    {
+      "word": " counter",
+      "start": 28.12,
+      "end": 28.4,
+      "probability": 0.9810811877250671
+    },
+    {
+      "word": " smiles",
+      "start": 28.4,
+      "end": 28.84,
+      "probability": 0.9384385347366333
+    },
+    {
+      "word": " and",
+      "start": 28.84,
+      "end": 29.14,
+      "probability": 0.9665651321411133
+    },
+    {
+      "word": " says,",
+      "start": 29.14,
+      "end": 29.36,
+      "probability": 0.9906128644943237
+    },
+    {
+      "word": " wow,",
+      "start": 29.82,
+      "end": 29.94,
+      "probability": 0.07276603579521179
+    },
+    {
+      "word": " congratulations,",
+      "start": 30.32,
+      "end": 30.92,
+      "probability": 0.9783810973167419
+    },
+    {
+      "word": " just",
+      "start": 31.46,
+      "end": 31.52,
+      "probability": 0.9829739332199097
+    },
+    {
+      "word": " wait",
+      "start": 31.52,
+      "end": 31.7,
+      "probability": 0.997342050075531
+    },
+    {
+      "word": " right",
+      "start": 31.7,
+      "end": 31.92,
+      "probability": 0.8761406540870667
+    },
+    {
+      "word": "-",
+      "start": 31.92,
+      "end": 31.92,
+      "probability": 0.06354860216379166
+    }
+  ]
+}

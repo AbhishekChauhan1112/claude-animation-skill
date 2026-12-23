@@ -1,0 +1,1007 @@
+{
+  "id": "hdhggSABEws",
+  "verified_verbatim": false,
+  "words": [
+    {
+      "word": " A",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.6161606907844543,
+      "source": "small.en original"
+    },
+    {
+      "word": " scientist",
+      "start": 0.2,
+      "end": 0.58,
+      "probability": 0.9706596732139587,
+      "source": "small.en original"
+    },
+    {
+      "word": " dropped",
+      "start": 0.58,
+      "end": 0.94,
+      "probability": 0.9905507564544678,
+      "source": "small.en original"
+    },
+    {
+      "word": " people",
+      "start": 0.94,
+      "end": 1.28,
+      "probability": 0.9922792911529541,
+      "source": "small.en original"
+    },
+    {
+      "word": " off",
+      "start": 1.28,
+      "end": 1.46,
+      "probability": 0.9817416071891785,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 1.46,
+      "end": 1.62,
+      "probability": 0.921543538570404,
+      "source": "small.en original"
+    },
+    {
+      "word": " tower",
+      "start": 1.62,
+      "end": 1.94,
+      "probability": 0.9938876032829285,
+      "source": "small.en original"
+    },
+    {
+      "word": " just",
+      "start": 1.94,
+      "end": 2.28,
+      "probability": 0.8181805610656738,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 2.28,
+      "end": 2.48,
+      "probability": 0.9977923631668091,
+      "source": "small.en original"
+    },
+    {
+      "word": " find",
+      "start": 2.48,
+      "end": 2.64,
+      "probability": 0.9929724931716919,
+      "source": "small.en original"
+    },
+    {
+      "word": " out",
+      "start": 2.64,
+      "end": 2.82,
+      "probability": 0.9933816194534302,
+      "source": "small.en original"
+    },
+    {
+      "word": " what",
+      "start": 2.82,
+      "end": 3.08,
+      "probability": 0.9888772368431091,
+      "source": "small.en original"
+    },
+    {
+      "word": " happens",
+      "start": 3.08,
+      "end": 3.38,
+      "probability": 0.9838622212409973,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 3.38,
+      "end": 3.62,
+      "probability": 0.9927417039871216,
+      "source": "small.en original"
+    },
+    {
+      "word": " time",
+      "start": 3.62,
+      "end": 3.96,
+      "probability": 0.985270082950592,
+      "source": "small.en original"
+    },
+    {
+      "word": " right",
+      "start": 3.96,
+      "end": 4.32,
+      "probability": 0.9387477040290833,
+      "source": "small.en original"
+    },
+    {
+      "word": " before",
+      "start": 4.32,
+      "end": 4.66,
+      "probability": 0.9984459280967712,
+      "source": "small.en original"
+    },
+    {
+      "word": " you",
+      "start": 4.66,
+      "end": 4.86,
+      "probability": 0.9970346689224243,
+      "source": "small.en original"
+    },
+    {
+      "word": " die.",
+      "start": 4.86,
+      "end": 5.14,
+      "probability": 0.9977966547012329,
+      "source": "small.en original"
+    },
+    {
+      "word": " Apparently,",
+      "start": 5.36,
+      "end": 5.76,
+      "probability": 0.9679756760597229,
+      "source": "small multilingual, full track"
+    },
+    {
+      "word": " when",
+      "start": 6.14,
+      "end": 6.22,
+      "probability": 0.9891208410263062,
+      "source": "small.en original"
+    },
+    {
+      "word": " you're",
+      "start": 6.22,
+      "end": 6.42,
+      "probability": 0.9621180593967438,
+      "source": "small.en original"
+    },
+    {
+      "word": " terrified,",
+      "start": 6.42,
+      "end": 6.94,
+      "probability": 0.9948809146881104,
+      "source": "small.en original"
+    },
+    {
+      "word": " your",
+      "start": 7.24,
+      "end": 7.32,
+      "probability": 0.9708214402198792,
+      "source": "small.en original"
+    },
+    {
+      "word": " brain",
+      "start": 7.32,
+      "end": 7.6,
+      "probability": 0.992602527141571,
+      "source": "small.en original"
+    },
+    {
+      "word": " speeds",
+      "start": 7.6,
+      "end": 7.92,
+      "probability": 0.996532678604126,
+      "source": "small.en original"
+    },
+    {
+      "word": " up",
+      "start": 7.92,
+      "end": 8.12,
+      "probability": 0.9933903217315674,
+      "source": "small.en original"
+    },
+    {
+      "word": " so",
+      "start": 8.12,
+      "end": 8.48,
+      "probability": 0.9829750657081604,
+      "source": "small.en original"
+    },
+    {
+      "word": " much",
+      "start": 8.48,
+      "end": 8.76,
+      "probability": 0.9987896084785461,
+      "source": "small.en original"
+    },
+    {
+      "word": " that",
+      "start": 8.76,
+      "end": 9.0,
+      "probability": 0.9572483897209167,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 9.0,
+      "end": 9.14,
+      "probability": 0.989270806312561,
+      "source": "small.en original"
+    },
+    {
+      "word": " whole",
+      "start": 9.14,
+      "end": 9.48,
+      "probability": 0.9961872696876526,
+      "source": "small.en original"
+    },
+    {
+      "word": " world",
+      "start": 9.48,
+      "end": 9.88,
+      "probability": 0.9981163740158081,
+      "source": "small.en original"
+    },
+    {
+      "word": " slows",
+      "start": 9.88,
+      "end": 10.22,
+      "probability": 0.99781334400177,
+      "source": "small.en original"
+    },
+    {
+      "word": " down.",
+      "start": 10.22,
+      "end": 10.66,
+      "probability": 0.997697651386261,
+      "source": "small.en original"
+    },
+    {
+      "word": " People",
+      "start": 10.9,
+      "end": 11.1,
+      "probability": 0.9957049489021301,
+      "source": "small.en original"
+    },
+    {
+      "word": " who",
+      "start": 11.1,
+      "end": 11.26,
+      "probability": 0.9968677163124084,
+      "source": "small.en original"
+    },
+    {
+      "word": " survive",
+      "start": 11.26,
+      "end": 11.6,
+      "probability": 0.8641459941864014,
+      "source": "small.en original"
+    },
+    {
+      "word": " crashes",
+      "start": 11.6,
+      "end": 12.08,
+      "probability": 0.9959141612052917,
+      "source": "small.en original"
+    },
+    {
+      "word": " swear",
+      "start": 12.08,
+      "end": 12.5,
+      "probability": 0.9707194566726685,
+      "source": "small.en original"
+    },
+    {
+      "word": " everything",
+      "start": 12.5,
+      "end": 13.0,
+      "probability": 0.9239259958267212,
+      "source": "small.en original"
+    },
+    {
+      "word": " went",
+      "start": 13.0,
+      "end": 13.36,
+      "probability": 0.9937664270401001,
+      "source": "small.en original"
+    },
+    {
+      "word": " into",
+      "start": 13.36,
+      "end": 13.56,
+      "probability": 0.9799219369888306,
+      "source": "small.en original"
+    },
+    {
+      "word": " slow",
+      "start": 13.56,
+      "end": 13.84,
+      "probability": 0.9980632662773132,
+      "source": "small.en original"
+    },
+    {
+      "word": " motion.",
+      "start": 13.84,
+      "end": 14.18,
+      "probability": 0.9467625617980957,
+      "source": "small.en original"
+    },
+    {
+      "word": " So",
+      "start": 14.48,
+      "end": 14.68,
+      "probability": 0.9883589744567871,
+      "source": "small.en original"
+    },
+    {
+      "word": " before",
+      "start": 14.68,
+      "end": 15.06,
+      "probability": 0.47209787368774414,
+      "source": "small.en original"
+    },
+    {
+      "word": " they",
+      "start": 15.06,
+      "end": 15.26,
+      "probability": 0.9963488578796387,
+      "source": "small.en original"
+    },
+    {
+      "word": " fell,",
+      "start": 15.26,
+      "end": 15.56,
+      "probability": 0.990328848361969,
+      "source": "small.en original"
+    },
+    {
+      "word": " he",
+      "start": 15.82,
+      "end": 15.9,
+      "probability": 0.9894121289253235,
+      "source": "small.en original"
+    },
+    {
+      "word": " strapped",
+      "start": 15.9,
+      "end": 16.18,
+      "probability": 0.9802005290985107,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 16.18,
+      "end": 16.36,
+      "probability": 0.9953258037567139,
+      "source": "small.en original"
+    },
+    {
+      "word": " little",
+      "start": 16.36,
+      "end": 16.5,
+      "probability": 0.9914283156394958,
+      "source": "small.en original"
+    },
+    {
+      "word": " screen",
+      "start": 16.5,
+      "end": 16.86,
+      "probability": 0.9971862435340881,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 16.86,
+      "end": 17.08,
+      "probability": 0.9952812790870667,
+      "source": "small.en original"
+    },
+    {
+      "word": " each",
+      "start": 17.08,
+      "end": 17.32,
+      "probability": 0.9974513649940491,
+      "source": "small.en original"
+    },
+    {
+      "word": " of",
+      "start": 17.32,
+      "end": 17.46,
+      "probability": 0.9948886036872864,
+      "source": "small.en original"
+    },
+    {
+      "word": " their",
+      "start": 17.46,
+      "end": 17.64,
+      "probability": 0.9833974242210388,
+      "source": "small.en original"
+    },
+    {
+      "word": " wrists",
+      "start": 17.64,
+      "end": 17.94,
+      "probability": 0.9764625430107117,
+      "source": "small.en original"
+    },
+    {
+      "word": " that",
+      "start": 17.94,
+      "end": 18.22,
+      "probability": 0.9763604998588562,
+      "source": "small.en original"
+    },
+    {
+      "word": " flashed",
+      "start": 18.22,
+      "end": 18.54,
+      "probability": 0.9702624678611755,
+      "source": "small.en original"
+    },
+    {
+      "word": " numbers",
+      "start": 18.54,
+      "end": 18.92,
+      "probability": 0.9978442192077637,
+      "source": "small.en original"
+    },
+    {
+      "word": " way",
+      "start": 18.92,
+      "end": 19.28,
+      "probability": 0.9707223773002625,
+      "source": "small.en original"
+    },
+    {
+      "word": " too",
+      "start": 19.28,
+      "end": 19.52,
+      "probability": 0.9764704704284668,
+      "source": "small.en original"
+    },
+    {
+      "word": " fast",
+      "start": 19.52,
+      "end": 19.76,
+      "probability": 0.9986911416053772,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 19.76,
+      "end": 19.96,
+      "probability": 0.9979264736175537,
+      "source": "small.en original"
+    },
+    {
+      "word": " read.",
+      "start": 19.96,
+      "end": 20.2,
+      "probability": 0.9991794228553772,
+      "source": "small.en original"
+    },
+    {
+      "word": " If",
+      "start": 20.38,
+      "end": 20.54,
+      "probability": 0.9935324192047119,
+      "source": "small.en original"
+    },
+    {
+      "word": " time",
+      "start": 20.54,
+      "end": 20.76,
+      "probability": 0.9978984594345093,
+      "source": "small.en original"
+    },
+    {
+      "word": " really",
+      "start": 20.76,
+      "end": 21.18,
+      "probability": 0.9855241179466248,
+      "source": "small.en original"
+    },
+    {
+      "word": " slowed",
+      "start": 21.18,
+      "end": 21.52,
+      "probability": 0.9941316246986389,
+      "source": "small.en original"
+    },
+    {
+      "word": " down,",
+      "start": 21.52,
+      "end": 21.88,
+      "probability": 0.9972389936447144,
+      "source": "small.en original"
+    },
+    {
+      "word": " they'd",
+      "start": 22.06,
+      "end": 22.22,
+      "probability": 0.9893471300601959,
+      "source": "small.en original"
+    },
+    {
+      "word": " be",
+      "start": 22.22,
+      "end": 22.28,
+      "probability": 0.9971876740455627,
+      "source": "small.en original"
+    },
+    {
+      "word": " able",
+      "start": 22.28,
+      "end": 22.42,
+      "probability": 0.9993969202041626,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 22.42,
+      "end": 22.6,
+      "probability": 0.9983916878700256,
+      "source": "small.en original"
+    },
+    {
+      "word": " read",
+      "start": 22.6,
+      "end": 22.8,
+      "probability": 0.9974149465560913,
+      "source": "small.en original"
+    },
+    {
+      "word": " them",
+      "start": 22.8,
+      "end": 22.98,
+      "probability": 0.9934887886047363,
+      "source": "small.en original"
+    },
+    {
+      "word": " as",
+      "start": 22.98,
+      "end": 23.08,
+      "probability": 0.995254635810852,
+      "source": "small.en original"
+    },
+    {
+      "word": " they",
+      "start": 23.08,
+      "end": 23.2,
+      "probability": 0.996758759021759,
+      "source": "small.en original"
+    },
+    {
+      "word": " were",
+      "start": 23.2,
+      "end": 23.34,
+      "probability": 0.9964906573295593,
+      "source": "small.en original"
+    },
+    {
+      "word": " falling.",
+      "start": 23.34,
+      "end": 23.64,
+      "probability": 0.9993367791175842,
+      "source": "small.en original"
+    },
+    {
+      "word": " When",
+      "start": 23.9,
+      "end": 24.02,
+      "probability": 0.993233859539032,
+      "source": "small.en original"
+    },
+    {
+      "word": " they",
+      "start": 24.02,
+      "end": 24.14,
+      "probability": 0.9983075857162476,
+      "source": "small.en original"
+    },
+    {
+      "word": " landed,",
+      "start": 24.14,
+      "end": 24.46,
+      "probability": 0.9981263279914856,
+      "source": "small.en original"
+    },
+    {
+      "word": " every",
+      "start": 24.8,
+      "end": 25.06,
+      "probability": 0.9337657690048218,
+      "source": "small.en original"
+    },
+    {
+      "word": " one",
+      "start": 25.06,
+      "end": 25.3,
+      "probability": 0.9952436089515686,
+      "source": "small.en original"
+    },
+    {
+      "word": " of",
+      "start": 25.3,
+      "end": 25.4,
+      "probability": 0.9946542978286743,
+      "source": "small.en original"
+    },
+    {
+      "word": " them",
+      "start": 25.4,
+      "end": 25.54,
+      "probability": 0.998134434223175,
+      "source": "small.en original"
+    },
+    {
+      "word": " swore",
+      "start": 25.54,
+      "end": 25.98,
+      "probability": 0.9928696751594543,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 25.98,
+      "end": 26.22,
+      "probability": 0.9826865196228027,
+      "source": "small.en original"
+    },
+    {
+      "word": " fall",
+      "start": 26.22,
+      "end": 26.48,
+      "probability": 0.9891223311424255,
+      "source": "small.en original"
+    },
+    {
+      "word": " took",
+      "start": 26.48,
+      "end": 26.66,
+      "probability": 0.9943196773529053,
+      "source": "small.en original"
+    },
+    {
+      "word": " way",
+      "start": 26.66,
+      "end": 27.06,
+      "probability": 0.9232677817344666,
+      "source": "small.en original"
+    },
+    {
+      "word": " longer",
+      "start": 27.06,
+      "end": 27.4,
+      "probability": 0.9938145875930786,
+      "source": "small.en original"
+    },
+    {
+      "word": " than",
+      "start": 27.4,
+      "end": 27.62,
+      "probability": 0.9896419644355774,
+      "source": "small.en original"
+    },
+    {
+      "word": " it",
+      "start": 27.62,
+      "end": 27.74,
+      "probability": 0.9977939128875732,
+      "source": "small.en original"
+    },
+    {
+      "word": " really",
+      "start": 27.74,
+      "end": 27.94,
+      "probability": 0.9944000840187073,
+      "source": "small.en original"
+    },
+    {
+      "word": " did.",
+      "start": 27.94,
+      "end": 28.3,
+      "probability": 0.999091386795044,
+      "source": "small.en original"
+    },
+    {
+      "word": " But",
+      "start": 28.3,
+      "end": 28.62,
+      "probability": 0.7149364948272705,
+      "source": "small.en original"
+    },
+    {
+      "word": " when",
+      "start": 28.62,
+      "end": 28.74,
+      "probability": 0.942844808101654,
+      "source": "small.en original"
+    },
+    {
+      "word": " he",
+      "start": 28.74,
+      "end": 28.84,
+      "probability": 0.9707057476043701,
+      "source": "small.en original"
+    },
+    {
+      "word": " asked",
+      "start": 28.84,
+      "end": 29.02,
+      "probability": 0.7705390453338623,
+      "source": "small.en original"
+    },
+    {
+      "word": " them",
+      "start": 29.02,
+      "end": 29.22,
+      "probability": 0.9536941647529602,
+      "source": "small.en original"
+    },
+    {
+      "word": " what",
+      "start": 29.22,
+      "end": 29.38,
+      "probability": 0.986775815486908,
+      "source": "small.en original"
+    },
+    {
+      "word": " number",
+      "start": 29.38,
+      "end": 29.64,
+      "probability": 0.9924828410148621,
+      "source": "small.en original"
+    },
+    {
+      "word": " they",
+      "start": 29.64,
+      "end": 29.88,
+      "probability": 0.9945433139801025,
+      "source": "small.en original"
+    },
+    {
+      "word": " saw,",
+      "start": 29.88,
+      "end": 30.2,
+      "probability": 0.9978821873664856,
+      "source": "small.en original"
+    },
+    {
+      "word": " not",
+      "start": 30.58,
+      "end": 30.64,
+      "probability": 0.9759982228279114,
+      "source": "small.en original"
+    },
+    {
+      "word": " one",
+      "start": 30.64,
+      "end": 30.96,
+      "probability": 0.9815207123756409,
+      "source": "small.en original"
+    },
+    {
+      "word": " of",
+      "start": 30.96,
+      "end": 31.08,
+      "probability": 0.9910661578178406,
+      "source": "small.en original"
+    },
+    {
+      "word": " them",
+      "start": 31.08,
+      "end": 31.22,
+      "probability": 0.9976223111152649,
+      "source": "small.en original"
+    },
+    {
+      "word": " could",
+      "start": 31.22,
+      "end": 31.36,
+      "probability": 0.9908547401428223,
+      "source": "small.en original"
+    },
+    {
+      "word": " tell",
+      "start": 31.36,
+      "end": 31.6,
+      "probability": 0.9973345994949341,
+      "source": "small.en original"
+    },
+    {
+      "word": " him.",
+      "start": 31.6,
+      "end": 31.78,
+      "probability": 0.9933871626853943,
+      "source": "small.en original"
+    },
+    {
+      "word": " You",
+      "start": 31.92,
+      "end": 31.96,
+      "probability": 0.953325092792511,
+      "source": "small.en original"
+    },
+    {
+      "word": " see,",
+      "start": 31.96,
+      "end": 32.14,
+      "probability": 0.9988068342208862,
+      "source": "small.en original"
+    },
+    {
+      "word": " when",
+      "start": 32.32,
+      "end": 32.5,
+      "probability": 0.9921510219573975,
+      "source": "small.en original"
+    },
+    {
+      "word": " you're",
+      "start": 32.5,
+      "end": 32.66,
+      "probability": 0.9654911160469055,
+      "source": "small.en original"
+    },
+    {
+      "word": " frightened,",
+      "start": 32.66,
+      "end": 33.06,
+      "probability": 0.9958920478820801,
+      "source": "small.en original"
+    },
+    {
+      "word": " your",
+      "start": 33.34,
+      "end": 33.4,
+      "probability": 0.9879752993583679,
+      "source": "small.en original"
+    },
+    {
+      "word": " brain",
+      "start": 33.4,
+      "end": 33.68,
+      "probability": 0.9980243444442749,
+      "source": "small.en original"
+    },
+    {
+      "word": " records",
+      "start": 33.68,
+      "end": 34.14,
+      "probability": 0.9773154258728027,
+      "source": "small.en original"
+    },
+    {
+      "word": " way",
+      "start": 34.14,
+      "end": 34.46,
+      "probability": 0.9511146545410156,
+      "source": "small.en original"
+    },
+    {
+      "word": " more",
+      "start": 34.46,
+      "end": 34.7,
+      "probability": 0.9986244440078735,
+      "source": "small.en original"
+    },
+    {
+      "word": " detail",
+      "start": 34.7,
+      "end": 35.06,
+      "probability": 0.9831070899963379,
+      "source": "small.en original"
+    },
+    {
+      "word": " than",
+      "start": 35.06,
+      "end": 35.28,
+      "probability": 0.9925049543380737,
+      "source": "small.en original"
+    },
+    {
+      "word": " normal.",
+      "start": 35.28,
+      "end": 35.58,
+      "probability": 0.9910629987716675,
+      "source": "small.en original"
+    },
+    {
+      "word": " So",
+      "start": 35.84,
+      "end": 36.0,
+      "probability": 0.9941766262054443,
+      "source": "small.en original"
+    },
+    {
+      "word": " when",
+      "start": 36.0,
+      "end": 36.22,
+      "probability": 0.7036476135253906,
+      "source": "small.en original"
+    },
+    {
+      "word": " you",
+      "start": 36.22,
+      "end": 36.34,
+      "probability": 0.9969118237495422,
+      "source": "small.en original"
+    },
+    {
+      "word": " replay",
+      "start": 36.34,
+      "end": 36.64,
+      "probability": 0.9885483980178833,
+      "source": "small.en original"
+    },
+    {
+      "word": " it",
+      "start": 36.64,
+      "end": 36.8,
+      "probability": 0.9942101240158081,
+      "source": "small.en original"
+    },
+    {
+      "word": " later,",
+      "start": 36.8,
+      "end": 37.04,
+      "probability": 0.9954074025154114,
+      "source": "small.en original"
+    },
+    {
+      "word": " it",
+      "start": 37.28,
+      "end": 37.4,
+      "probability": 0.9917974472045898,
+      "source": "small.en original"
+    },
+    {
+      "word": " feels",
+      "start": 37.4,
+      "end": 37.62,
+      "probability": 0.9916698932647705,
+      "source": "small.en original"
+    },
+    {
+      "word": " like",
+      "start": 37.62,
+      "end": 37.84,
+      "probability": 0.9962282180786133,
+      "source": "small.en original"
+    },
+    {
+      "word": " it",
+      "start": 37.84,
+      "end": 37.94,
+      "probability": 0.9873678088188171,
+      "source": "small.en original"
+    },
+    {
+      "word": " all",
+      "start": 37.94,
+      "end": 38.22,
+      "probability": 0.9930021166801453,
+      "source": "small.en original"
+    },
+    {
+      "word": " happened",
+      "start": 38.22,
+      "end": 38.58,
+      "probability": 0.9976465106010437,
+      "source": "small.en original"
+    },
+    {
+      "word": " in",
+      "start": 38.58,
+      "end": 38.8,
+      "probability": 0.9983239769935608,
+      "source": "small.en original"
+    },
+    {
+      "word": " slow",
+      "start": 38.8,
+      "end": 39.08,
+      "probability": 0.9977902173995972,
+      "source": "small.en original"
+    },
+    {
+      "word": " motion.",
+      "start": 39.08,
+      "end": 39.46,
+      "probability": 0.9710699319839478,
+      "source": "small.en original"
+    }
+  ]
+}

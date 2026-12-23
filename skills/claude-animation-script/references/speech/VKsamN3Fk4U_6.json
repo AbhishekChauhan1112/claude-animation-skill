@@ -1,0 +1,104 @@
+{
+  "original": {
+    "id": "VKsamN3Fk4U",
+    "token_index": "6",
+    "token": "saw",
+    "start": "2.16",
+    "end": "2.16",
+    "reason": "invalid duration"
+  },
+  "clip_start": 0.16000000000000014,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " He",
+      "start": 0.16,
+      "end": 0.16,
+      "probability": 0.6720210313796997
+    },
+    {
+      "word": " scanned",
+      "start": 0.16,
+      "end": 0.46,
+      "probability": 0.9750751852989197
+    },
+    {
+      "word": " a",
+      "start": 0.46,
+      "end": 0.62,
+      "probability": 0.9695455431938171
+    },
+    {
+      "word": " customer's",
+      "start": 0.62,
+      "end": 1.1,
+      "probability": 0.9771414697170258
+    },
+    {
+      "word": " lottery",
+      "start": 1.1,
+      "end": 1.34,
+      "probability": 0.9986227750778198
+    },
+    {
+      "word": " ticket,",
+      "start": 1.34,
+      "end": 1.8,
+      "probability": 0.9991090893745422
+    },
+    {
+      "word": " saw",
+      "start": 2.14,
+      "end": 2.14,
+      "probability": 0.9848523736000061
+    },
+    {
+      "word": " it",
+      "start": 2.14,
+      "end": 2.26,
+      "probability": 0.8140801787376404
+    },
+    {
+      "word": " had",
+      "start": 2.26,
+      "end": 2.36,
+      "probability": 0.9867444634437561
+    },
+    {
+      "word": " won",
+      "start": 2.36,
+      "end": 2.52,
+      "probability": 0.9976837635040283
+    },
+    {
+      "word": " a",
+      "start": 2.52,
+      "end": 2.68,
+      "probability": 0.7444120049476624
+    },
+    {
+      "word": " million",
+      "start": 2.68,
+      "end": 3.0,
+      "probability": 0.9782043695449829
+    },
+    {
+      "word": " dollars,",
+      "start": 3.0,
+      "end": 3.6,
+      "probability": 0.9948428273200989
+    },
+    {
+      "word": " and",
+      "start": 3.82,
+      "end": 3.92,
+      "probability": 0.9956350922584534
+    },
+    {
+      "word": " said",
+      "start": 3.92,
+      "end": 4.14,
+      "probability": 0.9954560995101929
+    }
+  ]
+}

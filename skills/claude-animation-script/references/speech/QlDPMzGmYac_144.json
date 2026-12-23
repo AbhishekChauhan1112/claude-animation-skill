@@ -1,0 +1,86 @@
+{
+  "original": {
+    "id": "QlDPMzGmYac",
+    "token_index": "144",
+    "token": "skinny",
+    "start": "39.06",
+    "end": "39.06",
+    "reason": "invalid duration"
+  },
+  "clip_start": 37.06,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " He",
+      "start": 37.06,
+      "end": 37.2,
+      "probability": 0.6192077398300171
+    },
+    {
+      "word": " finally",
+      "start": 37.2,
+      "end": 37.6,
+      "probability": 0.9966388940811157
+    },
+    {
+      "word": " sees",
+      "start": 37.6,
+      "end": 37.98,
+      "probability": 0.9898087978363037
+    },
+    {
+      "word": " the",
+      "start": 37.98,
+      "end": 38.22,
+      "probability": 0.9924633502960205
+    },
+    {
+      "word": " tall,",
+      "start": 38.22,
+      "end": 38.62,
+      "probability": 0.9978650212287903
+    },
+    {
+      "word": " skinny",
+      "start": 38.7,
+      "end": 39.08,
+      "probability": 0.9957489967346191
+    },
+    {
+      "word": " loop",
+      "start": 39.08,
+      "end": 39.32,
+      "probability": 0.9757742285728455
+    },
+    {
+      "word": " ahead,",
+      "start": 39.32,
+      "end": 39.68,
+      "probability": 0.9986433386802673
+    },
+    {
+      "word": " but",
+      "start": 39.78,
+      "end": 40.0,
+      "probability": 0.9910567998886108
+    },
+    {
+      "word": " it's",
+      "start": 40.0,
+      "end": 40.4,
+      "probability": 0.9852702617645264
+    },
+    {
+      "word": " too",
+      "start": 40.4,
+      "end": 40.58,
+      "probability": 0.9967646598815918
+    },
+    {
+      "word": " late.",
+      "start": 40.58,
+      "end": 40.8,
+      "probability": 0.9994089603424072
+    }
+  ]
+}

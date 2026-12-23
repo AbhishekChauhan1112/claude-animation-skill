@@ -1,0 +1,86 @@
+{
+  "original": {
+    "id": "VS1Z_Q-Klt8",
+    "token_index": "120",
+    "token": "Then,",
+    "start": "33.06",
+    "end": "33.06",
+    "reason": "invalid duration"
+  },
+  "clip_start": 31.060000000000002,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " the",
+      "start": 31.06,
+      "end": 31.26,
+      "probability": 0.27520066499710083
+    },
+    {
+      "word": " walls",
+      "start": 31.26,
+      "end": 31.6,
+      "probability": 0.7083849906921387
+    },
+    {
+      "word": " and",
+      "start": 31.6,
+      "end": 31.9,
+      "probability": 0.8101422190666199
+    },
+    {
+      "word": " live",
+      "start": 31.9,
+      "end": 32.1,
+      "probability": 0.7542123794555664
+    },
+    {
+      "word": " there",
+      "start": 32.1,
+      "end": 32.3,
+      "probability": 0.9884434342384338
+    },
+    {
+      "word": " alone.",
+      "start": 32.3,
+      "end": 32.6,
+      "probability": 0.995210587978363
+    },
+    {
+      "word": " Then,",
+      "start": 32.98,
+      "end": 33.08,
+      "probability": 0.9751110076904297
+    },
+    {
+      "word": " one",
+      "start": 33.28,
+      "end": 33.5,
+      "probability": 0.9937186241149902
+    },
+    {
+      "word": " night,",
+      "start": 33.5,
+      "end": 33.78,
+      "probability": 0.9965190887451172
+    },
+    {
+      "word": " a",
+      "start": 34.0,
+      "end": 34.04,
+      "probability": 0.9920077323913574
+    },
+    {
+      "word": " ball",
+      "start": 34.04,
+      "end": 34.28,
+      "probability": 0.9909748435020447
+    },
+    {
+      "word": " dropped.",
+      "start": 34.28,
+      "end": 34.6,
+      "probability": 0.9965560436248779
+    }
+  ]
+}

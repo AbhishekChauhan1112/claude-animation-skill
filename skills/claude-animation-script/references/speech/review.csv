@@ -1,0 +1,56 @@
+id,token_index,token,start,end,reason
+7xS87iActkU,7,39,2.14,2.76,check numerical wording
+DEe0iKH4KIw,214,90,58.46,58.94,check numerical wording
+GM9UKnZ6JFw,14,people,3.82,3.82,invalid duration
+HxqtHI62otM,66,15,19.18,19.66,check numerical wording
+HxqtHI62otM,91,300,25.38,25.88,check numerical wording
+HxqtHI62otM,105,15,29.3,29.64,check numerical wording
+HxqtHI62otM,132,nobody,37.58,37.58,invalid duration
+HxqtHI62otM,140,jails,39.62,39.62,invalid duration
+HxqtHI62otM,166,15,45.92,46.26,check numerical wording
+HxqtHI62otM,172,"20,",47.94,48.28,check numerical wording
+HxqtHI62otM,207,15,56.38,56.76,check numerical wording
+HxqtHI62otM,224,15,61.38,61.8,check numerical wording
+Mz72MuPgnGY,167,sailors,43.6,43.6,invalid duration
+Mz72MuPgnGY,233,50,60.5,60.76,check numerical wording
+NpRAk-5VKlo,17,Mission,4.58,4.58,invalid duration
+NpRAk-5VKlo,80,Stars,23.7,23.7,invalid duration
+QlDPMzGmYac,144,skinny,39.06,39.06,invalid duration
+QlDPMzGmYac,167,60,44.5,44.86,check numerical wording
+R-mWVMM-LAs,17,10,4.4,4.62,check numerical wording
+R-mWVMM-LAs,18,",000",4.62,5.18,check numerical wording
+VKsamN3Fk4U,6,saw,2.16,2.16,invalid duration
+VKsamN3Fk4U,111,"wow,",29.94,29.94,invalid duration
+VS1Z_Q-Klt8,13,if,3.36,3.36,invalid duration
+VS1Z_Q-Klt8,120,"Then,",33.06,33.06,invalid duration
+ZDy3xXA2iHk,90,47,24.18,24.7,check numerical wording
+ZDy3xXA2iHk,141,30,37.22,37.6,check numerical wording
+ZDy3xXA2iHk,224,48,58.92,59.44,check numerical wording
+_L3b4FICowI,7,30,1.78,2.16,check numerical wording
+_L3b4FICowI,24,Orange,6.88,6.88,invalid duration
+_L3b4FICowI,43,"952,",13.44,14.04,check numerical wording
+_L3b4FICowI,60,"955,",19.08,19.8,check numerical wording
+_L3b4FICowI,78,"958,",24.86,25.5,check numerical wording
+_L3b4FICowI,90,"10,",29.3,29.58,check numerical wording
+_L3b4FICowI,166,Scientists,54.14,54.14,invalid duration
+_L3b4FICowI,197,70.,63.56,63.98,check numerical wording
+cNRBsCDpFzY,34,200,9.96,10.42,check numerical wording
+cNRBsCDpFzY,113,On,33.38,33.38,invalid duration
+cNRBsCDpFzY,170,859.,51.98,52.54,check numerical wording
+fRiuArwaa5E,10,fewer,2.64,2.64,invalid duration
+fRiuArwaa5E,130,20,34.82,35.12,check numerical wording
+fRiuArwaa5E,144,30.,39.4,39.72,check numerical wording
+fRiuArwaa5E,205,10,55.46,55.74,check numerical wording
+fRiuArwaa5E,213,10,57.58,57.82,check numerical wording
+fRiuArwaa5E,215,"2,",57.94,58.18,check numerical wording
+hdhggSABEws,19,"Apparently,",5.84,5.84,invalid duration
+lnYLIWP2l-I,18,"1700s,",4.14,5.06,check numerical wording
+lnYLIWP2l-I,105,The,30.24,30.24,invalid duration
+t3OXkhlI6NQ,11,You,3.4,3.4,invalid duration
+t3OXkhlI6NQ,80,300,20.26,20.78,check numerical wording
+t3OXkhlI6NQ,111,the,29.42,29.42,invalid duration
+t3OXkhlI6NQ,119,Jerry,31.56,31.56,invalid duration
+uvpU0esVoKc,16,You,3.8,3.8,invalid duration
+uvpU0esVoKc,113,20,30.16,30.6,check numerical wording
+uvpU0esVoKc,155,20,41.42,41.86,check numerical wording
+uvpU0esVoKc,164,Bark,44.06,44.06,invalid duration

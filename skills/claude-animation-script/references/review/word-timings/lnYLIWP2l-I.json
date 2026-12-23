@@ -1,0 +1,1546 @@
+{
+  "id": "lnYLIWP2l-I",
+  "verified_verbatim": false,
+  "words": [
+    {
+      "word": " If",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.9291878938674927,
+      "source": "small.en original"
+    },
+    {
+      "word": " your",
+      "start": 0.16,
+      "end": 0.38,
+      "probability": 0.9854775071144104,
+      "source": "small.en original"
+    },
+    {
+      "word": " ship",
+      "start": 0.38,
+      "end": 0.58,
+      "probability": 0.9952174425125122,
+      "source": "small.en original"
+    },
+    {
+      "word": " got",
+      "start": 0.58,
+      "end": 0.8,
+      "probability": 0.9903683662414551,
+      "source": "small.en original"
+    },
+    {
+      "word": " hit",
+      "start": 0.8,
+      "end": 0.98,
+      "probability": 0.9980494976043701,
+      "source": "small.en original"
+    },
+    {
+      "word": " by",
+      "start": 0.98,
+      "end": 1.16,
+      "probability": 0.995252251625061,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 1.16,
+      "end": 1.42,
+      "probability": 0.9906356930732727,
+      "source": "small.en original"
+    },
+    {
+      "word": " cannonball,",
+      "start": 1.42,
+      "end": 1.9,
+      "probability": 0.9188181757926941,
+      "source": "small.en original"
+    },
+    {
+      "word": " you'd",
+      "start": 2.1,
+      "end": 2.28,
+      "probability": 0.9610762298107147,
+      "source": "small.en original"
+    },
+    {
+      "word": " actually",
+      "start": 2.28,
+      "end": 2.54,
+      "probability": 0.9791170954704285,
+      "source": "small.en original"
+    },
+    {
+      "word": " be",
+      "start": 2.54,
+      "end": 2.78,
+      "probability": 0.9973637461662292,
+      "source": "small.en original"
+    },
+    {
+      "word": " one",
+      "start": 2.78,
+      "end": 2.92,
+      "probability": 0.991424024105072,
+      "source": "small.en original"
+    },
+    {
+      "word": " of",
+      "start": 2.92,
+      "end": 3.04,
+      "probability": 0.995381772518158,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 3.04,
+      "end": 3.18,
+      "probability": 0.9971246123313904,
+      "source": "small.en original"
+    },
+    {
+      "word": " lucky",
+      "start": 3.18,
+      "end": 3.36,
+      "probability": 0.9834542274475098,
+      "source": "small.en original"
+    },
+    {
+      "word": " ones.",
+      "start": 3.36,
+      "end": 3.74,
+      "probability": 0.9965060949325562,
+      "source": "small.en original"
+    },
+    {
+      "word": " In",
+      "start": 3.92,
+      "end": 4.02,
+      "probability": 0.9937626719474792,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 4.02,
+      "end": 4.14,
+      "probability": 0.9972788691520691,
+      "source": "small.en original"
+    },
+    {
+      "word": " 1700s,",
+      "start": 4.14,
+      "end": 5.06,
+      "probability": 0.9037079811096191,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 5.16,
+      "end": 5.28,
+      "probability": 0.9751816391944885,
+      "source": "small.en original"
+    },
+    {
+      "word": " Navy's",
+      "start": 5.28,
+      "end": 5.7,
+      "probability": 0.8714613914489746,
+      "source": "small.en original"
+    },
+    {
+      "word": " round",
+      "start": 5.7,
+      "end": 5.94,
+      "probability": 0.9656237363815308,
+      "source": "small.en original"
+    },
+    {
+      "word": " shot",
+      "start": 5.94,
+      "end": 6.26,
+      "probability": 0.8790115714073181,
+      "source": "small.en original"
+    },
+    {
+      "word": " would",
+      "start": 6.26,
+      "end": 6.46,
+      "probability": 0.9916623830795288,
+      "source": "small.en original"
+    },
+    {
+      "word": " smash",
+      "start": 6.46,
+      "end": 6.88,
+      "probability": 0.9980598092079163,
+      "source": "small.en original"
+    },
+    {
+      "word": " through",
+      "start": 6.88,
+      "end": 7.14,
+      "probability": 0.992251455783844,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 7.14,
+      "end": 7.3,
+      "probability": 0.9916349649429321,
+      "source": "small.en original"
+    },
+    {
+      "word": " pirate",
+      "start": 7.3,
+      "end": 7.52,
+      "probability": 0.9876563549041748,
+      "source": "small.en original"
+    },
+    {
+      "word": " ship's",
+      "start": 7.52,
+      "end": 7.88,
+      "probability": 0.9499886333942413,
+      "source": "small.en original"
+    },
+    {
+      "word": " wall",
+      "start": 7.88,
+      "end": 8.14,
+      "probability": 0.9916452765464783,
+      "source": "small.en original"
+    },
+    {
+      "word": " and",
+      "start": 8.14,
+      "end": 8.38,
+      "probability": 0.818090558052063,
+      "source": "small.en original"
+    },
+    {
+      "word": " turn",
+      "start": 8.38,
+      "end": 8.58,
+      "probability": 0.9952443242073059,
+      "source": "small.en original"
+    },
+    {
+      "word": " it",
+      "start": 8.58,
+      "end": 8.7,
+      "probability": 0.9854471683502197,
+      "source": "small.en original"
+    },
+    {
+      "word": " into",
+      "start": 8.7,
+      "end": 8.88,
+      "probability": 0.9943637847900391,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 8.88,
+      "end": 9.0,
+      "probability": 0.9885485172271729,
+      "source": "small.en original"
+    },
+    {
+      "word": " storm",
+      "start": 9.0,
+      "end": 9.36,
+      "probability": 0.9972363114356995,
+      "source": "small.en original"
+    },
+    {
+      "word": " of",
+      "start": 9.36,
+      "end": 9.56,
+      "probability": 0.9959375858306885,
+      "source": "small.en original"
+    },
+    {
+      "word": " splinters",
+      "start": 9.56,
+      "end": 10.12,
+      "probability": 0.9930630624294281,
+      "source": "small.en original"
+    },
+    {
+      "word": " that",
+      "start": 10.12,
+      "end": 10.4,
+      "probability": 0.9812247157096863,
+      "source": "small.en original"
+    },
+    {
+      "word": " tore",
+      "start": 10.4,
+      "end": 10.68,
+      "probability": 0.9980863332748413,
+      "source": "small.en original"
+    },
+    {
+      "word": " through",
+      "start": 10.68,
+      "end": 10.96,
+      "probability": 0.9908736944198608,
+      "source": "small.en original"
+    },
+    {
+      "word": " half",
+      "start": 10.96,
+      "end": 11.2,
+      "probability": 0.9958990216255188,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 11.2,
+      "end": 11.42,
+      "probability": 0.9638122916221619,
+      "source": "small.en original"
+    },
+    {
+      "word": " crew.",
+      "start": 11.42,
+      "end": 11.7,
+      "probability": 0.9994396567344666,
+      "source": "small.en original"
+    },
+    {
+      "word": " The",
+      "start": 11.88,
+      "end": 11.98,
+      "probability": 0.9942680597305298,
+      "source": "small.en original"
+    },
+    {
+      "word": " pirates",
+      "start": 11.98,
+      "end": 12.26,
+      "probability": 0.9819732904434204,
+      "source": "small.en original"
+    },
+    {
+      "word": " couldn't",
+      "start": 12.26,
+      "end": 12.58,
+      "probability": 0.9988569915294647,
+      "source": "small.en original"
+    },
+    {
+      "word": " afford",
+      "start": 12.58,
+      "end": 12.86,
+      "probability": 0.9992595314979553,
+      "source": "small.en original"
+    },
+    {
+      "word": " proper",
+      "start": 12.86,
+      "end": 13.2,
+      "probability": 0.9930408000946045,
+      "source": "small.en original"
+    },
+    {
+      "word": " ammo,",
+      "start": 13.2,
+      "end": 13.56,
+      "probability": 0.9993041753768921,
+      "source": "small.en original"
+    },
+    {
+      "word": " so",
+      "start": 13.7,
+      "end": 13.86,
+      "probability": 0.9939960241317749,
+      "source": "small.en original"
+    },
+    {
+      "word": " they",
+      "start": 13.86,
+      "end": 14.02,
+      "probability": 0.9952179193496704,
+      "source": "small.en original"
+    },
+    {
+      "word": " fired",
+      "start": 14.02,
+      "end": 14.26,
+      "probability": 0.9971659779548645,
+      "source": "small.en original"
+    },
+    {
+      "word": " back",
+      "start": 14.26,
+      "end": 14.58,
+      "probability": 0.9981656670570374,
+      "source": "small.en original"
+    },
+    {
+      "word": " with",
+      "start": 14.58,
+      "end": 14.82,
+      "probability": 0.9981116056442261,
+      "source": "small.en original"
+    },
+    {
+      "word": " language,",
+      "start": 14.82,
+      "end": 15.14,
+      "probability": 0.18255871534347534,
+      "source": "small.en original"
+    },
+    {
+      "word": " which",
+      "start": 15.56,
+      "end": 15.76,
+      "probability": 0.9930833578109741,
+      "source": "small.en original"
+    },
+    {
+      "word": " is",
+      "start": 15.76,
+      "end": 15.88,
+      "probability": 0.9958773851394653,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 15.88,
+      "end": 16.06,
+      "probability": 0.9953626394271851,
+      "source": "small.en original"
+    },
+    {
+      "word": " fancy",
+      "start": 16.06,
+      "end": 16.34,
+      "probability": 0.9989675283432007,
+      "source": "small.en original"
+    },
+    {
+      "word": " word",
+      "start": 16.34,
+      "end": 16.62,
+      "probability": 0.9980587363243103,
+      "source": "small.en original"
+    },
+    {
+      "word": " for",
+      "start": 16.62,
+      "end": 16.86,
+      "probability": 0.998890221118927,
+      "source": "small.en original"
+    },
+    {
+      "word": " literal",
+      "start": 16.86,
+      "end": 17.3,
+      "probability": 0.8626166582107544,
+      "source": "small.en original"
+    },
+    {
+      "word": " garbage.",
+      "start": 17.3,
+      "end": 17.82,
+      "probability": 0.9940032362937927,
+      "source": "small.en original"
+    },
+    {
+      "word": " But",
+      "start": 18.06,
+      "end": 18.16,
+      "probability": 0.9945245981216431,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 18.16,
+      "end": 18.32,
+      "probability": 0.9832968711853027,
+      "source": "small.en original"
+    },
+    {
+      "word": " Navy",
+      "start": 18.32,
+      "end": 18.58,
+      "probability": 0.9832134246826172,
+      "source": "small.en original"
+    },
+    {
+      "word": " had",
+      "start": 18.58,
+      "end": 18.82,
+      "probability": 0.9952278137207031,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 18.82,
+      "end": 19.0,
+      "probability": 0.9978017210960388,
+      "source": "small.en original"
+    },
+    {
+      "word": " nastier",
+      "start": 19.0,
+      "end": 19.48,
+      "probability": 0.9949217637379965,
+      "source": "small.en original"
+    },
+    {
+      "word": " idea",
+      "start": 19.48,
+      "end": 19.84,
+      "probability": 0.9991074204444885,
+      "source": "small.en original"
+    },
+    {
+      "word": " called",
+      "start": 19.84,
+      "end": 20.2,
+      "probability": 0.9668405055999756,
+      "source": "small.en original"
+    },
+    {
+      "word": " hotshot.",
+      "start": 20.2,
+      "end": 20.84,
+      "probability": 0.5845078527927399,
+      "source": "small.en original"
+    },
+    {
+      "word": " They",
+      "start": 21.04,
+      "end": 21.14,
+      "probability": 0.9913160800933838,
+      "source": "small.en original"
+    },
+    {
+      "word": " shoveled",
+      "start": 21.14,
+      "end": 21.62,
+      "probability": 0.8903310596942902,
+      "source": "small.en original"
+    },
+    {
+      "word": " cannonballs",
+      "start": 21.62,
+      "end": 22.06,
+      "probability": 0.9860796630382538,
+      "source": "small.en original"
+    },
+    {
+      "word": " into",
+      "start": 22.06,
+      "end": 22.3,
+      "probability": 0.9978546500205994,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 22.3,
+      "end": 22.44,
+      "probability": 0.9985496401786804,
+      "source": "small.en original"
+    },
+    {
+      "word": " furnace",
+      "start": 22.44,
+      "end": 22.78,
+      "probability": 0.9991247057914734,
+      "source": "small.en original"
+    },
+    {
+      "word": " until",
+      "start": 22.78,
+      "end": 23.12,
+      "probability": 0.9835456609725952,
+      "source": "small.en original"
+    },
+    {
+      "word": " they",
+      "start": 23.12,
+      "end": 23.3,
+      "probability": 0.9966149926185608,
+      "source": "small.en original"
+    },
+    {
+      "word": " glowed",
+      "start": 23.3,
+      "end": 23.66,
+      "probability": 0.9740175604820251,
+      "source": "small.en original"
+    },
+    {
+      "word": " red,",
+      "start": 23.66,
+      "end": 24.02,
+      "probability": 0.9929723739624023,
+      "source": "small.en original"
+    },
+    {
+      "word": " carried",
+      "start": 24.18,
+      "end": 24.4,
+      "probability": 0.994071900844574,
+      "source": "small.en original"
+    },
+    {
+      "word": " them",
+      "start": 24.4,
+      "end": 24.6,
+      "probability": 0.9988608360290527,
+      "source": "small.en original"
+    },
+    {
+      "word": " over",
+      "start": 24.6,
+      "end": 24.82,
+      "probability": 0.9992891550064087,
+      "source": "small.en original"
+    },
+    {
+      "word": " with",
+      "start": 24.82,
+      "end": 25.04,
+      "probability": 0.9983245730400085,
+      "source": "small.en original"
+    },
+    {
+      "word": " giant",
+      "start": 25.04,
+      "end": 25.44,
+      "probability": 0.9944313168525696,
+      "source": "small.en original"
+    },
+    {
+      "word": " tongs,",
+      "start": 25.44,
+      "end": 25.94,
+      "probability": 0.9971367120742798,
+      "source": "small.en original"
+    },
+    {
+      "word": " and",
+      "start": 25.96,
+      "end": 26.16,
+      "probability": 0.9967292547225952,
+      "source": "small.en original"
+    },
+    {
+      "word": " dropped",
+      "start": 26.16,
+      "end": 26.42,
+      "probability": 0.9489514231681824,
+      "source": "small.en original"
+    },
+    {
+      "word": " them",
+      "start": 26.42,
+      "end": 26.62,
+      "probability": 0.9964863061904907,
+      "source": "small.en original"
+    },
+    {
+      "word": " in",
+      "start": 26.62,
+      "end": 26.78,
+      "probability": 0.9900229573249817,
+      "source": "small.en original"
+    },
+    {
+      "word": " behind",
+      "start": 26.78,
+      "end": 27.04,
+      "probability": 0.995745837688446,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 27.04,
+      "end": 27.2,
+      "probability": 0.9958892464637756,
+      "source": "small.en original"
+    },
+    {
+      "word": " soaking",
+      "start": 27.2,
+      "end": 27.58,
+      "probability": 0.9991611242294312,
+      "source": "small.en original"
+    },
+    {
+      "word": " wet",
+      "start": 27.58,
+      "end": 27.84,
+      "probability": 0.8952037692070007,
+      "source": "small.en original"
+    },
+    {
+      "word": " plug",
+      "start": 27.84,
+      "end": 28.14,
+      "probability": 0.9942544102668762,
+      "source": "small.en original"
+    },
+    {
+      "word": " so",
+      "start": 28.14,
+      "end": 28.38,
+      "probability": 0.2688555121421814,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 28.38,
+      "end": 28.5,
+      "probability": 0.9777986407279968,
+      "source": "small.en original"
+    },
+    {
+      "word": " gunpowder",
+      "start": 28.5,
+      "end": 29.0,
+      "probability": 0.984300047159195,
+      "source": "small.en original"
+    },
+    {
+      "word": " wouldn't",
+      "start": 29.0,
+      "end": 29.28,
+      "probability": 0.9945527613162994,
+      "source": "small.en original"
+    },
+    {
+      "word": " go",
+      "start": 29.28,
+      "end": 29.42,
+      "probability": 0.9980825185775757,
+      "source": "small.en original"
+    },
+    {
+      "word": " off",
+      "start": 29.42,
+      "end": 29.64,
+      "probability": 0.9976131916046143,
+      "source": "small.en original"
+    },
+    {
+      "word": " early.",
+      "start": 29.64,
+      "end": 29.94,
+      "probability": 0.9934296011924744,
+      "source": "small.en original"
+    },
+    {
+      "word": " The",
+      "start": 30.16,
+      "end": 30.24,
+      "probability": 0.9892368912696838,
+      "source": "small multilingual, full track"
+    },
+    {
+      "word": " ball",
+      "start": 30.24,
+      "end": 30.46,
+      "probability": 0.9891055226325989,
+      "source": "small.en original"
+    },
+    {
+      "word": " buried",
+      "start": 30.46,
+      "end": 30.86,
+      "probability": 0.9938708543777466,
+      "source": "small.en original"
+    },
+    {
+      "word": " itself",
+      "start": 30.86,
+      "end": 31.2,
+      "probability": 0.9986928105354309,
+      "source": "small.en original"
+    },
+    {
+      "word": " deep",
+      "start": 31.2,
+      "end": 31.58,
+      "probability": 0.9945873022079468,
+      "source": "small.en original"
+    },
+    {
+      "word": " in",
+      "start": 31.58,
+      "end": 31.76,
+      "probability": 0.9931674599647522,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 31.76,
+      "end": 31.88,
+      "probability": 0.9922423362731934,
+      "source": "small.en original"
+    },
+    {
+      "word": " pirate",
+      "start": 31.88,
+      "end": 32.12,
+      "probability": 0.9655670523643494,
+      "source": "small.en original"
+    },
+    {
+      "word": " ship's",
+      "start": 32.12,
+      "end": 32.5,
+      "probability": 0.8811416327953339,
+      "source": "small.en original"
+    },
+    {
+      "word": " hull,",
+      "start": 32.5,
+      "end": 32.68,
+      "probability": 0.999207079410553,
+      "source": "small.en original"
+    },
+    {
+      "word": " and",
+      "start": 32.82,
+      "end": 32.9,
+      "probability": 0.9734491109848022,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 32.9,
+      "end": 33.02,
+      "probability": 0.983740508556366,
+      "source": "small.en original"
+    },
+    {
+      "word": " few",
+      "start": 33.02,
+      "end": 33.16,
+      "probability": 0.9992151260375977,
+      "source": "small.en original"
+    },
+    {
+      "word": " minutes",
+      "start": 33.16,
+      "end": 33.34,
+      "probability": 0.9965037107467651,
+      "source": "small.en original"
+    },
+    {
+      "word": " later,",
+      "start": 33.34,
+      "end": 33.7,
+      "probability": 0.9970306158065796,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 33.9,
+      "end": 33.96,
+      "probability": 0.9810668230056763,
+      "source": "small.en original"
+    },
+    {
+      "word": " whole",
+      "start": 33.96,
+      "end": 34.28,
+      "probability": 0.993708610534668,
+      "source": "small.en original"
+    },
+    {
+      "word": " ship",
+      "start": 34.28,
+      "end": 34.54,
+      "probability": 0.9984941482543945,
+      "source": "small.en original"
+    },
+    {
+      "word": " lit",
+      "start": 34.54,
+      "end": 34.88,
+      "probability": 0.9940481185913086,
+      "source": "small.en original"
+    },
+    {
+      "word": " up",
+      "start": 34.88,
+      "end": 35.06,
+      "probability": 0.9947049021720886,
+      "source": "small.en original"
+    },
+    {
+      "word": " from",
+      "start": 35.06,
+      "end": 35.22,
+      "probability": 0.9956698417663574,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 35.22,
+      "end": 35.36,
+      "probability": 0.9866734743118286,
+      "source": "small.en original"
+    },
+    {
+      "word": " inside",
+      "start": 35.36,
+      "end": 35.74,
+      "probability": 0.9987899661064148,
+      "source": "small.en original"
+    },
+    {
+      "word": " like",
+      "start": 35.74,
+      "end": 35.92,
+      "probability": 0.9281615614891052,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 35.92,
+      "end": 36.18,
+      "probability": 0.9982730150222778,
+      "source": "small.en original"
+    },
+    {
+      "word": " giant",
+      "start": 36.18,
+      "end": 36.44,
+      "probability": 0.998511016368866,
+      "source": "small.en original"
+    },
+    {
+      "word": " lantern.",
+      "start": 36.44,
+      "end": 36.88,
+      "probability": 0.9961375594139099,
+      "source": "small.en original"
+    },
+    {
+      "word": " Not",
+      "start": 37.1,
+      "end": 37.28,
+      "probability": 0.9869347810745239,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 37.28,
+      "end": 37.42,
+      "probability": 0.998730480670929,
+      "source": "small.en original"
+    },
+    {
+      "word": " be",
+      "start": 37.42,
+      "end": 37.52,
+      "probability": 0.9988885521888733,
+      "source": "small.en original"
+    },
+    {
+      "word": " outdone,",
+      "start": 37.52,
+      "end": 37.96,
+      "probability": 0.9889159202575684,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 38.24,
+      "end": 38.34,
+      "probability": 0.9818461537361145,
+      "source": "small.en original"
+    },
+    {
+      "word": " pirates",
+      "start": 38.34,
+      "end": 38.66,
+      "probability": 0.9770414233207703,
+      "source": "small.en original"
+    },
+    {
+      "word": " fired",
+      "start": 38.66,
+      "end": 38.98,
+      "probability": 0.9971696734428406,
+      "source": "small.en original"
+    },
+    {
+      "word": " back",
+      "start": 38.98,
+      "end": 39.3,
+      "probability": 0.9979559183120728,
+      "source": "small.en original"
+    },
+    {
+      "word": " with",
+      "start": 39.3,
+      "end": 39.54,
+      "probability": 0.9965898990631104,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 39.54,
+      "end": 39.84,
+      "probability": 0.6277005076408386,
+      "source": "small.en original"
+    },
+    {
+      "word": " carcass,",
+      "start": 39.84,
+      "end": 40.3,
+      "probability": 0.9313884377479553,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 40.54,
+      "end": 40.66,
+      "probability": 0.9951727986335754,
+      "source": "small.en original"
+    },
+    {
+      "word": " hollow",
+      "start": 40.66,
+      "end": 41.0,
+      "probability": 0.9782211184501648,
+      "source": "small.en original"
+    },
+    {
+      "word": " cannonball",
+      "start": 41.0,
+      "end": 41.56,
+      "probability": 0.7921372056007385,
+      "source": "small.en original"
+    },
+    {
+      "word": " packed",
+      "start": 41.56,
+      "end": 41.88,
+      "probability": 0.9634509086608887,
+      "source": "small.en original"
+    },
+    {
+      "word": " with",
+      "start": 41.88,
+      "end": 42.1,
+      "probability": 0.9989532232284546,
+      "source": "small.en original"
+    },
+    {
+      "word": " burning",
+      "start": 42.1,
+      "end": 42.46,
+      "probability": 0.9955981373786926,
+      "source": "small.en original"
+    },
+    {
+      "word": " tar",
+      "start": 42.46,
+      "end": 42.74,
+      "probability": 0.9979915618896484,
+      "source": "small.en original"
+    },
+    {
+      "word": " and",
+      "start": 42.74,
+      "end": 43.0,
+      "probability": 0.969510018825531,
+      "source": "small.en original"
+    },
+    {
+      "word": " punched",
+      "start": 43.0,
+      "end": 43.3,
+      "probability": 0.9842901825904846,
+      "source": "small.en original"
+    },
+    {
+      "word": " full",
+      "start": 43.3,
+      "end": 43.68,
+      "probability": 0.9919913411140442,
+      "source": "small.en original"
+    },
+    {
+      "word": " of",
+      "start": 43.68,
+      "end": 43.84,
+      "probability": 0.995915949344635,
+      "source": "small.en original"
+    },
+    {
+      "word": " holes,",
+      "start": 43.84,
+      "end": 44.12,
+      "probability": 0.9927035570144653,
+      "source": "small.en original"
+    },
+    {
+      "word": " so",
+      "start": 44.22,
+      "end": 44.44,
+      "probability": 0.9767048954963684,
+      "source": "small.en original"
+    },
+    {
+      "word": " it",
+      "start": 44.44,
+      "end": 44.58,
+      "probability": 0.981860339641571,
+      "source": "small.en original"
+    },
+    {
+      "word": " spat",
+      "start": 44.58,
+      "end": 44.92,
+      "probability": 0.9755040407180786,
+      "source": "small.en original"
+    },
+    {
+      "word": " fire",
+      "start": 44.92,
+      "end": 45.3,
+      "probability": 0.6182124614715576,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 45.3,
+      "end": 45.48,
+      "probability": 0.9964731335639954,
+      "source": "small.en original"
+    },
+    {
+      "word": " whole",
+      "start": 45.48,
+      "end": 45.76,
+      "probability": 0.9976588487625122,
+      "source": "small.en original"
+    },
+    {
+      "word": " way",
+      "start": 45.76,
+      "end": 45.98,
+      "probability": 0.9971688389778137,
+      "source": "small.en original"
+    },
+    {
+      "word": " over",
+      "start": 45.98,
+      "end": 46.22,
+      "probability": 0.9984470009803772,
+      "source": "small.en original"
+    },
+    {
+      "word": " and",
+      "start": 46.22,
+      "end": 46.46,
+      "probability": 0.952083945274353,
+      "source": "small.en original"
+    },
+    {
+      "word": " turned",
+      "start": 46.46,
+      "end": 46.66,
+      "probability": 0.985554575920105,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 46.66,
+      "end": 46.82,
+      "probability": 0.9982441663742065,
+      "source": "small.en original"
+    },
+    {
+      "word": " entire",
+      "start": 46.82,
+      "end": 47.24,
+      "probability": 0.9989583492279053,
+      "source": "small.en original"
+    },
+    {
+      "word": " Navy",
+      "start": 47.24,
+      "end": 47.54,
+      "probability": 0.6936866641044617,
+      "source": "small.en original"
+    },
+    {
+      "word": " ship",
+      "start": 47.54,
+      "end": 47.88,
+      "probability": 0.9857881665229797,
+      "source": "small.en original"
+    },
+    {
+      "word": " into",
+      "start": 47.88,
+      "end": 48.1,
+      "probability": 0.9983012676239014,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 48.1,
+      "end": 48.3,
+      "probability": 0.9993236064910889,
+      "source": "small.en original"
+    },
+    {
+      "word": " torch.",
+      "start": 48.3,
+      "end": 48.62,
+      "probability": 0.9989303946495056,
+      "source": "small.en original"
+    },
+    {
+      "word": " Eventually,",
+      "start": 48.96,
+      "end": 49.32,
+      "probability": 0.9973982572555542,
+      "source": "small.en original"
+    },
+    {
+      "word": " ships",
+      "start": 49.62,
+      "end": 49.8,
+      "probability": 0.9883812069892883,
+      "source": "small.en original"
+    },
+    {
+      "word": " advanced",
+      "start": 49.8,
+      "end": 50.16,
+      "probability": 0.9901826977729797,
+      "source": "small.en original"
+    },
+    {
+      "word": " from",
+      "start": 50.16,
+      "end": 50.46,
+      "probability": 0.9984353184700012,
+      "source": "small.en original"
+    },
+    {
+      "word": " wood",
+      "start": 50.46,
+      "end": 50.72,
+      "probability": 0.998690664768219,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 50.72,
+      "end": 50.96,
+      "probability": 0.9979043006896973,
+      "source": "small.en original"
+    },
+    {
+      "word": " iron,",
+      "start": 50.96,
+      "end": 51.28,
+      "probability": 0.9989593029022217,
+      "source": "small.en original"
+    },
+    {
+      "word": " and",
+      "start": 51.48,
+      "end": 51.64,
+      "probability": 0.9966380596160889,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 51.64,
+      "end": 51.74,
+      "probability": 0.9985288381576538,
+      "source": "small.en original"
+    },
+    {
+      "word": " fireballs",
+      "start": 51.74,
+      "end": 52.18,
+      "probability": 0.9732658863067627,
+      "source": "small.en original"
+    },
+    {
+      "word": " just",
+      "start": 52.18,
+      "end": 52.42,
+      "probability": 0.9916097521781921,
+      "source": "small.en original"
+    },
+    {
+      "word": " bounced",
+      "start": 52.42,
+      "end": 52.74,
+      "probability": 0.9964203834533691,
+      "source": "small.en original"
+    },
+    {
+      "word": " off.",
+      "start": 52.74,
+      "end": 53.1,
+      "probability": 0.998796820640564,
+      "source": "small.en original"
+    },
+    {
+      "word": " So,",
+      "start": 53.38,
+      "end": 53.58,
+      "probability": 0.9942139983177185,
+      "source": "small.en original"
+    },
+    {
+      "word": " America",
+      "start": 54.04,
+      "end": 54.2,
+      "probability": 0.9894430637359619,
+      "source": "small.en original"
+    },
+    {
+      "word": " built",
+      "start": 54.2,
+      "end": 54.54,
+      "probability": 0.9980066418647766,
+      "source": "small.en original"
+    },
+    {
+      "word": " the",
+      "start": 54.54,
+      "end": 54.78,
+      "probability": 0.9947486519813538,
+      "source": "small.en original"
+    },
+    {
+      "word": " Rodman",
+      "start": 54.78,
+      "end": 55.2,
+      "probability": 0.9681636989116669,
+      "source": "small.en original"
+    },
+    {
+      "word": " Gun,",
+      "start": 55.2,
+      "end": 55.46,
+      "probability": 0.6052934527397156,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 55.62,
+      "end": 55.8,
+      "probability": 0.9966116547584534,
+      "source": "small.en original"
+    },
+    {
+      "word": " cannon",
+      "start": 55.8,
+      "end": 56.06,
+      "probability": 0.9713314771652222,
+      "source": "small.en original"
+    },
+    {
+      "word": " that",
+      "start": 56.06,
+      "end": 56.28,
+      "probability": 0.9976518750190735,
+      "source": "small.en original"
+    },
+    {
+      "word": " fired",
+      "start": 56.28,
+      "end": 56.52,
+      "probability": 0.9992005228996277,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 56.52,
+      "end": 56.68,
+      "probability": 0.9987751841545105,
+      "source": "small.en original"
+    },
+    {
+      "word": " single",
+      "start": 56.68,
+      "end": 57.06,
+      "probability": 0.9994518160820007,
+      "source": "small.en original"
+    },
+    {
+      "word": " ball",
+      "start": 57.06,
+      "end": 57.4,
+      "probability": 0.9948217868804932,
+      "source": "small.en original"
+    },
+    {
+      "word": " weighing",
+      "start": 57.4,
+      "end": 57.7,
+      "probability": 0.8675060272216797,
+      "source": "small.en original"
+    },
+    {
+      "word": " over",
+      "start": 57.7,
+      "end": 58.0,
+      "probability": 0.9940884113311768,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 58.0,
+      "end": 58.14,
+      "probability": 0.5304524302482605,
+      "source": "small.en original"
+    },
+    {
+      "word": " thousand",
+      "start": 58.14,
+      "end": 58.58,
+      "probability": 0.9690937399864197,
+      "source": "small.en original"
+    },
+    {
+      "word": " pounds,",
+      "start": 58.58,
+      "end": 59.06,
+      "probability": 0.997651994228363,
+      "source": "small.en original"
+    },
+    {
+      "word": " made",
+      "start": 59.24,
+      "end": 59.48,
+      "probability": 0.9934188723564148,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 59.48,
+      "end": 59.68,
+      "probability": 0.9980450868606567,
+      "source": "small.en original"
+    },
+    {
+      "word": " punch",
+      "start": 59.68,
+      "end": 59.88,
+      "probability": 0.9960438013076782,
+      "source": "small.en original"
+    },
+    {
+      "word": " a",
+      "start": 59.88,
+      "end": 60.1,
+      "probability": 0.9963192939758301,
+      "source": "small.en original"
+    },
+    {
+      "word": " hole",
+      "start": 60.1,
+      "end": 60.26,
+      "probability": 0.9972309470176697,
+      "source": "small.en original"
+    },
+    {
+      "word": " in",
+      "start": 60.26,
+      "end": 60.44,
+      "probability": 0.9960673451423645,
+      "source": "small.en original"
+    },
+    {
+      "word": " an",
+      "start": 60.44,
+      "end": 60.6,
+      "probability": 0.992259681224823,
+      "source": "small.en original"
+    },
+    {
+      "word": " iron",
+      "start": 60.6,
+      "end": 60.8,
+      "probability": 0.8884926438331604,
+      "source": "small.en original"
+    },
+    {
+      "word": " warship",
+      "start": 60.8,
+      "end": 61.32,
+      "probability": 0.9270517528057098,
+      "source": "small.en original"
+    },
+    {
+      "word": " big",
+      "start": 61.32,
+      "end": 61.58,
+      "probability": 0.9955989122390747,
+      "source": "small.en original"
+    },
+    {
+      "word": " enough",
+      "start": 61.58,
+      "end": 61.8,
+      "probability": 0.9995655417442322,
+      "source": "small.en original"
+    },
+    {
+      "word": " to",
+      "start": 61.8,
+      "end": 62.0,
+      "probability": 0.9972672462463379,
+      "source": "small.en original"
+    },
+    {
+      "word": " sink",
+      "start": 62.0,
+      "end": 62.32,
+      "probability": 0.9944842457771301,
+      "source": "small.en original"
+    },
+    {
+      "word": " it",
+      "start": 62.32,
+      "end": 62.5,
+      "probability": 0.9864850044250488,
+      "source": "small.en original"
+    },
+    {
+      "word": " in",
+      "start": 62.5,
+      "end": 62.66,
+      "probability": 0.9900357723236084,
+      "source": "small.en original"
+    },
+    {
+      "word": " one",
+      "start": 62.66,
+      "end": 62.94,
+      "probability": 0.9931554198265076,
+      "source": "small.en original"
+    },
+    {
+      "word": " shot.",
+      "start": 62.94,
+      "end": 63.28,
+      "probability": 0.9978591799736023,
+      "source": "small.en original"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "original": {
+    "id": "t3OXkhlI6NQ",
+    "token_index": "119",
+    "token": "Jerry",
+    "start": "31.56",
+    "end": "31.56",
+    "reason": "invalid duration"
+  },
+  "clip_start": 29.56,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " The",
+      "start": 29.56,
+      "end": 29.76,
+      "probability": 0.536711573600769
+    },
+    {
+      "word": " happier",
+      "start": 29.76,
+      "end": 29.76,
+      "probability": 0.9569021463394165
+    },
+    {
+      "word": " the",
+      "start": 29.76,
+      "end": 29.92,
+      "probability": 0.9807727336883545
+    },
+    {
+      "word": " memory,",
+      "start": 29.92,
+      "end": 30.2,
+      "probability": 0.9982130527496338
+    },
+    {
+      "word": " the",
+      "start": 30.44,
+      "end": 30.46,
+      "probability": 0.9964721202850342
+    },
+    {
+      "word": " more",
+      "start": 30.46,
+      "end": 30.66,
+      "probability": 0.9989232420921326
+    },
+    {
+      "word": " it",
+      "start": 30.66,
+      "end": 30.78,
+      "probability": 0.9970747232437134
+    },
+    {
+      "word": " pays.",
+      "start": 30.78,
+      "end": 31.1,
+      "probability": 0.9966283440589905
+    },
+    {
+      "word": " Jerry",
+      "start": 31.48,
+      "end": 31.56,
+      "probability": 0.9321771264076233
+    },
+    {
+      "word": " only",
+      "start": 31.56,
+      "end": 31.82,
+      "probability": 0.9923648834228516
+    },
+    {
+      "word": " sold",
+      "start": 31.82,
+      "end": 32.14,
+      "probability": 0.9971935153007507
+    },
+    {
+      "word": " his",
+      "start": 32.14,
+      "end": 32.38,
+      "probability": 0.9922159314155579
+    },
+    {
+      "word": " to",
+      "start": 32.38,
+      "end": 32.56,
+      "probability": 0.9833773374557495
+    },
+    {
+      "word": " cover",
+      "start": 32.56,
+      "end": 32.8,
+      "probability": 0.9966011047363281
+    },
+    {
+      "word": " rent.",
+      "start": 32.8,
+      "end": 33.1,
+      "probability": 0.9602446556091309
+    }
+  ]
+}

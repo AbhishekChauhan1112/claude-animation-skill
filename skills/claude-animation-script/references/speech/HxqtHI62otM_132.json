@@ -1,0 +1,86 @@
+{
+  "original": {
+    "id": "HxqtHI62otM",
+    "token_index": "132",
+    "token": "nobody",
+    "start": "37.58",
+    "end": "37.58",
+    "reason": "invalid duration"
+  },
+  "clip_start": 35.58,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " seconds.",
+      "start": 35.58,
+      "end": 35.82,
+      "probability": 0.0724882110953331
+    },
+    {
+      "word": " Wait,",
+      "start": 36.06,
+      "end": 36.22,
+      "probability": 0.8194934725761414
+    },
+    {
+      "word": " what?",
+      "start": 36.46,
+      "end": 36.6,
+      "probability": 0.9759020209312439
+    },
+    {
+      "word": " Well,",
+      "start": 36.88,
+      "end": 37.08,
+      "probability": 0.9476709365844727
+    },
+    {
+      "word": " nobody",
+      "start": 37.58,
+      "end": 37.58,
+      "probability": 0.97649085521698
+    },
+    {
+      "word": " can",
+      "start": 37.58,
+      "end": 37.82,
+      "probability": 0.9966593980789185
+    },
+    {
+      "word": " explain",
+      "start": 37.82,
+      "end": 38.2,
+      "probability": 0.9901517033576965
+    },
+    {
+      "word": " it.",
+      "start": 38.2,
+      "end": 38.4,
+      "probability": 0.9918718338012695
+    },
+    {
+      "word": " But",
+      "start": 38.52,
+      "end": 38.62,
+      "probability": 0.9783005118370056
+    },
+    {
+      "word": " within",
+      "start": 38.62,
+      "end": 38.82,
+      "probability": 0.9650111198425293
+    },
+    {
+      "word": " a",
+      "start": 38.82,
+      "end": 38.96,
+      "probability": 0.9939656853675842
+    },
+    {
+      "word": " year\u2026",
+      "start": 38.96,
+      "end": 39.42,
+      "probability": 0.5304469428956509
+    }
+  ]
+}

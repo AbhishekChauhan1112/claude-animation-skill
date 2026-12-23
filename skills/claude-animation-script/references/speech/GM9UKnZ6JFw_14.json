@@ -1,0 +1,122 @@
+{
+  "original": {
+    "id": "GM9UKnZ6JFw",
+    "token_index": "14",
+    "token": "people",
+    "start": "3.82",
+    "end": "3.82",
+    "reason": "invalid duration"
+  },
+  "clip_start": 1.8199999999999998,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " bell",
+      "start": 1.82,
+      "end": 2.08,
+      "probability": 0.521647572517395
+    },
+    {
+      "word": " tied",
+      "start": 2.08,
+      "end": 2.34,
+      "probability": 0.9551346898078918
+    },
+    {
+      "word": " to",
+      "start": 2.34,
+      "end": 2.5,
+      "probability": 0.981505811214447
+    },
+    {
+      "word": " his",
+      "start": 2.5,
+      "end": 2.64,
+      "probability": 0.9746025800704956
+    },
+    {
+      "word": " finger.",
+      "start": 2.64,
+      "end": 2.92,
+      "probability": 0.9289464950561523
+    },
+    {
+      "word": " You",
+      "start": 3.22,
+      "end": 3.22,
+      "probability": 0.8565225601196289
+    },
+    {
+      "word": " see,",
+      "start": 3.22,
+      "end": 3.42,
+      "probability": 0.9967045187950134
+    },
+    {
+      "word": " people",
+      "start": 3.84,
+      "end": 3.84,
+      "probability": 0.9884097576141357
+    },
+    {
+      "word": " were",
+      "start": 3.84,
+      "end": 4.02,
+      "probability": 0.9794783592224121
+    },
+    {
+      "word": " so",
+      "start": 4.02,
+      "end": 4.34,
+      "probability": 0.9493847489356995
+    },
+    {
+      "word": " scared",
+      "start": 4.34,
+      "end": 4.74,
+      "probability": 0.9908255934715271
+    },
+    {
+      "word": " of",
+      "start": 4.74,
+      "end": 4.88,
+      "probability": 0.9928145408630371
+    },
+    {
+      "word": " waking",
+      "start": 4.88,
+      "end": 5.06,
+      "probability": 0.9955991506576538
+    },
+    {
+      "word": " up",
+      "start": 5.06,
+      "end": 5.32,
+      "probability": 0.9882311224937439
+    },
+    {
+      "word": " in",
+      "start": 5.32,
+      "end": 5.44,
+      "probability": 0.9887233972549438
+    },
+    {
+      "word": " a",
+      "start": 5.44,
+      "end": 5.54,
+      "probability": 0.9839147329330444
+    },
+    {
+      "word": " coffin",
+      "start": 5.54,
+      "end": 5.72,
+      "probability": 0.5393506288528442
+    },
+    {
+      "word": "-",
+      "start": 5.72,
+      "end": 5.72,
+      "probability": 0.16992175579071045
+    }
+  ]
+}

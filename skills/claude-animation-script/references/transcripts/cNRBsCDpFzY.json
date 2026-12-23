@@ -1,0 +1,1507 @@
+{
+  "id": "cNRBsCDpFzY",
+  "model": "small.en",
+  "reviewed": false,
+  "words": [
+    {
+      "word": " Every",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.794488787651062
+    },
+    {
+      "word": " night",
+      "start": 0.28,
+      "end": 0.44,
+      "probability": 0.9966476559638977
+    },
+    {
+      "word": " at",
+      "start": 0.44,
+      "end": 0.6,
+      "probability": 0.9889735579490662
+    },
+    {
+      "word": " nine,",
+      "start": 0.6,
+      "end": 0.86,
+      "probability": 0.5234113931655884
+    },
+    {
+      "word": " she",
+      "start": 1.2,
+      "end": 1.22,
+      "probability": 0.9854625463485718
+    },
+    {
+      "word": " turns",
+      "start": 1.22,
+      "end": 1.48,
+      "probability": 0.9973524808883667
+    },
+    {
+      "word": " off",
+      "start": 1.48,
+      "end": 1.7,
+      "probability": 0.986503005027771
+    },
+    {
+      "word": " the",
+      "start": 1.7,
+      "end": 1.84,
+      "probability": 0.983526885509491
+    },
+    {
+      "word": " lighthouse",
+      "start": 1.84,
+      "end": 2.14,
+      "probability": 0.9300745129585266
+    },
+    {
+      "word": " for",
+      "start": 2.14,
+      "end": 2.4,
+      "probability": 0.9938738346099854
+    },
+    {
+      "word": " exactly",
+      "start": 2.4,
+      "end": 2.84,
+      "probability": 0.9930725693702698
+    },
+    {
+      "word": " three",
+      "start": 2.84,
+      "end": 3.26,
+      "probability": 0.9158405661582947
+    },
+    {
+      "word": " seconds.",
+      "start": 3.26,
+      "end": 3.8,
+      "probability": 0.9987298846244812
+    },
+    {
+      "word": " And",
+      "start": 4.2,
+      "end": 4.28,
+      "probability": 0.9449401497840881
+    },
+    {
+      "word": " ships",
+      "start": 4.28,
+      "end": 4.62,
+      "probability": 0.9811705350875854
+    },
+    {
+      "word": " keep",
+      "start": 4.62,
+      "end": 4.88,
+      "probability": 0.9952473044395447
+    },
+    {
+      "word": " crashing.",
+      "start": 4.88,
+      "end": 5.4,
+      "probability": 0.9981513619422913
+    },
+    {
+      "word": " She",
+      "start": 5.8,
+      "end": 5.88,
+      "probability": 0.9914935827255249
+    },
+    {
+      "word": " counts",
+      "start": 5.88,
+      "end": 6.1,
+      "probability": 0.9929196238517761
+    },
+    {
+      "word": " to",
+      "start": 6.1,
+      "end": 6.28,
+      "probability": 0.9970692992210388
+    },
+    {
+      "word": " three,",
+      "start": 6.28,
+      "end": 6.56,
+      "probability": 0.9916341304779053
+    },
+    {
+      "word": " then",
+      "start": 6.78,
+      "end": 6.88,
+      "probability": 0.9792913794517517
+    },
+    {
+      "word": " flips",
+      "start": 6.88,
+      "end": 7.18,
+      "probability": 0.993504524230957
+    },
+    {
+      "word": " it",
+      "start": 7.18,
+      "end": 7.34,
+      "probability": 0.9963651895523071
+    },
+    {
+      "word": " back",
+      "start": 7.34,
+      "end": 7.48,
+      "probability": 0.9973005652427673
+    },
+    {
+      "word": " on",
+      "start": 7.48,
+      "end": 7.74,
+      "probability": 0.9966752529144287
+    },
+    {
+      "word": " like",
+      "start": 7.74,
+      "end": 7.9,
+      "probability": 0.9514576196670532
+    },
+    {
+      "word": " nothing",
+      "start": 7.9,
+      "end": 8.26,
+      "probability": 0.9978088736534119
+    },
+    {
+      "word": " happened.",
+      "start": 8.26,
+      "end": 8.68,
+      "probability": 0.9975333213806152
+    },
+    {
+      "word": " So",
+      "start": 8.9,
+      "end": 8.98,
+      "probability": 0.9851759672164917
+    },
+    {
+      "word": " the",
+      "start": 8.98,
+      "end": 9.1,
+      "probability": 0.8889203667640686
+    },
+    {
+      "word": " harbor",
+      "start": 9.1,
+      "end": 9.28,
+      "probability": 0.1533191204071045
+    },
+    {
+      "word": " master",
+      "start": 9.28,
+      "end": 9.64,
+      "probability": 0.9492174983024597
+    },
+    {
+      "word": " climbs",
+      "start": 9.64,
+      "end": 9.96,
+      "probability": 0.9880487322807312
+    },
+    {
+      "word": " 200",
+      "start": 9.96,
+      "end": 10.42,
+      "probability": 0.8862418532371521
+    },
+    {
+      "word": " steps",
+      "start": 10.42,
+      "end": 10.92,
+      "probability": 0.997715950012207
+    },
+    {
+      "word": " to",
+      "start": 10.92,
+      "end": 11.16,
+      "probability": 0.9963468909263611
+    },
+    {
+      "word": " yell",
+      "start": 11.16,
+      "end": 11.38,
+      "probability": 0.9969525337219238
+    },
+    {
+      "word": " at",
+      "start": 11.38,
+      "end": 11.58,
+      "probability": 0.9987620115280151
+    },
+    {
+      "word": " her.",
+      "start": 11.58,
+      "end": 11.74,
+      "probability": 0.9973620772361755
+    },
+    {
+      "word": " It's",
+      "start": 11.98,
+      "end": 12.1,
+      "probability": 0.6116857901215553
+    },
+    {
+      "word": " a",
+      "start": 12.1,
+      "end": 12.24,
+      "probability": 0.9958018660545349
+    },
+    {
+      "word": " lighthouse,",
+      "start": 12.24,
+      "end": 12.68,
+      "probability": 0.9716572761535645
+    },
+    {
+      "word": " Etta!",
+      "start": 12.98,
+      "end": 13.1,
+      "probability": 0.5869047045707703
+    },
+    {
+      "word": " It",
+      "start": 13.32,
+      "end": 13.4,
+      "probability": 0.9918652176856995
+    },
+    {
+      "word": " has",
+      "start": 13.4,
+      "end": 13.6,
+      "probability": 0.9983025789260864
+    },
+    {
+      "word": " one",
+      "start": 13.6,
+      "end": 13.94,
+      "probability": 0.9960070252418518
+    },
+    {
+      "word": " job!",
+      "start": 13.94,
+      "end": 14.4,
+      "probability": 0.9980746507644653
+    },
+    {
+      "word": " You'll",
+      "start": 14.82,
+      "end": 15.06,
+      "probability": 0.9289819598197937
+    },
+    {
+      "word": " thank",
+      "start": 15.06,
+      "end": 15.24,
+      "probability": 0.9951936602592468
+    },
+    {
+      "word": " me,",
+      "start": 15.24,
+      "end": 15.54,
+      "probability": 0.9984845519065857
+    },
+    {
+      "word": " she",
+      "start": 15.64,
+      "end": 15.8,
+      "probability": 0.9893976449966431
+    },
+    {
+      "word": " says,",
+      "start": 15.8,
+      "end": 16.12,
+      "probability": 0.9976605176925659
+    },
+    {
+      "word": " and",
+      "start": 16.36,
+      "end": 16.48,
+      "probability": 0.9802205562591553
+    },
+    {
+      "word": " offers",
+      "start": 16.48,
+      "end": 16.72,
+      "probability": 0.989108681678772
+    },
+    {
+      "word": " him",
+      "start": 16.72,
+      "end": 16.88,
+      "probability": 0.99491947889328
+    },
+    {
+      "word": " soup.",
+      "start": 16.88,
+      "end": 17.18,
+      "probability": 0.9921765923500061
+    },
+    {
+      "word": " The",
+      "start": 17.4,
+      "end": 17.44,
+      "probability": 0.9617035984992981
+    },
+    {
+      "word": " next",
+      "start": 17.44,
+      "end": 17.6,
+      "probability": 0.9990697503089905
+    },
+    {
+      "word": " night,",
+      "start": 17.6,
+      "end": 17.92,
+      "probability": 0.9994224309921265
+    },
+    {
+      "word": " off",
+      "start": 18.22,
+      "end": 18.36,
+      "probability": 0.9957081079483032
+    },
+    {
+      "word": " it",
+      "start": 18.36,
+      "end": 18.52,
+      "probability": 0.9950329065322876
+    },
+    {
+      "word": " goes",
+      "start": 18.52,
+      "end": 18.7,
+      "probability": 0.9995445609092712
+    },
+    {
+      "word": " again.",
+      "start": 18.7,
+      "end": 19.08,
+      "probability": 0.9985319375991821
+    },
+    {
+      "word": " So",
+      "start": 19.48,
+      "end": 19.56,
+      "probability": 0.987705647945404
+    },
+    {
+      "word": " he",
+      "start": 19.56,
+      "end": 19.7,
+      "probability": 0.9799700379371643
+    },
+    {
+      "word": " adds",
+      "start": 19.7,
+      "end": 19.86,
+      "probability": 0.9968646168708801
+    },
+    {
+      "word": " a",
+      "start": 19.86,
+      "end": 20.04,
+      "probability": 0.9942625164985657
+    },
+    {
+      "word": " sign.",
+      "start": 20.04,
+      "end": 20.32,
+      "probability": 0.9987887740135193
+    },
+    {
+      "word": " Then",
+      "start": 20.78,
+      "end": 20.84,
+      "probability": 0.9879839420318604
+    },
+    {
+      "word": " a",
+      "start": 20.84,
+      "end": 20.98,
+      "probability": 0.9904152154922485
+    },
+    {
+      "word": " padlock.",
+      "start": 20.98,
+      "end": 21.42,
+      "probability": 0.9960696399211884
+    },
+    {
+      "word": " Then",
+      "start": 21.78,
+      "end": 21.98,
+      "probability": 0.9961589574813843
+    },
+    {
+      "word": " a",
+      "start": 21.98,
+      "end": 22.26,
+      "probability": 0.9800460338592529
+    },
+    {
+      "word": " guard.",
+      "start": 22.26,
+      "end": 22.64,
+      "probability": 0.9938192963600159
+    },
+    {
+      "word": " By",
+      "start": 22.98,
+      "end": 23.14,
+      "probability": 0.990575909614563
+    },
+    {
+      "word": " Friday,",
+      "start": 23.14,
+      "end": 23.5,
+      "probability": 0.9974972605705261
+    },
+    {
+      "word": " the",
+      "start": 23.72,
+      "end": 23.86,
+      "probability": 0.9959957599639893
+    },
+    {
+      "word": " guard",
+      "start": 23.86,
+      "end": 24.14,
+      "probability": 0.9971216320991516
+    },
+    {
+      "word": " is",
+      "start": 24.14,
+      "end": 24.28,
+      "probability": 0.9989522695541382
+    },
+    {
+      "word": " counting",
+      "start": 24.28,
+      "end": 24.5,
+      "probability": 0.9964509010314941
+    },
+    {
+      "word": " along",
+      "start": 24.5,
+      "end": 24.78,
+      "probability": 0.9986458420753479
+    },
+    {
+      "word": " with",
+      "start": 24.78,
+      "end": 25.04,
+      "probability": 0.9992221593856812
+    },
+    {
+      "word": " her.",
+      "start": 25.04,
+      "end": 25.24,
+      "probability": 0.9992843270301819
+    },
+    {
+      "word": " Then",
+      "start": 25.44,
+      "end": 25.62,
+      "probability": 0.9953027963638306
+    },
+    {
+      "word": " another",
+      "start": 25.62,
+      "end": 26.08,
+      "probability": 0.9471651315689087
+    },
+    {
+      "word": " ship",
+      "start": 26.08,
+      "end": 26.38,
+      "probability": 0.9978389143943787
+    },
+    {
+      "word": " hits",
+      "start": 26.38,
+      "end": 26.58,
+      "probability": 0.9970520734786987
+    },
+    {
+      "word": " the",
+      "start": 26.58,
+      "end": 26.78,
+      "probability": 0.9985594153404236
+    },
+    {
+      "word": " rocks,",
+      "start": 26.78,
+      "end": 26.98,
+      "probability": 0.998172402381897
+    },
+    {
+      "word": " and",
+      "start": 27.08,
+      "end": 27.24,
+      "probability": 0.9975488781929016
+    },
+    {
+      "word": " the",
+      "start": 27.24,
+      "end": 27.36,
+      "probability": 0.9981825351715088
+    },
+    {
+      "word": " whole",
+      "start": 27.36,
+      "end": 27.64,
+      "probability": 0.9996912479400635
+    },
+    {
+      "word": " town",
+      "start": 27.64,
+      "end": 28.02,
+      "probability": 0.9996316432952881
+    },
+    {
+      "word": " blames",
+      "start": 28.02,
+      "end": 28.36,
+      "probability": 0.9988515377044678
+    },
+    {
+      "word": " her.",
+      "start": 28.36,
+      "end": 28.74,
+      "probability": 0.9989047050476074
+    },
+    {
+      "word": " So",
+      "start": 28.74,
+      "end": 29.22,
+      "probability": 0.7930052876472473
+    },
+    {
+      "word": " tonight",
+      "start": 29.22,
+      "end": 29.54,
+      "probability": 0.9652462601661682
+    },
+    {
+      "word": " is",
+      "start": 29.54,
+      "end": 29.88,
+      "probability": 0.9749464392662048
+    },
+    {
+      "word": " her",
+      "start": 29.88,
+      "end": 30.02,
+      "probability": 0.9970724582672119
+    },
+    {
+      "word": " last",
+      "start": 30.02,
+      "end": 30.34,
+      "probability": 0.9984186887741089
+    },
+    {
+      "word": " night.",
+      "start": 30.34,
+      "end": 30.68,
+      "probability": 0.9963118433952332
+    },
+    {
+      "word": " And",
+      "start": 30.94,
+      "end": 31.04,
+      "probability": 0.9033320546150208
+    },
+    {
+      "word": " he",
+      "start": 31.04,
+      "end": 31.14,
+      "probability": 0.9931347370147705
+    },
+    {
+      "word": " takes",
+      "start": 31.14,
+      "end": 31.34,
+      "probability": 0.9954565763473511
+    },
+    {
+      "word": " the",
+      "start": 31.34,
+      "end": 31.52,
+      "probability": 0.9980608820915222
+    },
+    {
+      "word": " ferry",
+      "start": 31.52,
+      "end": 31.74,
+      "probability": 0.6068344116210938
+    },
+    {
+      "word": " to",
+      "start": 31.74,
+      "end": 31.94,
+      "probability": 0.987147331237793
+    },
+    {
+      "word": " go",
+      "start": 31.94,
+      "end": 32.06,
+      "probability": 0.9911409616470337
+    },
+    {
+      "word": " pick",
+      "start": 32.06,
+      "end": 32.22,
+      "probability": 0.9892625212669373
+    },
+    {
+      "word": " up",
+      "start": 32.22,
+      "end": 32.38,
+      "probability": 0.9944897890090942
+    },
+    {
+      "word": " somebody",
+      "start": 32.38,
+      "end": 32.7,
+      "probability": 0.9822099208831787
+    },
+    {
+      "word": " normal.",
+      "start": 32.7,
+      "end": 33.06,
+      "probability": 0.9734939336776733
+    },
+    {
+      "word": " On",
+      "start": 33.38,
+      "end": 33.38,
+      "probability": 0.9780629277229309
+    },
+    {
+      "word": " the",
+      "start": 33.38,
+      "end": 33.48,
+      "probability": 0.9977939128875732
+    },
+    {
+      "word": " way",
+      "start": 33.48,
+      "end": 33.64,
+      "probability": 0.9978919625282288
+    },
+    {
+      "word": " back,",
+      "start": 33.64,
+      "end": 33.98,
+      "probability": 0.998711109161377
+    },
+    {
+      "word": " fog",
+      "start": 34.4,
+      "end": 34.46,
+      "probability": 0.9074819684028625
+    },
+    {
+      "word": " rolls",
+      "start": 34.46,
+      "end": 34.74,
+      "probability": 0.991148829460144
+    },
+    {
+      "word": " in",
+      "start": 34.74,
+      "end": 34.96,
+      "probability": 0.9972215890884399
+    },
+    {
+      "word": " so",
+      "start": 34.96,
+      "end": 35.32,
+      "probability": 0.9886043071746826
+    },
+    {
+      "word": " thick",
+      "start": 35.32,
+      "end": 35.68,
+      "probability": 0.9933352470397949
+    },
+    {
+      "word": " the",
+      "start": 35.68,
+      "end": 35.88,
+      "probability": 0.7176620364189148
+    },
+    {
+      "word": " captain",
+      "start": 35.88,
+      "end": 36.14,
+      "probability": 0.9008801579475403
+    },
+    {
+      "word": " can",
+      "start": 36.14,
+      "end": 36.36,
+      "probability": 0.996095597743988
+    },
+    {
+      "word": " only",
+      "start": 36.36,
+      "end": 36.64,
+      "probability": 0.99534672498703
+    },
+    {
+      "word": " see",
+      "start": 36.64,
+      "end": 36.94,
+      "probability": 0.9977701902389526
+    },
+    {
+      "word": " one",
+      "start": 36.94,
+      "end": 37.32,
+      "probability": 0.9893849492073059
+    },
+    {
+      "word": " thing.",
+      "start": 37.32,
+      "end": 37.72,
+      "probability": 0.9988014698028564
+    },
+    {
+      "word": " The",
+      "start": 38.14,
+      "end": 38.24,
+      "probability": 0.9682014584541321
+    },
+    {
+      "word": " lighthouse.",
+      "start": 38.24,
+      "end": 38.64,
+      "probability": 0.9946473240852356
+    },
+    {
+      "word": " He",
+      "start": 39.2,
+      "end": 39.34,
+      "probability": 0.9881817698478699
+    },
+    {
+      "word": " steers",
+      "start": 39.34,
+      "end": 39.68,
+      "probability": 0.9659100770950317
+    },
+    {
+      "word": " straight",
+      "start": 39.68,
+      "end": 40.12,
+      "probability": 0.9942203760147095
+    },
+    {
+      "word": " for",
+      "start": 40.12,
+      "end": 40.44,
+      "probability": 0.998121440410614
+    },
+    {
+      "word": " it.",
+      "start": 40.44,
+      "end": 40.66,
+      "probability": 0.9991225600242615
+    },
+    {
+      "word": " Then",
+      "start": 40.86,
+      "end": 41.06,
+      "probability": 0.9958637952804565
+    },
+    {
+      "word": " he",
+      "start": 41.06,
+      "end": 41.42,
+      "probability": 0.6732035279273987
+    },
+    {
+      "word": " sees",
+      "start": 41.42,
+      "end": 41.64,
+      "probability": 0.9952622652053833
+    },
+    {
+      "word": " another",
+      "start": 41.64,
+      "end": 41.96,
+      "probability": 0.9984151124954224
+    },
+    {
+      "word": " one.",
+      "start": 41.96,
+      "end": 42.28,
+      "probability": 0.9973382353782654
+    },
+    {
+      "word": " Same",
+      "start": 42.68,
+      "end": 42.82,
+      "probability": 0.9899865984916687
+    },
+    {
+      "word": " height,",
+      "start": 42.82,
+      "end": 43.12,
+      "probability": 0.9984808564186096
+    },
+    {
+      "word": " same",
+      "start": 43.54,
+      "end": 43.72,
+      "probability": 0.9973871111869812
+    },
+    {
+      "word": " glow.",
+      "start": 43.72,
+      "end": 44.06,
+      "probability": 0.9903602600097656
+    },
+    {
+      "word": " One",
+      "start": 44.46,
+      "end": 44.74,
+      "probability": 0.9891800880432129
+    },
+    {
+      "word": " is",
+      "start": 44.74,
+      "end": 45.06,
+      "probability": 0.9952608942985535
+    },
+    {
+      "word": " home.",
+      "start": 45.06,
+      "end": 45.36,
+      "probability": 0.9977026581764221
+    },
+    {
+      "word": " The",
+      "start": 45.4,
+      "end": 45.86,
+      "probability": 0.9828684329986572
+    },
+    {
+      "word": " other",
+      "start": 45.86,
+      "end": 46.06,
+      "probability": 0.9990676045417786
+    },
+    {
+      "word": " is",
+      "start": 46.06,
+      "end": 46.42,
+      "probability": 0.991482138633728
+    },
+    {
+      "word": " sitting",
+      "start": 46.42,
+      "end": 46.64,
+      "probability": 0.9984398484230042
+    },
+    {
+      "word": " on",
+      "start": 46.64,
+      "end": 46.84,
+      "probability": 0.9991081357002258
+    },
+    {
+      "word": " top",
+      "start": 46.84,
+      "end": 47.06,
+      "probability": 0.9945647716522217
+    },
+    {
+      "word": " of",
+      "start": 47.06,
+      "end": 47.18,
+      "probability": 0.9984866380691528
+    },
+    {
+      "word": " the",
+      "start": 47.18,
+      "end": 47.28,
+      "probability": 0.9973873496055603
+    },
+    {
+      "word": " rocks.",
+      "start": 47.28,
+      "end": 47.56,
+      "probability": 0.9988678693771362
+    },
+    {
+      "word": " Nobody",
+      "start": 47.94,
+      "end": 48.1,
+      "probability": 0.9848933815956116
+    },
+    {
+      "word": " knows",
+      "start": 48.1,
+      "end": 48.44,
+      "probability": 0.9975002408027649
+    },
+    {
+      "word": " which",
+      "start": 48.44,
+      "end": 48.74,
+      "probability": 0.9955494403839111
+    },
+    {
+      "word": " is",
+      "start": 48.74,
+      "end": 48.9,
+      "probability": 0.9982888102531433
+    },
+    {
+      "word": " which.",
+      "start": 48.9,
+      "end": 49.16,
+      "probability": 0.9972971081733704
+    },
+    {
+      "word": " Then",
+      "start": 49.5,
+      "end": 49.78,
+      "probability": 0.9959678649902344
+    },
+    {
+      "word": " the",
+      "start": 49.78,
+      "end": 50.08,
+      "probability": 0.8519964814186096
+    },
+    {
+      "word": " harbor",
+      "start": 50.08,
+      "end": 50.26,
+      "probability": 0.4224514365196228
+    },
+    {
+      "word": " master",
+      "start": 50.26,
+      "end": 50.64,
+      "probability": 0.9548428654670715
+    },
+    {
+      "word": " looks",
+      "start": 50.64,
+      "end": 50.9,
+      "probability": 0.9982125759124756
+    },
+    {
+      "word": " at",
+      "start": 50.9,
+      "end": 51.06,
+      "probability": 0.9987993240356445
+    },
+    {
+      "word": " his",
+      "start": 51.06,
+      "end": 51.18,
+      "probability": 0.9963544607162476
+    },
+    {
+      "word": " watch.",
+      "start": 51.18,
+      "end": 51.5,
+      "probability": 0.9992291927337646
+    },
+    {
+      "word": " 859.",
+      "start": 51.98,
+      "end": 52.54,
+      "probability": 0.6989943087100983
+    },
+    {
+      "word": " One",
+      "start": 52.92,
+      "end": 53.04,
+      "probability": 0.968610405921936
+    },
+    {
+      "word": " minute",
+      "start": 53.04,
+      "end": 53.18,
+      "probability": 0.9981327652931213
+    },
+    {
+      "word": " later,",
+      "start": 53.18,
+      "end": 53.58,
+      "probability": 0.9987894892692566
+    },
+    {
+      "word": " one",
+      "start": 53.74,
+      "end": 53.98,
+      "probability": 0.9965108036994934
+    },
+    {
+      "word": " of",
+      "start": 53.98,
+      "end": 54.08,
+      "probability": 0.9992256164550781
+    },
+    {
+      "word": " the",
+      "start": 54.08,
+      "end": 54.2,
+      "probability": 0.9992892742156982
+    },
+    {
+      "word": " lights",
+      "start": 54.2,
+      "end": 54.4,
+      "probability": 0.9974632263183594
+    },
+    {
+      "word": " goes",
+      "start": 54.4,
+      "end": 54.64,
+      "probability": 0.9953122138977051
+    },
+    {
+      "word": " out.",
+      "start": 54.64,
+      "end": 54.98,
+      "probability": 0.9993869066238403
+    },
+    {
+      "word": " One,",
+      "start": 55.42,
+      "end": 55.58,
+      "probability": 0.5080090761184692
+    },
+    {
+      "word": " two,",
+      "start": 55.9,
+      "end": 56.2,
+      "probability": 0.9904753565788269
+    },
+    {
+      "word": " three.",
+      "start": 56.66,
+      "end": 57.08,
+      "probability": 0.9985010623931885
+    },
+    {
+      "word": " That",
+      "start": 57.54,
+      "end": 57.68,
+      "probability": 0.955828070640564
+    },
+    {
+      "word": " one!",
+      "start": 57.68,
+      "end": 57.9,
+      "probability": 0.9970253109931946
+    },
+    {
+      "word": " Go",
+      "start": 57.9,
+      "end": 58.28,
+      "probability": 0.6945782899856567
+    },
+    {
+      "word": " to",
+      "start": 58.28,
+      "end": 58.4,
+      "probability": 0.9907591342926025
+    },
+    {
+      "word": " that",
+      "start": 58.4,
+      "end": 58.6,
+      "probability": 0.9870878458023071
+    },
+    {
+      "word": " one!",
+      "start": 58.6,
+      "end": 58.84,
+      "probability": 0.9944306015968323
+    },
+    {
+      "word": " The",
+      "start": 59.12,
+      "end": 59.22,
+      "probability": 0.9655871391296387
+    },
+    {
+      "word": " captain",
+      "start": 59.22,
+      "end": 59.48,
+      "probability": 0.8418577313423157
+    },
+    {
+      "word": " spins",
+      "start": 59.48,
+      "end": 59.94,
+      "probability": 0.9954089522361755
+    },
+    {
+      "word": " the",
+      "start": 59.94,
+      "end": 60.14,
+      "probability": 0.996536135673523
+    },
+    {
+      "word": " wheel,",
+      "start": 60.14,
+      "end": 60.36,
+      "probability": 0.9984760880470276
+    },
+    {
+      "word": " and",
+      "start": 60.54,
+      "end": 60.6,
+      "probability": 0.9850879311561584
+    },
+    {
+      "word": " the",
+      "start": 60.6,
+      "end": 60.72,
+      "probability": 0.973717451095581
+    },
+    {
+      "word": " rocks",
+      "start": 60.72,
+      "end": 60.94,
+      "probability": 0.9833346009254456
+    },
+    {
+      "word": " slide",
+      "start": 60.94,
+      "end": 61.34,
+      "probability": 0.9962872266769409
+    },
+    {
+      "word": " right",
+      "start": 61.34,
+      "end": 61.64,
+      "probability": 0.9561800956726074
+    },
+    {
+      "word": " past.",
+      "start": 61.64,
+      "end": 62.0,
+      "probability": 0.9744482636451721
+    },
+    {
+      "word": " Here's",
+      "start": 62.4,
+      "end": 62.6,
+      "probability": 0.9895643591880798
+    },
+    {
+      "word": " the",
+      "start": 62.6,
+      "end": 62.72,
+      "probability": 0.9986693859100342
+    },
+    {
+      "word": " trick.",
+      "start": 62.72,
+      "end": 62.98,
+      "probability": 0.9993316531181335
+    },
+    {
+      "word": " The",
+      "start": 63.3,
+      "end": 63.38,
+      "probability": 0.9884817600250244
+    },
+    {
+      "word": " other",
+      "start": 63.38,
+      "end": 63.68,
+      "probability": 0.9965303540229797
+    },
+    {
+      "word": " light",
+      "start": 63.68,
+      "end": 63.9,
+      "probability": 0.9906039834022522
+    },
+    {
+      "word": " is",
+      "start": 63.9,
+      "end": 64.14,
+      "probability": 0.9955388903617859
+    },
+    {
+      "word": " a",
+      "start": 64.14,
+      "end": 64.3,
+      "probability": 0.9985004663467407
+    },
+    {
+      "word": " bonfire.",
+      "start": 64.3,
+      "end": 64.94,
+      "probability": 0.9814135134220123
+    },
+    {
+      "word": " Thieves",
+      "start": 65.34,
+      "end": 65.5,
+      "probability": 0.9784844517707825
+    },
+    {
+      "word": " light",
+      "start": 65.5,
+      "end": 65.78,
+      "probability": 0.9949544072151184
+    },
+    {
+      "word": " it",
+      "start": 65.78,
+      "end": 65.9,
+      "probability": 0.9934784173965454
+    },
+    {
+      "word": " to",
+      "start": 65.9,
+      "end": 66.04,
+      "probability": 0.994788646697998
+    },
+    {
+      "word": " crash",
+      "start": 66.04,
+      "end": 66.38,
+      "probability": 0.9901070594787598
+    },
+    {
+      "word": " ships",
+      "start": 66.38,
+      "end": 66.7,
+      "probability": 0.9962855577468872
+    },
+    {
+      "word": " and",
+      "start": 66.7,
+      "end": 66.94,
+      "probability": 0.9855151176452637
+    },
+    {
+      "word": " rob",
+      "start": 66.94,
+      "end": 67.14,
+      "probability": 0.9945218563079834
+    },
+    {
+      "word": " them.",
+      "start": 67.14,
+      "end": 67.42,
+      "probability": 0.9986261129379272
+    },
+    {
+      "word": " Edda",
+      "start": 67.74,
+      "end": 67.9,
+      "probability": 0.6748272776603699
+    },
+    {
+      "word": " warned",
+      "start": 67.9,
+      "end": 68.22,
+      "probability": 0.9995684027671814
+    },
+    {
+      "word": " everyone.",
+      "start": 68.22,
+      "end": 68.86,
+      "probability": 0.9827694892883301
+    },
+    {
+      "word": " Nobody",
+      "start": 69.34,
+      "end": 69.56,
+      "probability": 0.9900407195091248
+    },
+    {
+      "word": " listened.",
+      "start": 69.56,
+      "end": 69.98,
+      "probability": 0.9968273043632507
+    },
+    {
+      "word": " So",
+      "start": 70.34,
+      "end": 70.46,
+      "probability": 0.9882447719573975
+    },
+    {
+      "word": " she",
+      "start": 70.46,
+      "end": 70.66,
+      "probability": 0.9412349462509155
+    },
+    {
+      "word": " did",
+      "start": 70.66,
+      "end": 70.82,
+      "probability": 0.9992419481277466
+    },
+    {
+      "word": " the",
+      "start": 70.82,
+      "end": 71.0,
+      "probability": 0.9942365288734436
+    },
+    {
+      "word": " one",
+      "start": 71.0,
+      "end": 71.26,
+      "probability": 0.9903896450996399
+    },
+    {
+      "word": " thing",
+      "start": 71.26,
+      "end": 71.54,
+      "probability": 0.9977684020996094
+    },
+    {
+      "word": " a",
+      "start": 71.54,
+      "end": 71.76,
+      "probability": 0.9932622313499451
+    },
+    {
+      "word": " fire",
+      "start": 71.76,
+      "end": 72.06,
+      "probability": 0.9853386878967285
+    },
+    {
+      "word": " can't",
+      "start": 72.06,
+      "end": 72.6,
+      "probability": 0.9967096745967865
+    },
+    {
+      "word": " do.",
+      "start": 72.6,
+      "end": 72.82,
+      "probability": 0.9987500905990601
+    },
+    {
+      "word": " She",
+      "start": 73.12,
+      "end": 73.36,
+      "probability": 0.9932951331138611
+    },
+    {
+      "word": " blinked.",
+      "start": 73.36,
+      "end": 73.74,
+      "probability": 0.995708703994751
+    },
+    {
+      "word": " The",
+      "start": 74.3,
+      "end": 74.4,
+      "probability": 0.9814249277114868
+    },
+    {
+      "word": " only",
+      "start": 74.4,
+      "end": 74.7,
+      "probability": 0.9995859265327454
+    },
+    {
+      "word": " light",
+      "start": 74.7,
+      "end": 74.96,
+      "probability": 0.9971856474876404
+    },
+    {
+      "word": " you",
+      "start": 74.96,
+      "end": 75.12,
+      "probability": 0.9937893748283386
+    },
+    {
+      "word": " can",
+      "start": 75.12,
+      "end": 75.24,
+      "probability": 0.9980247020721436
+    },
+    {
+      "word": " trust",
+      "start": 75.24,
+      "end": 75.58,
+      "probability": 0.9988664388656616
+    },
+    {
+      "word": " is",
+      "start": 75.58,
+      "end": 75.9,
+      "probability": 0.9691076278686523
+    },
+    {
+      "word": " the",
+      "start": 75.9,
+      "end": 76.06,
+      "probability": 0.9966517090797424
+    },
+    {
+      "word": " one",
+      "start": 76.06,
+      "end": 76.26,
+      "probability": 0.998916745185852
+    },
+    {
+      "word": " that",
+      "start": 76.26,
+      "end": 76.44,
+      "probability": 0.9976892471313477
+    },
+    {
+      "word": " goes",
+      "start": 76.44,
+      "end": 76.7,
+      "probability": 0.9988722205162048
+    },
+    {
+      "word": " out.",
+      "start": 76.7,
+      "end": 77.02,
+      "probability": 0.9994710087776184
+    },
+    {
+      "word": " And",
+      "start": 77.34,
+      "end": 77.44,
+      "probability": 0.9847560524940491
+    },
+    {
+      "word": " that's",
+      "start": 77.44,
+      "end": 77.78,
+      "probability": 0.9974936544895172
+    },
+    {
+      "word": " why...",
+      "start": 77.78,
+      "end": 78.48,
+      "probability": 0.7555676102638245
+    }
+  ]
+}

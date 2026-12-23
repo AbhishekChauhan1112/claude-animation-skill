@@ -1,0 +1,104 @@
+{
+  "original": {
+    "id": "uvpU0esVoKc",
+    "token_index": "16",
+    "token": "You",
+    "start": "3.8",
+    "end": "3.8",
+    "reason": "invalid duration"
+  },
+  "clip_start": 1.7999999999999998,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " and",
+      "start": 1.8,
+      "end": 2.04,
+      "probability": 0.717257559299469
+    },
+    {
+      "word": " put",
+      "start": 2.04,
+      "end": 2.2,
+      "probability": 0.99617600440979
+    },
+    {
+      "word": " a",
+      "start": 2.2,
+      "end": 2.34,
+      "probability": 0.9936303496360779
+    },
+    {
+      "word": " fake",
+      "start": 2.34,
+      "end": 2.6,
+      "probability": 0.9907693266868591
+    },
+    {
+      "word": " one",
+      "start": 2.6,
+      "end": 2.8,
+      "probability": 0.9940471649169922
+    },
+    {
+      "word": " in",
+      "start": 2.8,
+      "end": 2.94,
+      "probability": 0.9919860363006592
+    },
+    {
+      "word": " its",
+      "start": 2.94,
+      "end": 3.06,
+      "probability": 0.9527548551559448
+    },
+    {
+      "word": " place.",
+      "start": 3.06,
+      "end": 3.4,
+      "probability": 0.9990338087081909
+    },
+    {
+      "word": " You",
+      "start": 3.78,
+      "end": 3.78,
+      "probability": 0.947195291519165
+    },
+    {
+      "word": " see,",
+      "start": 3.78,
+      "end": 4.0,
+      "probability": 0.99853515625
+    },
+    {
+      "word": " between",
+      "start": 4.48,
+      "end": 4.5,
+      "probability": 0.9913209080696106
+    },
+    {
+      "word": " the",
+      "start": 4.5,
+      "end": 4.68,
+      "probability": 0.9862691760063171
+    },
+    {
+      "word": " two",
+      "start": 4.68,
+      "end": 4.84,
+      "probability": 0.987586259841919
+    },
+    {
+      "word": " army's",
+      "start": 4.84,
+      "end": 5.24,
+      "probability": 0.6476054638624191
+    },
+    {
+      "word": " trenches,",
+      "start": 5.24,
+      "end": 5.56,
+      "probability": 0.9933103322982788
+    }
+  ]
+}

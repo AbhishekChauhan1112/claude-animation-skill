@@ -1,0 +1,98 @@
+{
+  "original": {
+    "id": "t3OXkhlI6NQ",
+    "token_index": "11",
+    "token": "You",
+    "start": "3.4",
+    "end": "3.4",
+    "reason": "invalid duration"
+  },
+  "clip_start": 1.4,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " To",
+      "start": 1.4,
+      "end": 1.72,
+      "probability": 0.0308696199208498
+    },
+    {
+      "word": " a",
+      "start": 1.72,
+      "end": 1.82,
+      "probability": 0.9090049862861633
+    },
+    {
+      "word": " stranger",
+      "start": 1.82,
+      "end": 2.26,
+      "probability": 0.9913444519042969
+    },
+    {
+      "word": " behind",
+      "start": 2.26,
+      "end": 2.62,
+      "probability": 0.9788766503334045
+    },
+    {
+      "word": " a",
+      "start": 2.62,
+      "end": 2.78,
+      "probability": 0.9878004789352417
+    },
+    {
+      "word": " counter",
+      "start": 2.78,
+      "end": 3.14,
+      "probability": 0.9977820515632629
+    },
+    {
+      "word": " you",
+      "start": 3.14,
+      "end": 3.4,
+      "probability": 0.5409505367279053
+    },
+    {
+      "word": " see",
+      "start": 3.4,
+      "end": 3.62,
+      "probability": 0.9975224137306213
+    },
+    {
+      "word": " memories",
+      "start": 3.62,
+      "end": 4.12,
+      "probability": 0.9767051339149475
+    },
+    {
+      "word": " are",
+      "start": 4.12,
+      "end": 4.32,
+      "probability": 0.9345434904098511
+    },
+    {
+      "word": " money",
+      "start": 4.32,
+      "end": 4.58,
+      "probability": 0.9977541565895081
+    },
+    {
+      "word": " here.",
+      "start": 4.58,
+      "end": 4.94,
+      "probability": 0.9769173860549927
+    },
+    {
+      "word": " There's",
+      "start": 4.94,
+      "end": 5.24,
+      "probability": 0.9966937303543091
+    },
+    {
+      "word": " a",
+      "start": 5.24,
+      "end": 5.34,
+      "probability": 0.990151584148407
+    }
+  ]
+}

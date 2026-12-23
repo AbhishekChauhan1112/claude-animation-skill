@@ -1,0 +1,279 @@
+frame,candidates,change_x,change_y
+19,enter,,
+21,enter,,
+23,motion mouth,338,959
+25,image light,2,1084
+42,light,63,1255
+52,motion,706,1058
+53,light,611,1205
+59,motion,345,1387
+62,image,494,1106
+66,light,584,1647
+69,enter,,
+72,motion,354,1044
+74,switch,,
+75,mouth,,
+76,light,720,944
+92,image light switch,270,825
+96,enter,,
+98,enter,,
+101,eye,,
+102,light mouth,314,833
+104,mouth,,
+105,mouth,,
+107,eye,,
+110,enter,,
+117,mouth,,
+118,light,308,873
+119,mouth,,
+123,mouth,,
+124,mouth,,
+125,mouth,,
+132,enter,,
+135,enter,,
+136,eye mouth,,
+137,eye,,
+139,enter,,
+140,mouth,,
+142,enter,,
+143,mouth,,
+144,eye,,
+145,image light eye mouth,433,1092
+146,motion eye mouth,442,1133
+157,mouth,,
+158,mouth,,
+159,image motion switch,558,1133
+160,light,456,1446
+164,light,759,1387
+167,enter,,
+168,switch,,
+169,light mouth,103,730
+170,motion,486,517
+175,eye,,
+181,mouth,,
+183,mouth,,
+184,motion mouth,601,492
+193,image mouth,329,880
+194,mouth,,
+387,motion,468,1201
+405,light,194,663
+407,enter,,
+423,mouth,,
+424,mouth,,
+425,eye mouth,,
+426,eye mouth,,
+427,eye,,
+450,image,600,1224
+470,eye,,
+487,image,740,1102
+488,eye,,
+491,eye,,
+501,eye mouth,,
+502,eye,,
+503,mouth,,
+504,eye mouth,,
+506,eye,,
+507,mouth,,
+535,mouth,,
+536,light,478,800
+537,switch,,
+538,switch,,
+540,mouth,,
+544,light mouth,324,1083
+545,mouth,,
+546,eye,,
+549,eye,,
+551,light,417,336
+552,mouth,,
+570,switch,,
+571,eye mouth,,
+573,switch,,
+574,switch,,
+575,light mouth,234,680
+576,switch,,
+577,eye mouth,,
+578,eye mouth,,
+579,switch,,
+580,switch,,
+582,mouth,,
+595,light,6,756
+597,mouth,,
+598,eye mouth,,
+599,image light eye mouth,2,587
+600,switch,,
+602,light,2,462
+605,motion,462,1036
+634,light,568,211
+635,motion,518,388
+637,enter,,
+638,motion eye,400,368
+640,image,396,558
+654,eye,,
+657,eye,,
+659,mouth,,
+666,eye,,
+668,mouth,,
+669,mouth,,
+676,enter,,
+677,light,788,721
+678,switch,,
+679,switch,,
+680,switch,,
+681,eye mouth,,
+682,eye mouth,,
+683,eye mouth,,
+684,eye,,
+685,switch,,
+686,eye mouth,,
+687,mouth,,
+688,switch,,
+696,switch,,
+697,switch,,
+698,switch,,
+699,eye,,
+700,switch,,
+701,switch,,
+702,mouth,,
+703,mouth,,
+705,switch,,
+721,switch,,
+722,light,311,1212
+724,enter,,
+725,mouth,,
+729,eye,,
+730,eye,,
+735,mouth,,
+736,mouth,,
+741,eye,,
+742,mouth,,
+752,eye,,
+805,mouth,,
+806,mouth,,
+807,light,439,1309
+808,enter,,
+812,eye mouth,,
+814,switch,,
+815,switch,,
+818,mouth,,
+819,switch,,
+820,switch,,
+823,switch,,
+824,switch,,
+825,switch,,
+826,switch,,
+827,switch,,
+831,switch,,
+832,switch,,
+833,mouth,,
+834,mouth,,
+835,switch,,
+836,switch,,
+842,mouth,,
+847,switch,,
+887,switch,,
+892,light,257,1312
+894,enter,,
+896,eye,,
+901,switch,,
+902,switch,,
+903,switch,,
+905,eye mouth,,
+907,mouth,,
+908,mouth,,
+909,mouth,,
+910,mouth,,
+911,mouth,,
+942,enter,,
+944,enter,,
+946,mouth,,
+953,mouth,,
+954,mouth,,
+957,light,688,912
+958,enter,,
+968,eye,,
+990,mouth,,
+994,light,425,2
+995,enter,,
+1009,eye,,
+1017,mouth,,
+1018,mouth,,
+1021,mouth,,
+1022,image light,295,915
+1024,motion,306,863
+1057,enter,,
+1058,eye mouth,,
+1070,enter,,
+1081,enter,,
+1082,switch,,
+1083,switch,,
+1088,switch,,
+1097,eye,,
+1098,eye,,
+1099,eye,,
+1113,eye,,
+1117,light,483,795
+1126,enter,,
+1128,enter,,
+1129,eye mouth,,
+1130,eye mouth,,
+1131,mouth,,
+1133,eye mouth,,
+1134,eye mouth,,
+1136,enter,,
+1139,enter,,
+1141,enter,,
+1162,enter,,
+1164,switch,,
+1169,light motion,470,1571
+1218,enter,,
+1219,eye mouth,,
+1227,eye mouth,,
+1229,eye mouth,,
+1253,eye mouth,,
+1255,mouth,,
+1256,eye,,
+1257,light,613,968
+1263,light,655,1060
+1312,enter,,
+1315,eye mouth,,
+1316,eye mouth,,
+1317,eye mouth,,
+1321,eye mouth,,
+1322,eye mouth,,
+1324,eye mouth,,
+1325,mouth,,
+1327,eye,,
+1330,eye,,
+1338,eye,,
+1341,eye,,
+1344,mouth,,
+1347,mouth,,
+1348,mouth,,
+1350,eye mouth,,
+1365,eye mouth,,
+1366,eye mouth,,
+1373,eye,,
+1381,light,373,829
+1382,enter,,
+1384,enter,,
+1385,mouth,,
+1396,mouth,,
+1407,light,77,821
+1421,light,504,1584
+1422,image motion,901,453
+1452,motion,418,1316
+1462,light,2,1108
+1511,image,681,1266
+1513,motion,720,1189
+1588,light,522,1741
+1590,motion,2,1181
+1649,image light,901,1741
+1652,motion,348,1450
+1659,light,572,1677
+1670,light,460,877
+1751,light,495,396
+1786,motion,239,1474
+1794,image,546,1431
+1795,light,481,1385
+1840,light,2,394
+1861,light,885,744

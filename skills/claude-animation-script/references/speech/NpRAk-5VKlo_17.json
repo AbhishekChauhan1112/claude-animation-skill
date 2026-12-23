@@ -1,0 +1,86 @@
+{
+  "original": {
+    "id": "NpRAk-5VKlo",
+    "token_index": "17",
+    "token": "Mission",
+    "start": "4.58",
+    "end": "4.58",
+    "reason": "invalid duration"
+  },
+  "clip_start": 2.58,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " make",
+      "start": 2.58,
+      "end": 2.86,
+      "probability": 0.26557016372680664
+    },
+    {
+      "word": " it",
+      "start": 2.86,
+      "end": 3.0,
+      "probability": 0.9970619082450867
+    },
+    {
+      "word": " back",
+      "start": 3.0,
+      "end": 3.16,
+      "probability": 0.9957757592201233
+    },
+    {
+      "word": " to",
+      "start": 3.16,
+      "end": 3.34,
+      "probability": 0.9935065507888794
+    },
+    {
+      "word": " Earth.",
+      "start": 3.34,
+      "end": 3.58,
+      "probability": 0.7229097485542297
+    },
+    {
+      "word": " You",
+      "start": 3.92,
+      "end": 3.92,
+      "probability": 0.8880860805511475
+    },
+    {
+      "word": " see,",
+      "start": 3.92,
+      "end": 4.14,
+      "probability": 0.9977943897247314
+    },
+    {
+      "word": " mission",
+      "start": 4.44,
+      "end": 4.56,
+      "probability": 0.5397659540176392
+    },
+    {
+      "word": " control",
+      "start": 4.56,
+      "end": 4.98,
+      "probability": 0.9911342859268188
+    },
+    {
+      "word": " tells",
+      "start": 4.98,
+      "end": 5.28,
+      "probability": 0.9849936962127686
+    },
+    {
+      "word": " astronauts",
+      "start": 5.28,
+      "end": 5.82,
+      "probability": 0.9740769863128662
+    },
+    {
+      "word": " exactly",
+      "start": 5.82,
+      "end": 6.44,
+      "probability": 0.6212922930717468
+    }
+  ]
+}

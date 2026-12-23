@@ -1,0 +1,56 @@
+{
+  "original": {
+    "id": "_L3b4FICowI",
+    "token_index": "166",
+    "token": "Scientists",
+    "start": "54.14",
+    "end": "54.14",
+    "reason": "invalid duration"
+  },
+  "clip_start": 52.14,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " nothing",
+      "start": 52.14,
+      "end": 52.66,
+      "probability": 0.17264392971992493
+    },
+    {
+      "word": " changed.",
+      "start": 52.66,
+      "end": 53.32,
+      "probability": 0.9802263975143433
+    },
+    {
+      "word": " Scientists",
+      "start": 54.14,
+      "end": 54.14,
+      "probability": 0.9904471635818481
+    },
+    {
+      "word": " call",
+      "start": 54.14,
+      "end": 54.5,
+      "probability": 0.9948523640632629
+    },
+    {
+      "word": " it",
+      "start": 54.5,
+      "end": 54.7,
+      "probability": 0.9975977540016174
+    },
+    {
+      "word": " change",
+      "start": 54.7,
+      "end": 55.16,
+      "probability": 0.7367095351219177
+    },
+    {
+      "word": " blindness.",
+      "start": 55.16,
+      "end": 55.68,
+      "probability": 0.934436023235321
+    }
+  ]
+}

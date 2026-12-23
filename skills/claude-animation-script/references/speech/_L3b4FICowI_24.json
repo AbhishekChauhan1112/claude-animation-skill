@@ -1,0 +1,86 @@
+{
+  "original": {
+    "id": "_L3b4FICowI",
+    "token_index": "24",
+    "token": "Orange",
+    "start": "6.88",
+    "end": "6.88",
+    "reason": "invalid duration"
+  },
+  "clip_start": 4.88,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " the",
+      "start": 4.88,
+      "end": 4.94,
+      "probability": 0.346689373254776
+    },
+    {
+      "word": " room.",
+      "start": 4.94,
+      "end": 5.16,
+      "probability": 0.42034244537353516
+    },
+    {
+      "word": " His",
+      "start": 5.4,
+      "end": 5.5,
+      "probability": 0.9844927787780762
+    },
+    {
+      "word": " name",
+      "start": 5.5,
+      "end": 5.66,
+      "probability": 0.997294008731842
+    },
+    {
+      "word": " is",
+      "start": 5.66,
+      "end": 5.84,
+      "probability": 0.9957466721534729
+    },
+    {
+      "word": " Walter.",
+      "start": 5.84,
+      "end": 6.18,
+      "probability": 0.9605466723442078
+    },
+    {
+      "word": " Orange",
+      "start": 6.88,
+      "end": 6.88,
+      "probability": 0.9651730060577393
+    },
+    {
+      "word": " cap.",
+      "start": 6.88,
+      "end": 7.16,
+      "probability": 0.8458961248397827
+    },
+    {
+      "word": " Big",
+      "start": 7.54,
+      "end": 7.6,
+      "probability": 0.9947181344032288
+    },
+    {
+      "word": " mustache.",
+      "start": 7.6,
+      "end": 8.0,
+      "probability": 0.8702995181083679
+    },
+    {
+      "word": " Badge",
+      "start": 8.54,
+      "end": 8.66,
+      "probability": 0.8681678175926208
+    },
+    {
+      "word": " number.\"",
+      "start": 8.66,
+      "end": 8.86,
+      "probability": 0.34191659092903137
+    }
+  ]
+}

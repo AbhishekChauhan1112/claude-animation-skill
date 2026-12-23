@@ -1,0 +1,104 @@
+{
+  "original": {
+    "id": "lnYLIWP2l-I",
+    "token_index": "105",
+    "token": "The",
+    "start": "30.24",
+    "end": "30.24",
+    "reason": "invalid duration"
+  },
+  "clip_start": 28.24,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " So",
+      "start": 28.24,
+      "end": 28.38,
+      "probability": 0.2740393877029419
+    },
+    {
+      "word": " the",
+      "start": 28.38,
+      "end": 28.5,
+      "probability": 0.9913741946220398
+    },
+    {
+      "word": " gunpowder",
+      "start": 28.5,
+      "end": 29.02,
+      "probability": 0.9903075397014618
+    },
+    {
+      "word": " wouldn't",
+      "start": 29.02,
+      "end": 29.32,
+      "probability": 0.9964963793754578
+    },
+    {
+      "word": " go",
+      "start": 29.32,
+      "end": 29.42,
+      "probability": 0.999163031578064
+    },
+    {
+      "word": " off",
+      "start": 29.42,
+      "end": 29.64,
+      "probability": 0.9990498423576355
+    },
+    {
+      "word": " early",
+      "start": 29.64,
+      "end": 29.94,
+      "probability": 0.9963994026184082
+    },
+    {
+      "word": " the",
+      "start": 29.94,
+      "end": 30.24,
+      "probability": 0.6229584813117981
+    },
+    {
+      "word": " ball",
+      "start": 30.24,
+      "end": 30.48,
+      "probability": 0.9909681677818298
+    },
+    {
+      "word": " buried",
+      "start": 30.48,
+      "end": 30.84,
+      "probability": 0.9963907599449158
+    },
+    {
+      "word": " itself",
+      "start": 30.84,
+      "end": 31.18,
+      "probability": 0.9992062449455261
+    },
+    {
+      "word": " deep",
+      "start": 31.18,
+      "end": 31.58,
+      "probability": 0.9910334944725037
+    },
+    {
+      "word": " in",
+      "start": 31.58,
+      "end": 31.76,
+      "probability": 0.9948821067810059
+    },
+    {
+      "word": " the",
+      "start": 31.76,
+      "end": 31.86,
+      "probability": 0.9983928799629211
+    },
+    {
+      "word": " pirate",
+      "start": 31.86,
+      "end": 32.1,
+      "probability": 0.9253481030464172
+    }
+  ]
+}

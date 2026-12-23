@@ -1,0 +1,98 @@
+{
+  "original": {
+    "id": "Mz72MuPgnGY",
+    "token_index": "167",
+    "token": "sailors",
+    "start": "43.6",
+    "end": "43.6",
+    "reason": "invalid duration"
+  },
+  "clip_start": 41.6,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " rises",
+      "start": 41.6,
+      "end": 41.98,
+      "probability": 0.700793981552124
+    },
+    {
+      "word": " out",
+      "start": 41.98,
+      "end": 42.18,
+      "probability": 0.9872192144393921
+    },
+    {
+      "word": " of",
+      "start": 42.18,
+      "end": 42.28,
+      "probability": 0.9831641316413879
+    },
+    {
+      "word": " the",
+      "start": 42.28,
+      "end": 42.38,
+      "probability": 0.9965302348136902
+    },
+    {
+      "word": " dark.",
+      "start": 42.38,
+      "end": 42.68,
+      "probability": 0.994864284992218
+    },
+    {
+      "word": " You",
+      "start": 42.94,
+      "end": 42.94,
+      "probability": 0.9397416114807129
+    },
+    {
+      "word": " see,",
+      "start": 42.94,
+      "end": 43.16,
+      "probability": 0.9984661340713501
+    },
+    {
+      "word": " sailors",
+      "start": 43.6,
+      "end": 43.6,
+      "probability": 0.8530915379524231
+    },
+    {
+      "word": " really",
+      "start": 43.6,
+      "end": 44.06,
+      "probability": 0.9932757616043091
+    },
+    {
+      "word": " carried",
+      "start": 44.06,
+      "end": 44.42,
+      "probability": 0.9906238913536072
+    },
+    {
+      "word": " oil",
+      "start": 44.42,
+      "end": 44.72,
+      "probability": 0.9945197701454163
+    },
+    {
+      "word": " just",
+      "start": 44.72,
+      "end": 45.08,
+      "probability": 0.9781705737113953
+    },
+    {
+      "word": " for",
+      "start": 45.08,
+      "end": 45.32,
+      "probability": 0.9983727931976318
+    },
+    {
+      "word": " this.",
+      "start": 45.32,
+      "end": 45.52,
+      "probability": 0.9987320303916931
+    }
+  ]
+}

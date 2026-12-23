@@ -1,0 +1,83 @@
+import React from 'react';
+import {AbsoluteFill,Audio,staticFile,useCurrentFrame} from 'remotion';
+import {ThreeCanvas} from '@remotion/three';
+import {useThree} from '@react-three/fiber';
+import * as T from 'three';
+import {World,Box,Sign,Rod} from './World';
+import {Barrow,Sand,Magnet,Shade,Sieve} from './Props';
+import {Person} from './Art';
+import words from './words.json';
+const ramp=(a,b,f)=>Math.min(1,Math.max(0,(f-a)/(b-a)));
+const smooth=(a,b,f)=>{const t=ramp(a,b,f);return t*t*(3-2*t)};
+function Camera({f,pass,wx,gx,bx}:any){
+ const camera=useThree(s=>s.camera) as T.PerspectiveCamera;
+ const q=(a,b)=>smooth(a,b,f);
+ let X=0,Y=1.15,D=4.3,pan=.28,up=.44,roll=0,Z=0;
+ if(f<48){X=gx-.25;Y=1.26+.16*q(0,38);D=3.45-1.39*q(0,41);pan=-.87+.89*q(0,47);up=.14}
+ else if(f<99){X=.01;D=4.97+1.32*q(48,91);Y=1.07;pan=1.24-1.64*q(48,98);up=.56}
+ else if(f<150){X=wx+.58;D=5.29-.61*q(99,149);pan=-1.25+1.86*q(99,149);up=.28-.71*q(99,149);Y=1.08}
+ else if(f<197){X=wx+1.17;Y=.77;D=2.86-.45*q(150,184);up=1.23;pan=-.62+.94*q(150,196)}
+ else if(f<250){X=-.06;Y=1.28;D=2.73-.61*q(199,244);up=1.25+.61*q(198,247);pan=-.67+.97*q(197,249)}
+ else if(f<284){X=gx;Y=1.47;D=1.96-.32*q(250,264)+.18*q(265,283);up=.03}
+ else if(f<353){X=.04;Y=1.19;D=3.13-.49*q(285,310);up=.85;pan=.56-.82*q(285,350)}
+ else if(f<383){X=gx;Y=1.44;D=1.95+.29*q(353,382);up=-.02;roll=.032*q(353,368)}
+ else if(f<416){X=.02;Y=1.17;D=5.91-.42*q(383,415);pan=.79;up=.35}
+ else if(f<462){X=.76;Y=.76-.18*q(416,447);D=3.28-.42*q(416,447);pan=1.11-.85*q(416,459);up=.69+.59*q(416,452)}
+ else if(f<500){X=bx-.42+.42*q(462,494);Y=1.15;D=4.48-1.09*q(462,499);pan=.79-.77*q(462,496);up=-.31}
+ else if(f<557){X=bx;Y=1.43;D=2.34-.31*q(500,528)+.49*q(530,556);pan=.21-.4*q(500,556);up=.02}
+ else {X=-.32+.32*q(557,608);Y=1.07;D=3.74+2.57*q(557,591);pan=-.76+1.83*q(557,614);up=.89+1.72*q(557,599)}
+ camera.position.set(X+pan,Y+up,D);camera.lookAt(X,Y,Z);camera.rotateZ(roll);camera.updateMatrixWorld();
+ return null
+}
+function Cast({f,pass}:any){
+ const tip=(smooth(401,429,f)-smooth(444,465,f))*1.14,load=1-smooth(418,441,f);
+ const wx=f<99?-1.11:f<197?-1.78+.024*(f-99):f<557?-1.09:-.72;
+ const gx=f<48?.64:f<99?1.02:f<383?.14:1.15;
+ const bx=f<500?1.02-1.02*smooth(462,499,f):0,zboss=f<500?-2.35+2.35*smooth(462,499,f):0;
+ const guardAct=f<99?'suspect':f<250?'sift':f<284?'shock':f<353?'magnet':f<383?'shock':'suspect';
+ const cart=f<197?wx+1.19:.1;
+ const grip=(a:number[],b:number[],s:number)=>{
+  const elbow=[a[0]*.49+b[0]*.51+s*.09,(a[1]+b[1])*.5-.119,a[2]+.12];
+  return <group key={s}><Rod a={a} b={elbow} r={.019}/><Rod a={elbow} b={b} r={.019}/>{[a,elbow,b].map((pt,k)=><mesh key={k} position={pt as any}><sphereGeometry args={[[.026,.02,.054][k],12,10]}/><meshBasicMaterial color="#241629"/></mesh>)}<Rod a={[b[0]-.023,b[1]+.02,b[2]+.048]} b={[b[0]+.012,b[1]+.03,b[2]+.048]} r={.006} color="#dc9c76"/></group>;
+ };
+ const mx=-.29+.67*smooth(303,340,f),my=1.37-.196*smooth(285,308,f)+.19*smooth(339,352,f);
+ const push=f>=48&&f<197||f>=383&&f<462;
+ return <>
+ <Camera {...{f,pass,wx,gx,bx}}/>
+ {f<557?<World pass={pass} f={f}/>:<Hideout/>}
+ {push&&[-1,1].map(s=>grip([wx+s*.235,.984,.029],[cart+.39-1.37*Math.cos(tip)+.41*Math.sin(tip),.238+1.37*Math.sin(tip)+.41*Math.cos(tip),.18+.19*s],s))}
+ {f>=284&&f<353&&[-1,1].map(s=>grip([gx+s*.24,.98,-.238],[mx+s*.165,my-.034*s,.35],s))}
+ {f>=197&&f<250&&[-1,1].map(s=>grip([gx+s*.233-.07,.985,-.238],[-.08+.062*Math.sin(f*.55)+s*.263,1.21,.37],s))}
+ {f<99&&<group position={[1.56,.91,-.65]} rotation={[0,0,-1.54*smooth(30,58,f)]}>
+ <Box p={[-1.39,0,0]} s={[2.78,.107,.09]} c="#ffebae"/>
+ {Array.from({length:9},(_,i)=><Box key={i} p={[-.15-i*.305,0,.049]} s={[.145,.11,.008]} c="#e82b1a"/>)}</group>}
+ {f>=48&&f<462&&<Barrow x={cart} z={.18} tilt={tip} spin={-Math.max(0,f-99)*.024/.238} load={f>=197&&f<284?.32:load}/>}
+ {f>=197&&f<250&&<><Sieve f={f}/><Sand f={f} fall={false}/></>}
+ {f>=284&&f<353&&<Magnet x={mx} y={my} z={.35}/>}
+ {f>=418&&f<451&&<Sand f={f} fall/>}
+ {f>=427&&f<462&&<mesh position={[1.24,.01,.18]} scale={[.48*smooth(426,450,f),.219*smooth(426,450,f),.39*smooth(426,450,f)]}><sphereGeometry args={[1,18,10]}/><meshStandardMaterial color="#ffb429" flatShading/></mesh>}
+ {(push||f>=557)&&<><Person who="worker" x={wx} z={0} f={f} act={f>=99&&f<197?'walk':f>=401&&f<462?'tip':f>=557?'stand':'hold'} pass={pass}/><Shade x={wx} z={0} w={.87} d={.33}/></>}
+ {(f<99||f>=197&&f<416)&&<><Person who="guard" x={gx} z={-.26} f={f} act={guardAct} pass={pass} flip/><Shade x={gx} z={-.26} w={.85} d={.34}/></>}
+ {f>=462&&f<557&&<><Person who="boss" x={bx} z={zboss} f={f} act={f<500?'run':'yell'} pass={pass}/><Shade x={bx} z={zboss} w={.78} d={.37}/></>}
+ {f>=557&&[[.64,.11,-.09],[-.85,1.17,.14],[.88,1.46,-.26],[.31,-1.11,.25],[-1.48,-1.22,.1]].map(([x,z,r],j)=><group key={j} position={[x,0,z]} rotation={[0,r,0]}><Barrow x={0} z={0} load={0}/></group>)}
+ </>
+}
+function Hideout(){return <>
+ <color attach="background" args={['#142743']}/><hemisphereLight args={['#ffe9da','#7769a5',1.61]}/>
+ <directionalLight position={[-3,6,3]} intensity={3.03} color="#ffe2a8" castShadow shadow-mapSize={[1024,1024]}/>
+ <Box p={[0,1.6,-2.45]} s={[10,4,.14]} c="#142a49"/>
+ {Array.from({length:26},(_,i)=><group key={i}><Box p={[-5+i*.4,1.5,-2.32]} s={[.385,4,.11]} c={i%2?'#21465f':'#235271'}/><Box p={[0,-.067,-2.18+i*.33]} s={[12,.12,.322]} c={i%2?'#984e29':'#7b4028'}/></group>)}
+ <Box p={[0,1.05,-2.21]} s={[10,.17,.12]} c="#8c4625"/>
+ {[-1,1].map(s=><Box key={s} p={[s*1.91,1.74,-2.14]} s={[.18,4,.17]} r={[0,0,s*-.7]} c="#ad5729"/>)}
+ <Sign p={[0,2.33,-2.02]} w={2.55} h={.62} text="PRIVATE SHED" size={94} bg="#8b271b"/>
+ </>}
+export function Gatehouse({pass}:any){
+ const f=useCurrentFrame(),word=words.filter(w=>Number(w[1])<=f).at(-1);
+ return <AbsoluteFill style={{background:'#347ed1'}}>
+ <style>{'@font-face {font-family:Lato; font-weight:900; src:url("'+staticFile('Lato-Black.ttf')+'")}'}</style>
+ <Audio src={staticFile('voice.wav')}/><Audio src={staticFile('foley.wav')}/>
+ <ThreeCanvas width={1080} height={1920} shadows gl={{antialias:true,alpha:false,toneMapping:T.NoToneMapping,preserveDrawingBuffer:true}} camera={{fov:49,near:.04,far:65}}>
+ <Cast f={f} pass={pass}/></ThreeCanvas>
+ {word && f<Number(word[2])+5&&<div style={{position:'absolute',top:f>=197&&f<383||f>=500?1420:1320,width:'100%',textAlign:'center',fontFamily:'Lato',fontWeight:900,fontSize:79,color:'white',WebkitTextStroke:'14px #120d16',paintOrder:'stroke fill',textShadow:'2px 6px 0 #130e13',transform:'scale('+(1+.07*Math.exp(-.55*(f-Number(word[1]))))+')'}}>{word[0]}</div>}
+ </AbsoluteFill>
+}

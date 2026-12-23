@@ -1,0 +1,116 @@
+{
+  "original": {
+    "id": "t3OXkhlI6NQ",
+    "token_index": "111",
+    "token": "the",
+    "start": "29.42",
+    "end": "29.42",
+    "reason": "invalid duration"
+  },
+  "clip_start": 27.42,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " And",
+      "start": 27.42,
+      "end": 27.42,
+      "probability": 0.9140977263450623
+    },
+    {
+      "word": " since",
+      "start": 27.42,
+      "end": 27.66,
+      "probability": 0.9890149235725403
+    },
+    {
+      "word": " the",
+      "start": 27.66,
+      "end": 27.8,
+      "probability": 0.9873248338699341
+    },
+    {
+      "word": " rich",
+      "start": 27.8,
+      "end": 27.98,
+      "probability": 0.9928870797157288
+    },
+    {
+      "word": " only",
+      "start": 27.98,
+      "end": 28.26,
+      "probability": 0.9870043396949768
+    },
+    {
+      "word": " want",
+      "start": 28.26,
+      "end": 28.52,
+      "probability": 0.9931350946426392
+    },
+    {
+      "word": " the",
+      "start": 28.52,
+      "end": 28.66,
+      "probability": 0.9790121912956238
+    },
+    {
+      "word": " good",
+      "start": 28.66,
+      "end": 28.84,
+      "probability": 0.9663892984390259
+    },
+    {
+      "word": " stuff,",
+      "start": 28.84,
+      "end": 29.14,
+      "probability": 0.9956230521202087
+    },
+    {
+      "word": " the",
+      "start": 29.4,
+      "end": 29.44,
+      "probability": 0.9838385581970215
+    },
+    {
+      "word": " happier",
+      "start": 29.44,
+      "end": 29.72,
+      "probability": 0.9961890578269958
+    },
+    {
+      "word": " the",
+      "start": 29.72,
+      "end": 29.92,
+      "probability": 0.9855934977531433
+    },
+    {
+      "word": " memory,",
+      "start": 29.92,
+      "end": 30.2,
+      "probability": 0.9971888661384583
+    },
+    {
+      "word": " the",
+      "start": 30.44,
+      "end": 30.48,
+      "probability": 0.9953969120979309
+    },
+    {
+      "word": " more",
+      "start": 30.48,
+      "end": 30.66,
+      "probability": 0.9987126588821411
+    },
+    {
+      "word": " it",
+      "start": 30.66,
+      "end": 30.8,
+      "probability": 0.9968953132629395
+    },
+    {
+      "word": " pays.",
+      "start": 30.8,
+      "end": 31.04,
+      "probability": 0.9947400689125061
+    }
+  ]
+}

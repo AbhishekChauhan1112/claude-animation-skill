@@ -1,0 +1,1477 @@
+{
+  "id": "uvpU0esVoKc",
+  "model": "small.en",
+  "reviewed": false,
+  "words": [
+    {
+      "word": " He",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.7497379779815674
+    },
+    {
+      "word": " cut",
+      "start": 0.16,
+      "end": 0.34,
+      "probability": 0.992641270160675
+    },
+    {
+      "word": " down",
+      "start": 0.34,
+      "end": 0.52,
+      "probability": 0.9900926947593689
+    },
+    {
+      "word": " a",
+      "start": 0.52,
+      "end": 0.7,
+      "probability": 0.9880969524383545
+    },
+    {
+      "word": " tree",
+      "start": 0.7,
+      "end": 0.94,
+      "probability": 0.9968107342720032
+    },
+    {
+      "word": " on",
+      "start": 0.94,
+      "end": 1.1,
+      "probability": 0.9915748238563538
+    },
+    {
+      "word": " the",
+      "start": 1.1,
+      "end": 1.22,
+      "probability": 0.9920296669006348
+    },
+    {
+      "word": " battlefield",
+      "start": 1.22,
+      "end": 1.72,
+      "probability": 0.9830777049064636
+    },
+    {
+      "word": " and",
+      "start": 1.72,
+      "end": 2.08,
+      "probability": 0.6737860441207886
+    },
+    {
+      "word": " put",
+      "start": 2.08,
+      "end": 2.2,
+      "probability": 0.9970408082008362
+    },
+    {
+      "word": " a",
+      "start": 2.2,
+      "end": 2.32,
+      "probability": 0.9939559102058411
+    },
+    {
+      "word": " fake",
+      "start": 2.32,
+      "end": 2.6,
+      "probability": 0.9973610043525696
+    },
+    {
+      "word": " one",
+      "start": 2.6,
+      "end": 2.82,
+      "probability": 0.9880465269088745
+    },
+    {
+      "word": " in",
+      "start": 2.82,
+      "end": 2.94,
+      "probability": 0.9882298707962036
+    },
+    {
+      "word": " its",
+      "start": 2.94,
+      "end": 3.08,
+      "probability": 0.9391305446624756
+    },
+    {
+      "word": " place.",
+      "start": 3.08,
+      "end": 3.4,
+      "probability": 0.9989179372787476
+    },
+    {
+      "word": " You",
+      "start": 3.8,
+      "end": 3.8,
+      "probability": 0.9506405591964722
+    },
+    {
+      "word": " see,",
+      "start": 3.8,
+      "end": 4.0,
+      "probability": 0.9988538026809692
+    },
+    {
+      "word": " between",
+      "start": 4.44,
+      "end": 4.48,
+      "probability": 0.9904980063438416
+    },
+    {
+      "word": " the",
+      "start": 4.48,
+      "end": 4.68,
+      "probability": 0.9901491403579712
+    },
+    {
+      "word": " two",
+      "start": 4.68,
+      "end": 4.88,
+      "probability": 0.985325276851654
+    },
+    {
+      "word": " army's",
+      "start": 4.88,
+      "end": 5.24,
+      "probability": 0.8119382262229919
+    },
+    {
+      "word": " trenches,",
+      "start": 5.24,
+      "end": 5.58,
+      "probability": 0.9905834197998047
+    },
+    {
+      "word": " there's",
+      "start": 5.9,
+      "end": 6.04,
+      "probability": 0.9386132657527924
+    },
+    {
+      "word": " a",
+      "start": 6.04,
+      "end": 6.2,
+      "probability": 0.9918860197067261
+    },
+    {
+      "word": " strip",
+      "start": 6.2,
+      "end": 6.36,
+      "probability": 0.9989412426948547
+    },
+    {
+      "word": " of",
+      "start": 6.36,
+      "end": 6.56,
+      "probability": 0.9986868500709534
+    },
+    {
+      "word": " mud",
+      "start": 6.56,
+      "end": 6.86,
+      "probability": 0.9991095662117004
+    },
+    {
+      "word": " where",
+      "start": 6.86,
+      "end": 7.08,
+      "probability": 0.9687145948410034
+    },
+    {
+      "word": " nothing's",
+      "start": 7.08,
+      "end": 7.62,
+      "probability": 0.960750162601471
+    },
+    {
+      "word": " alive",
+      "start": 7.62,
+      "end": 7.94,
+      "probability": 0.9986603260040283
+    },
+    {
+      "word": " except",
+      "start": 7.94,
+      "end": 8.24,
+      "probability": 0.9388870000839233
+    },
+    {
+      "word": " one",
+      "start": 8.24,
+      "end": 8.64,
+      "probability": 0.9868674278259277
+    },
+    {
+      "word": " dead",
+      "start": 8.64,
+      "end": 8.92,
+      "probability": 0.998404324054718
+    },
+    {
+      "word": " tree.",
+      "start": 8.92,
+      "end": 9.32,
+      "probability": 0.9986830353736877
+    },
+    {
+      "word": " And",
+      "start": 9.48,
+      "end": 9.62,
+      "probability": 0.9734910130500793
+    },
+    {
+      "word": " anybody",
+      "start": 9.62,
+      "end": 9.96,
+      "probability": 0.9779075384140015
+    },
+    {
+      "word": " who",
+      "start": 9.96,
+      "end": 10.2,
+      "probability": 0.9945347309112549
+    },
+    {
+      "word": " sticks",
+      "start": 10.2,
+      "end": 10.4,
+      "probability": 0.9967767596244812
+    },
+    {
+      "word": " his",
+      "start": 10.4,
+      "end": 10.6,
+      "probability": 0.9905610680580139
+    },
+    {
+      "word": " head",
+      "start": 10.6,
+      "end": 10.74,
+      "probability": 0.9976863861083984
+    },
+    {
+      "word": " up",
+      "start": 10.74,
+      "end": 10.9,
+      "probability": 0.9637628197669983
+    },
+    {
+      "word": " out",
+      "start": 10.9,
+      "end": 11.06,
+      "probability": 0.9857200980186462
+    },
+    {
+      "word": " there",
+      "start": 11.06,
+      "end": 11.26,
+      "probability": 0.9956887364387512
+    },
+    {
+      "word": " gets",
+      "start": 11.26,
+      "end": 11.5,
+      "probability": 0.7990930080413818
+    },
+    {
+      "word": " shot.",
+      "start": 11.5,
+      "end": 11.9,
+      "probability": 0.9247715473175049
+    },
+    {
+      "word": " So,",
+      "start": 12.2,
+      "end": 12.36,
+      "probability": 0.9925205707550049
+    },
+    {
+      "word": " one",
+      "start": 12.58,
+      "end": 12.72,
+      "probability": 0.9918957352638245
+    },
+    {
+      "word": " night,",
+      "start": 12.72,
+      "end": 13.0,
+      "probability": 0.9983488321304321
+    },
+    {
+      "word": " while",
+      "start": 13.22,
+      "end": 13.32,
+      "probability": 0.9949778914451599
+    },
+    {
+      "word": " his",
+      "start": 13.32,
+      "end": 13.52,
+      "probability": 0.998033344745636
+    },
+    {
+      "word": " side",
+      "start": 13.52,
+      "end": 13.78,
+      "probability": 0.9903581738471985
+    },
+    {
+      "word": " fires",
+      "start": 13.78,
+      "end": 14.08,
+      "probability": 0.9233261942863464
+    },
+    {
+      "word": " every",
+      "start": 14.08,
+      "end": 14.54,
+      "probability": 0.9907846450805664
+    },
+    {
+      "word": " cannon",
+      "start": 14.54,
+      "end": 14.8,
+      "probability": 0.9625354409217834
+    },
+    {
+      "word": " they've",
+      "start": 14.8,
+      "end": 15.12,
+      "probability": 0.9875750839710236
+    },
+    {
+      "word": " got",
+      "start": 15.12,
+      "end": 15.34,
+      "probability": 0.9965676069259644
+    },
+    {
+      "word": " to",
+      "start": 15.34,
+      "end": 15.52,
+      "probability": 0.9959076642990112
+    },
+    {
+      "word": " cover",
+      "start": 15.52,
+      "end": 15.7,
+      "probability": 0.9992254972457886
+    },
+    {
+      "word": " the",
+      "start": 15.7,
+      "end": 15.84,
+      "probability": 0.9974238872528076
+    },
+    {
+      "word": " noise,",
+      "start": 15.84,
+      "end": 16.16,
+      "probability": 0.9965820908546448
+    },
+    {
+      "word": " he",
+      "start": 16.4,
+      "end": 16.52,
+      "probability": 0.9198457598686218
+    },
+    {
+      "word": " and",
+      "start": 16.52,
+      "end": 16.62,
+      "probability": 0.9984045624732971
+    },
+    {
+      "word": " his",
+      "start": 16.62,
+      "end": 16.78,
+      "probability": 0.9988213181495667
+    },
+    {
+      "word": " men",
+      "start": 16.78,
+      "end": 16.94,
+      "probability": 0.997780978679657
+    },
+    {
+      "word": " crawl",
+      "start": 16.94,
+      "end": 17.32,
+      "probability": 0.9868179559707642
+    },
+    {
+      "word": " out,",
+      "start": 17.32,
+      "end": 17.62,
+      "probability": 0.9922014474868774
+    },
+    {
+      "word": " saw",
+      "start": 17.88,
+      "end": 17.96,
+      "probability": 0.9861396551132202
+    },
+    {
+      "word": " the",
+      "start": 17.96,
+      "end": 18.14,
+      "probability": 0.9966848492622375
+    },
+    {
+      "word": " real",
+      "start": 18.14,
+      "end": 18.3,
+      "probability": 0.9969122409820557
+    },
+    {
+      "word": " tree",
+      "start": 18.3,
+      "end": 18.56,
+      "probability": 0.9977023005485535
+    },
+    {
+      "word": " down,",
+      "start": 18.56,
+      "end": 18.86,
+      "probability": 0.9987756609916687
+    },
+    {
+      "word": " and",
+      "start": 19.0,
+      "end": 19.12,
+      "probability": 0.9976226687431335
+    },
+    {
+      "word": " put",
+      "start": 19.12,
+      "end": 19.26,
+      "probability": 0.9985933899879456
+    },
+    {
+      "word": " up",
+      "start": 19.26,
+      "end": 19.4,
+      "probability": 0.997590184211731
+    },
+    {
+      "word": " a",
+      "start": 19.4,
+      "end": 19.52,
+      "probability": 0.9990476965904236
+    },
+    {
+      "word": " copy,",
+      "start": 19.52,
+      "end": 19.82,
+      "probability": 0.9985289573669434
+    },
+    {
+      "word": " with",
+      "start": 20.02,
+      "end": 20.12,
+      "probability": 0.9899829030036926
+    },
+    {
+      "word": " every",
+      "start": 20.12,
+      "end": 20.58,
+      "probability": 0.9978736639022827
+    },
+    {
+      "word": " crack",
+      "start": 20.58,
+      "end": 20.82,
+      "probability": 0.9965898990631104
+    },
+    {
+      "word": " in",
+      "start": 20.82,
+      "end": 20.98,
+      "probability": 0.9913179874420166
+    },
+    {
+      "word": " the",
+      "start": 20.98,
+      "end": 21.08,
+      "probability": 0.9984272718429565
+    },
+    {
+      "word": " bark",
+      "start": 21.08,
+      "end": 21.3,
+      "probability": 0.9843780398368835
+    },
+    {
+      "word": " painted",
+      "start": 21.3,
+      "end": 21.66,
+      "probability": 0.9934258460998535
+    },
+    {
+      "word": " exactly",
+      "start": 21.66,
+      "end": 22.2,
+      "probability": 0.9747700691223145
+    },
+    {
+      "word": " the",
+      "start": 22.2,
+      "end": 22.54,
+      "probability": 0.9994316697120667
+    },
+    {
+      "word": " same.",
+      "start": 22.54,
+      "end": 22.82,
+      "probability": 0.9998263716697693
+    },
+    {
+      "word": " By",
+      "start": 22.96,
+      "end": 23.08,
+      "probability": 0.9898922443389893
+    },
+    {
+      "word": " sunrise,",
+      "start": 23.08,
+      "end": 23.5,
+      "probability": 0.9962127208709717
+    },
+    {
+      "word": " the",
+      "start": 23.82,
+      "end": 23.9,
+      "probability": 0.9969140291213989
+    },
+    {
+      "word": " enemy's",
+      "start": 23.9,
+      "end": 24.24,
+      "probability": 0.8756331205368042
+    },
+    {
+      "word": " staring",
+      "start": 24.24,
+      "end": 24.54,
+      "probability": 0.9948673248291016
+    },
+    {
+      "word": " right",
+      "start": 24.54,
+      "end": 24.88,
+      "probability": 0.9967965483665466
+    },
+    {
+      "word": " at",
+      "start": 24.88,
+      "end": 25.1,
+      "probability": 0.999165415763855
+    },
+    {
+      "word": " it,",
+      "start": 25.1,
+      "end": 25.26,
+      "probability": 0.9983521699905396
+    },
+    {
+      "word": " and",
+      "start": 25.34,
+      "end": 25.52,
+      "probability": 0.9956198334693909
+    },
+    {
+      "word": " nobody",
+      "start": 25.52,
+      "end": 25.86,
+      "probability": 0.9969255328178406
+    },
+    {
+      "word": " notices",
+      "start": 25.86,
+      "end": 26.28,
+      "probability": 0.9986901879310608
+    },
+    {
+      "word": " a",
+      "start": 26.28,
+      "end": 26.56,
+      "probability": 0.9988766312599182
+    },
+    {
+      "word": " thing.",
+      "start": 26.56,
+      "end": 26.82,
+      "probability": 0.9988757967948914
+    },
+    {
+      "word": " But",
+      "start": 26.82,
+      "end": 27.1,
+      "probability": 0.8296917676925659
+    },
+    {
+      "word": " from",
+      "start": 27.1,
+      "end": 27.28,
+      "probability": 0.9663565754890442
+    },
+    {
+      "word": " that",
+      "start": 27.28,
+      "end": 27.48,
+      "probability": 0.9933480620384216
+    },
+    {
+      "word": " day",
+      "start": 27.48,
+      "end": 27.68,
+      "probability": 0.9977067708969116
+    },
+    {
+      "word": " on,",
+      "start": 27.68,
+      "end": 27.92,
+      "probability": 0.9951643943786621
+    },
+    {
+      "word": " they",
+      "start": 28.1,
+      "end": 28.18,
+      "probability": 0.9841291904449463
+    },
+    {
+      "word": " plan",
+      "start": 28.18,
+      "end": 28.44,
+      "probability": 0.9575759172439575
+    },
+    {
+      "word": " every",
+      "start": 28.44,
+      "end": 28.88,
+      "probability": 0.9835786819458008
+    },
+    {
+      "word": " attack",
+      "start": 28.88,
+      "end": 29.22,
+      "probability": 0.9950451850891113
+    },
+    {
+      "word": " in",
+      "start": 29.22,
+      "end": 29.44,
+      "probability": 0.9917022585868835
+    },
+    {
+      "word": " a",
+      "start": 29.44,
+      "end": 29.58,
+      "probability": 0.9945999383926392
+    },
+    {
+      "word": " locked",
+      "start": 29.58,
+      "end": 29.78,
+      "probability": 0.9960278272628784
+    },
+    {
+      "word": " bunker",
+      "start": 29.78,
+      "end": 30.16,
+      "probability": 0.9977359771728516
+    },
+    {
+      "word": " 20",
+      "start": 30.16,
+      "end": 30.6,
+      "probability": 0.8305755853652954
+    },
+    {
+      "word": " feet",
+      "start": 30.6,
+      "end": 30.84,
+      "probability": 0.9718543887138367
+    },
+    {
+      "word": " underground,",
+      "start": 30.84,
+      "end": 31.32,
+      "probability": 0.984002411365509
+    },
+    {
+      "word": " and",
+      "start": 31.44,
+      "end": 31.66,
+      "probability": 0.9400110840797424
+    },
+    {
+      "word": " somehow,",
+      "start": 31.66,
+      "end": 32.1,
+      "probability": 0.9915120005607605
+    },
+    {
+      "word": " the",
+      "start": 32.22,
+      "end": 32.34,
+      "probability": 0.9831140041351318
+    },
+    {
+      "word": " other",
+      "start": 32.34,
+      "end": 32.54,
+      "probability": 0.9972332119941711
+    },
+    {
+      "word": " side",
+      "start": 32.54,
+      "end": 32.84,
+      "probability": 0.9982932209968567
+    },
+    {
+      "word": " is",
+      "start": 32.84,
+      "end": 33.08,
+      "probability": 0.9964330196380615
+    },
+    {
+      "word": " always",
+      "start": 33.08,
+      "end": 33.42,
+      "probability": 0.9707528948783875
+    },
+    {
+      "word": " waiting",
+      "start": 33.42,
+      "end": 33.8,
+      "probability": 0.9989486336708069
+    },
+    {
+      "word": " for",
+      "start": 33.8,
+      "end": 34.06,
+      "probability": 0.9973723888397217
+    },
+    {
+      "word": " them.",
+      "start": 34.06,
+      "end": 34.22,
+      "probability": 0.9963937401771545
+    },
+    {
+      "word": " So",
+      "start": 34.32,
+      "end": 34.48,
+      "probability": 0.9932214021682739
+    },
+    {
+      "word": " their",
+      "start": 34.48,
+      "end": 34.64,
+      "probability": 0.9042071104049683
+    },
+    {
+      "word": " general",
+      "start": 34.64,
+      "end": 34.98,
+      "probability": 0.7813283205032349
+    },
+    {
+      "word": " sends",
+      "start": 34.98,
+      "end": 35.24,
+      "probability": 0.992727518081665
+    },
+    {
+      "word": " a",
+      "start": 35.24,
+      "end": 35.42,
+      "probability": 0.9828197956085205
+    },
+    {
+      "word": " patrol",
+      "start": 35.42,
+      "end": 35.68,
+      "probability": 0.9961519837379456
+    },
+    {
+      "word": " to",
+      "start": 35.68,
+      "end": 35.96,
+      "probability": 0.9964092373847961
+    },
+    {
+      "word": " check",
+      "start": 35.96,
+      "end": 36.18,
+      "probability": 0.9975741505622864
+    },
+    {
+      "word": " that",
+      "start": 36.18,
+      "end": 36.4,
+      "probability": 0.9643763899803162
+    },
+    {
+      "word": " dead",
+      "start": 36.4,
+      "end": 36.6,
+      "probability": 0.9963087439537048
+    },
+    {
+      "word": " tree.",
+      "start": 36.6,
+      "end": 36.9,
+      "probability": 0.998009979724884
+    },
+    {
+      "word": " There's",
+      "start": 37.1,
+      "end": 37.26,
+      "probability": 0.9817837774753571
+    },
+    {
+      "word": " not",
+      "start": 37.26,
+      "end": 37.42,
+      "probability": 0.9972423315048218
+    },
+    {
+      "word": " one",
+      "start": 37.42,
+      "end": 37.84,
+      "probability": 0.9751515984535217
+    },
+    {
+      "word": " footprint",
+      "start": 37.84,
+      "end": 38.26,
+      "probability": 0.9978786706924438
+    },
+    {
+      "word": " in",
+      "start": 38.26,
+      "end": 38.48,
+      "probability": 0.9937991499900818
+    },
+    {
+      "word": " the",
+      "start": 38.48,
+      "end": 38.56,
+      "probability": 0.9979166388511658
+    },
+    {
+      "word": " mud",
+      "start": 38.56,
+      "end": 38.68,
+      "probability": 0.9955090284347534
+    },
+    {
+      "word": " around",
+      "start": 38.68,
+      "end": 38.96,
+      "probability": 0.9987996816635132
+    },
+    {
+      "word": " it,",
+      "start": 38.96,
+      "end": 39.2,
+      "probability": 0.9981881976127625
+    },
+    {
+      "word": " but",
+      "start": 39.26,
+      "end": 39.42,
+      "probability": 0.9602824449539185
+    },
+    {
+      "word": " just",
+      "start": 39.42,
+      "end": 39.68,
+      "probability": 0.9479996562004089
+    },
+    {
+      "word": " to",
+      "start": 39.68,
+      "end": 39.82,
+      "probability": 0.9981479644775391
+    },
+    {
+      "word": " be",
+      "start": 39.82,
+      "end": 39.98,
+      "probability": 0.999406099319458
+    },
+    {
+      "word": " sure,",
+      "start": 39.98,
+      "end": 40.22,
+      "probability": 0.998396098613739
+    },
+    {
+      "word": " their",
+      "start": 40.4,
+      "end": 40.52,
+      "probability": 0.9839534759521484
+    },
+    {
+      "word": " best",
+      "start": 40.52,
+      "end": 40.78,
+      "probability": 0.992366373538971
+    },
+    {
+      "word": " sniper",
+      "start": 40.78,
+      "end": 41.12,
+      "probability": 0.9944912195205688
+    },
+    {
+      "word": " puts",
+      "start": 41.12,
+      "end": 41.42,
+      "probability": 0.9945498108863831
+    },
+    {
+      "word": " 20",
+      "start": 41.42,
+      "end": 41.86,
+      "probability": 0.9553324580192566
+    },
+    {
+      "word": " rounds",
+      "start": 41.86,
+      "end": 42.2,
+      "probability": 0.9992768168449402
+    },
+    {
+      "word": " into",
+      "start": 42.2,
+      "end": 42.42,
+      "probability": 0.9931475520133972
+    },
+    {
+      "word": " the",
+      "start": 42.42,
+      "end": 42.58,
+      "probability": 0.9980362057685852
+    },
+    {
+      "word": " trunk",
+      "start": 42.58,
+      "end": 42.82,
+      "probability": 0.9931021928787231
+    },
+    {
+      "word": " from",
+      "start": 42.82,
+      "end": 43.02,
+      "probability": 0.9953039884567261
+    },
+    {
+      "word": " across",
+      "start": 43.02,
+      "end": 43.3,
+      "probability": 0.9985622763633728
+    },
+    {
+      "word": " the",
+      "start": 43.3,
+      "end": 43.52,
+      "probability": 0.9982313513755798
+    },
+    {
+      "word": " mud.",
+      "start": 43.52,
+      "end": 43.72,
+      "probability": 0.9992423057556152
+    },
+    {
+      "word": " Bark",
+      "start": 44.06,
+      "end": 44.06,
+      "probability": 0.9381923079490662
+    },
+    {
+      "word": " flies",
+      "start": 44.06,
+      "end": 44.4,
+      "probability": 0.9935855269432068
+    },
+    {
+      "word": " everywhere,",
+      "start": 44.4,
+      "end": 44.94,
+      "probability": 0.9946932196617126
+    },
+    {
+      "word": " and",
+      "start": 45.2,
+      "end": 45.38,
+      "probability": 0.9970705509185791
+    },
+    {
+      "word": " nothing",
+      "start": 45.38,
+      "end": 45.64,
+      "probability": 0.9988070726394653
+    },
+    {
+      "word": " happens.",
+      "start": 45.64,
+      "end": 46.1,
+      "probability": 0.9988017082214355
+    },
+    {
+      "word": " Just",
+      "start": 46.38,
+      "end": 46.5,
+      "probability": 0.9925917387008667
+    },
+    {
+      "word": " a",
+      "start": 46.5,
+      "end": 46.7,
+      "probability": 0.9979953765869141
+    },
+    {
+      "word": " dead",
+      "start": 46.7,
+      "end": 46.9,
+      "probability": 0.9987353682518005
+    },
+    {
+      "word": " tree.",
+      "start": 46.9,
+      "end": 47.22,
+      "probability": 0.9993717074394226
+    },
+    {
+      "word": " You",
+      "start": 47.44,
+      "end": 47.52,
+      "probability": 0.9724255800247192
+    },
+    {
+      "word": " see,",
+      "start": 47.52,
+      "end": 47.72,
+      "probability": 0.9992433786392212
+    },
+    {
+      "word": " that",
+      "start": 47.94,
+      "end": 48.1,
+      "probability": 0.9968156218528748
+    },
+    {
+      "word": " tree",
+      "start": 48.1,
+      "end": 48.44,
+      "probability": 0.995799720287323
+    },
+    {
+      "word": " was",
+      "start": 48.44,
+      "end": 48.66,
+      "probability": 0.99570232629776
+    },
+    {
+      "word": " never",
+      "start": 48.66,
+      "end": 49.0,
+      "probability": 0.9988033771514893
+    },
+    {
+      "word": " wood.",
+      "start": 49.0,
+      "end": 49.34,
+      "probability": 0.9957448840141296
+    },
+    {
+      "word": " Under",
+      "start": 49.58,
+      "end": 49.74,
+      "probability": 0.9966105818748474
+    },
+    {
+      "word": " the",
+      "start": 49.74,
+      "end": 49.9,
+      "probability": 0.998440682888031
+    },
+    {
+      "word": " bark,",
+      "start": 49.9,
+      "end": 50.18,
+      "probability": 0.9938579201698303
+    },
+    {
+      "word": " it's",
+      "start": 50.32,
+      "end": 50.52,
+      "probability": 0.9836460649967194
+    },
+    {
+      "word": " a",
+      "start": 50.52,
+      "end": 50.64,
+      "probability": 0.9984820485115051
+    },
+    {
+      "word": " hollow",
+      "start": 50.64,
+      "end": 50.92,
+      "probability": 0.9952784776687622
+    },
+    {
+      "word": " tube",
+      "start": 50.92,
+      "end": 51.28,
+      "probability": 0.9987360835075378
+    },
+    {
+      "word": " of",
+      "start": 51.28,
+      "end": 51.52,
+      "probability": 0.9994691014289856
+    },
+    {
+      "word": " armored",
+      "start": 51.52,
+      "end": 51.82,
+      "probability": 0.9736689925193787
+    },
+    {
+      "word": " steel,",
+      "start": 51.82,
+      "end": 52.3,
+      "probability": 0.9955800175666809
+    },
+    {
+      "word": " with",
+      "start": 52.3,
+      "end": 52.56,
+      "probability": 0.6349483132362366
+    },
+    {
+      "word": " a",
+      "start": 52.56,
+      "end": 52.72,
+      "probability": 0.985309898853302
+    },
+    {
+      "word": " tunnel",
+      "start": 52.72,
+      "end": 52.96,
+      "probability": 0.9967966675758362
+    },
+    {
+      "word": " underneath",
+      "start": 52.96,
+      "end": 53.36,
+      "probability": 0.9887315630912781
+    },
+    {
+      "word": " running",
+      "start": 53.36,
+      "end": 53.68,
+      "probability": 0.928825318813324
+    },
+    {
+      "word": " back",
+      "start": 53.68,
+      "end": 53.96,
+      "probability": 0.9970232844352722
+    },
+    {
+      "word": " to",
+      "start": 53.96,
+      "end": 54.14,
+      "probability": 0.9960165619850159
+    },
+    {
+      "word": " his",
+      "start": 54.14,
+      "end": 54.26,
+      "probability": 0.9913403391838074
+    },
+    {
+      "word": " own",
+      "start": 54.26,
+      "end": 54.42,
+      "probability": 0.9972028732299805
+    },
+    {
+      "word": " trench,",
+      "start": 54.42,
+      "end": 54.74,
+      "probability": 0.9979262351989746
+    },
+    {
+      "word": " so",
+      "start": 54.92,
+      "end": 55.12,
+      "probability": 0.9932665824890137
+    },
+    {
+      "word": " nobody",
+      "start": 55.12,
+      "end": 55.52,
+      "probability": 0.985775887966156
+    },
+    {
+      "word": " ever",
+      "start": 55.52,
+      "end": 55.9,
+      "probability": 0.9812303781509399
+    },
+    {
+      "word": " leaves",
+      "start": 55.9,
+      "end": 56.2,
+      "probability": 0.997936487197876
+    },
+    {
+      "word": " a",
+      "start": 56.2,
+      "end": 56.36,
+      "probability": 0.9858701229095459
+    },
+    {
+      "word": " footprint.",
+      "start": 56.36,
+      "end": 56.62,
+      "probability": 0.9899349808692932
+    },
+    {
+      "word": " And",
+      "start": 56.9,
+      "end": 56.98,
+      "probability": 0.9655932784080505
+    },
+    {
+      "word": " inside,",
+      "start": 56.98,
+      "end": 57.4,
+      "probability": 0.9867620468139648
+    },
+    {
+      "word": " a",
+      "start": 57.64,
+      "end": 57.7,
+      "probability": 0.993436336517334
+    },
+    {
+      "word": " soldier",
+      "start": 57.7,
+      "end": 58.0,
+      "probability": 0.9700947403907776
+    },
+    {
+      "word": " sits",
+      "start": 58.0,
+      "end": 58.34,
+      "probability": 0.9972679615020752
+    },
+    {
+      "word": " on",
+      "start": 58.34,
+      "end": 58.54,
+      "probability": 0.9883981347084045
+    },
+    {
+      "word": " a",
+      "start": 58.54,
+      "end": 58.68,
+      "probability": 0.9803486466407776
+    },
+    {
+      "word": " little",
+      "start": 58.68,
+      "end": 58.88,
+      "probability": 0.9980936646461487
+    },
+    {
+      "word": " seat",
+      "start": 58.88,
+      "end": 59.14,
+      "probability": 0.9930116534233093
+    },
+    {
+      "word": " at",
+      "start": 59.14,
+      "end": 59.28,
+      "probability": 0.9884716272354126
+    },
+    {
+      "word": " the",
+      "start": 59.28,
+      "end": 59.42,
+      "probability": 0.9963861703872681
+    },
+    {
+      "word": " top",
+      "start": 59.42,
+      "end": 59.66,
+      "probability": 0.9995877146720886
+    },
+    {
+      "word": " with",
+      "start": 59.66,
+      "end": 59.82,
+      "probability": 0.9701962471008301
+    },
+    {
+      "word": " a",
+      "start": 59.82,
+      "end": 59.92,
+      "probability": 0.9957008957862854
+    },
+    {
+      "word": " pair",
+      "start": 59.92,
+      "end": 60.1,
+      "probability": 0.9997965693473816
+    },
+    {
+      "word": " of",
+      "start": 60.1,
+      "end": 60.22,
+      "probability": 0.9976240992546082
+    },
+    {
+      "word": " binoculars,",
+      "start": 60.22,
+      "end": 60.92,
+      "probability": 0.9951897660891215
+    },
+    {
+      "word": " peeking",
+      "start": 60.94,
+      "end": 61.24,
+      "probability": 0.9685469269752502
+    },
+    {
+      "word": " out",
+      "start": 61.24,
+      "end": 61.42,
+      "probability": 0.9933679699897766
+    },
+    {
+      "word": " through",
+      "start": 61.42,
+      "end": 61.64,
+      "probability": 0.9951661825180054
+    },
+    {
+      "word": " tiny",
+      "start": 61.64,
+      "end": 61.96,
+      "probability": 0.9981448650360107
+    },
+    {
+      "word": " holes",
+      "start": 61.96,
+      "end": 62.28,
+      "probability": 0.998848557472229
+    },
+    {
+      "word": " in",
+      "start": 62.28,
+      "end": 62.46,
+      "probability": 0.9951666593551636
+    },
+    {
+      "word": " the",
+      "start": 62.46,
+      "end": 62.56,
+      "probability": 0.9970113039016724
+    },
+    {
+      "word": " bark,",
+      "start": 62.56,
+      "end": 62.8,
+      "probability": 0.9930906295776367
+    },
+    {
+      "word": " and",
+      "start": 62.96,
+      "end": 63.04,
+      "probability": 0.9930638670921326
+    },
+    {
+      "word": " watching",
+      "start": 63.04,
+      "end": 63.36,
+      "probability": 0.9967172741889954
+    },
+    {
+      "word": " them",
+      "start": 63.36,
+      "end": 63.58,
+      "probability": 0.9984380602836609
+    },
+    {
+      "word": " haul",
+      "start": 63.58,
+      "end": 63.84,
+      "probability": 0.9842825531959534
+    },
+    {
+      "word": " ladders",
+      "start": 63.84,
+      "end": 64.18,
+      "probability": 0.9972127974033356
+    },
+    {
+      "word": " and",
+      "start": 64.18,
+      "end": 64.4,
+      "probability": 0.9958029389381409
+    },
+    {
+      "word": " cannons",
+      "start": 64.4,
+      "end": 64.72,
+      "probability": 0.987514853477478
+    },
+    {
+      "word": " to",
+      "start": 64.72,
+      "end": 64.96,
+      "probability": 0.9967265129089355
+    },
+    {
+      "word": " the",
+      "start": 64.96,
+      "end": 65.1,
+      "probability": 0.9972750544548035
+    },
+    {
+      "word": " front",
+      "start": 65.1,
+      "end": 65.32,
+      "probability": 0.9995346069335938
+    },
+    {
+      "word": " before",
+      "start": 65.32,
+      "end": 65.64,
+      "probability": 0.9652324914932251
+    },
+    {
+      "word": " every",
+      "start": 65.64,
+      "end": 66.1,
+      "probability": 0.986764132976532
+    },
+    {
+      "word": " attack.",
+      "start": 66.1,
+      "end": 66.44,
+      "probability": 0.9982914328575134
+    }
+  ]
+}

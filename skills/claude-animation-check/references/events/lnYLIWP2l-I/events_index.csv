@@ -1,0 +1,279 @@
+frame,candidates,change_x,change_y
+0,enter,,
+1,eye mouth,,
+2,eye mouth,,
+6,mouth,,
+9,eye,,
+14,eye,,
+17,switch,,
+20,eye,,
+26,switch,,
+27,mouth,,
+33,switch,,
+39,light,726,961
+46,light switch,860,1252
+51,light,158,587
+54,light,816,1458
+66,image light motion,462,522
+69,light enter,317,402
+70,eye,,
+72,image,847,264
+73,light,901,2
+79,light,687,1285
+80,eye,,
+83,eye,,
+88,eye,,
+89,eye,,
+91,eye,,
+92,eye,,
+93,eye,,
+103,mouth,,
+105,eye,,
+106,eye,,
+107,eye,,
+120,light,591,928
+122,image,739,941
+131,light,176,64
+139,light,832,1698
+148,image light,158,1656
+155,motion,451,912
+170,light enter,425,1741
+195,motion,328,1656
+198,light,841,1069
+201,enter,,
+202,eye,,
+210,enter,,
+211,eye,,
+212,eye,,
+230,eye,,
+231,eye,,
+233,eye mouth,,
+234,eye mouth,,
+235,switch,,
+237,enter,,
+239,switch,,
+240,mouth,,
+241,switch,,
+242,switch,,
+249,switch,,
+250,switch,,
+251,image switch,10,828
+252,switch,,
+254,mouth,,
+255,mouth,,
+260,switch,,
+261,mouth,,
+262,switch,,
+264,switch,,
+265,switch,,
+266,switch,,
+267,switch,,
+269,switch,,
+270,switch,,
+272,eye,,
+273,mouth,,
+295,mouth,,
+296,eye,,
+298,eye,,
+305,switch,,
+306,switch,,
+307,switch,,
+308,switch,,
+311,switch,,
+315,eye,,
+316,eye mouth,,
+317,mouth,,
+360,eye mouth,,
+361,eye mouth,,
+362,eye,,
+371,enter,,
+375,mouth,,
+404,eye,,
+406,mouth,,
+415,eye,,
+417,switch,,
+420,switch,,
+423,eye,,
+428,eye,,
+466,enter,,
+467,switch,,
+470,enter,,
+473,enter,,
+474,switch,,
+484,enter,,
+485,mouth,,
+486,eye,,
+488,mouth,,
+489,eye,,
+490,switch,,
+491,mouth,,
+493,mouth,,
+494,switch,,
+495,mouth,,
+496,mouth,,
+497,mouth,,
+503,enter,,
+504,switch,,
+505,mouth,,
+506,mouth,,
+509,enter,,
+525,light,302,912
+531,enter,,
+534,mouth,,
+541,image light motion,160,1448
+547,image light,715,1327
+551,motion,590,497
+580,motion,487,628
+584,light,662,1646
+585,image,877,1661
+589,enter,,
+595,eye,,
+600,eye,,
+602,eye,,
+605,eye,,
+606,mouth,,
+607,eye,,
+609,eye,,
+618,eye,,
+620,eye,,
+635,eye,,
+637,eye mouth,,
+640,eye,,
+641,eye mouth,,
+642,switch,,
+643,switch,,
+647,enter,,
+654,enter,,
+659,switch,,
+660,switch,,
+661,switch,,
+663,switch,,
+665,switch,,
+669,eye mouth,,
+671,enter,,
+672,switch,,
+685,image motion,529,1251
+692,light,377,241
+722,light,407,1201
+726,light,342,101
+728,image,834,1456
+736,light,128,449
+738,motion enter,2,440
+739,switch,,
+740,light,115,441
+743,switch,,
+746,eye,,
+748,eye,,
+749,eye,,
+785,eye,,
+786,eye,,
+787,eye,,
+788,eye mouth,,
+789,mouth,,
+798,light,531,379
+801,switch,,
+802,light switch,587,1240
+804,image light,282,841
+805,motion,311,1613
+808,light,112,457
+818,light,174,1609
+840,light,118,1466
+851,motion,30,1004
+852,light,34,499
+899,light motion,279,1184
+900,enter,,
+901,switch,,
+902,switch,,
+905,light,565,2
+912,light,234,941
+917,motion,96,371
+928,light,228,1741
+953,image,870,154
+954,light,901,356
+958,light,845,686
+959,motion,848,725
+962,light,102,537
+965,light,251,394
+969,light,407,408
+971,light,430,430
+975,light,453,512
+1016,light,692,669
+1040,light,719,686
+1168,motion,802,422
+1216,light,843,590
+1336,light,637,827
+1337,enter,,
+1339,enter,,
+1340,switch,,
+1341,mouth,,
+1418,motion,467,1218
+1476,light,132,910
+1526,light,887,2
+1528,light,562,2
+1535,enter,,
+1536,switch,,
+1537,mouth,,
+1538,eye,,
+1577,eye,,
+1588,switch,,
+1589,switch,,
+1608,switch,,
+1609,light,457,780
+1611,enter,,
+1630,mouth,,
+1631,mouth,,
+1633,eye,,
+1634,mouth,,
+1638,switch,,
+1639,switch,,
+1640,switch,,
+1643,eye,,
+1646,eye,,
+1658,eye,,
+1661,eye,,
+1668,mouth,,
+1669,switch,,
+1713,eye mouth,,
+1714,mouth,,
+1715,eye,,
+1722,mouth,,
+1724,eye,,
+1728,enter,,
+1731,mouth,,
+1733,mouth,,
+1735,enter,,
+1737,eye mouth,,
+1742,mouth,,
+1758,eye mouth,,
+1759,mouth,,
+1761,enter,,
+1767,enter,,
+1769,enter,,
+1775,eye,,
+1778,switch,,
+1779,switch,,
+1780,switch,,
+1781,switch,,
+1782,eye,,
+1783,eye,,
+1787,mouth,,
+1791,light,196,937
+1793,image light motion,464,74
+1796,light,391,746
+1799,image,247,1188
+1800,light,243,1531
+1813,motion enter,528,1548
+1815,enter,,
+1816,eye,,
+1817,switch,,
+1819,light,492,1041
+1824,light enter,265,2
+1825,switch,,
+1850,enter,,
+1851,mouth,,
+1853,enter,,
+1854,switch,,
+1855,eye,,
+1871,enter,,
+1901,enter,,
+1903,enter,,

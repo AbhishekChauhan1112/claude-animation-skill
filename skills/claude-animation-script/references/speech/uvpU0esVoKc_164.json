@@ -1,0 +1,92 @@
+{
+  "original": {
+    "id": "uvpU0esVoKc",
+    "token_index": "164",
+    "token": "Bark",
+    "start": "44.06",
+    "end": "44.06",
+    "reason": "invalid duration"
+  },
+  "clip_start": 42.06,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " into",
+      "start": 42.06,
+      "end": 42.38,
+      "probability": 0.5221558809280396
+    },
+    {
+      "word": " the",
+      "start": 42.38,
+      "end": 42.58,
+      "probability": 0.9946298599243164
+    },
+    {
+      "word": " trunk",
+      "start": 42.58,
+      "end": 42.82,
+      "probability": 0.9922935962677002
+    },
+    {
+      "word": " from",
+      "start": 42.82,
+      "end": 43.02,
+      "probability": 0.9925768971443176
+    },
+    {
+      "word": " across",
+      "start": 43.02,
+      "end": 43.32,
+      "probability": 0.9963822364807129
+    },
+    {
+      "word": " the",
+      "start": 43.32,
+      "end": 43.52,
+      "probability": 0.9958192110061646
+    },
+    {
+      "word": " mud.",
+      "start": 43.52,
+      "end": 43.72,
+      "probability": 0.9946698546409607
+    },
+    {
+      "word": " Bark",
+      "start": 44.04,
+      "end": 44.06,
+      "probability": 0.9600806832313538
+    },
+    {
+      "word": " flies",
+      "start": 44.06,
+      "end": 44.42,
+      "probability": 0.99069744348526
+    },
+    {
+      "word": " everywhere",
+      "start": 44.42,
+      "end": 45.0,
+      "probability": 0.9913101196289062
+    },
+    {
+      "word": " and",
+      "start": 45.0,
+      "end": 45.36,
+      "probability": 0.5955279469490051
+    },
+    {
+      "word": " nothing",
+      "start": 45.36,
+      "end": 45.66,
+      "probability": 0.9973127245903015
+    },
+    {
+      "word": " happens.",
+      "start": 45.66,
+      "end": 45.92,
+      "probability": 0.7033308744430542
+    }
+  ]
+}

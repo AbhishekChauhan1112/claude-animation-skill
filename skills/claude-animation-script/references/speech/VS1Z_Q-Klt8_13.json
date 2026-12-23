@@ -1,0 +1,86 @@
+{
+  "original": {
+    "id": "VS1Z_Q-Klt8",
+    "token_index": "13",
+    "token": "if",
+    "start": "3.36",
+    "end": "3.36",
+    "reason": "invalid duration"
+  },
+  "clip_start": 1.3599999999999999,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " dragon's",
+      "start": 1.36,
+      "end": 1.82,
+      "probability": 0.6802331507205963
+    },
+    {
+      "word": " mouth",
+      "start": 1.82,
+      "end": 2.08,
+      "probability": 0.9869964122772217
+    },
+    {
+      "word": " and",
+      "start": 2.08,
+      "end": 2.42,
+      "probability": 0.733148992061615
+    },
+    {
+      "word": " told",
+      "start": 2.42,
+      "end": 2.62,
+      "probability": 0.9914815425872803
+    },
+    {
+      "word": " the",
+      "start": 2.62,
+      "end": 2.78,
+      "probability": 0.9904948472976685
+    },
+    {
+      "word": " Emperor",
+      "start": 2.78,
+      "end": 3.06,
+      "probability": 0.5286851525306702
+    },
+    {
+      "word": " if",
+      "start": 3.06,
+      "end": 3.38,
+      "probability": 0.6226939558982849
+    },
+    {
+      "word": " this",
+      "start": 3.38,
+      "end": 3.56,
+      "probability": 0.9874513745307922
+    },
+    {
+      "word": " ever",
+      "start": 3.56,
+      "end": 3.9,
+      "probability": 0.9873508810997009
+    },
+    {
+      "word": " falls",
+      "start": 3.9,
+      "end": 4.16,
+      "probability": 0.9785507917404175
+    },
+    {
+      "word": " out",
+      "start": 4.16,
+      "end": 4.52,
+      "probability": 0.9915243983268738
+    },
+    {
+      "word": " run",
+      "start": 4.52,
+      "end": 4.94,
+      "probability": 0.3297816216945648
+    }
+  ]
+}

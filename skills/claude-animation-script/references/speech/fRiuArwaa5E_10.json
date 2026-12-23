@@ -1,0 +1,98 @@
+{
+  "original": {
+    "id": "fRiuArwaa5E",
+    "token_index": "10",
+    "token": "fewer",
+    "start": "2.64",
+    "end": "2.64",
+    "reason": "invalid duration"
+  },
+  "clip_start": 0.6400000000000001,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " had",
+      "start": 0.64,
+      "end": 0.9,
+      "probability": 0.16877970099449158
+    },
+    {
+      "word": " a",
+      "start": 0.9,
+      "end": 1.06,
+      "probability": 0.9876627922058105
+    },
+    {
+      "word": " spike",
+      "start": 1.06,
+      "end": 1.4,
+      "probability": 0.9894030094146729
+    },
+    {
+      "word": " on",
+      "start": 1.4,
+      "end": 1.6,
+      "probability": 0.9877837300300598
+    },
+    {
+      "word": " the",
+      "start": 1.6,
+      "end": 1.72,
+      "probability": 0.9936710596084595
+    },
+    {
+      "word": " steering",
+      "start": 1.72,
+      "end": 1.96,
+      "probability": 0.997712254524231
+    },
+    {
+      "word": " wheel",
+      "start": 1.96,
+      "end": 2.32,
+      "probability": 0.9976043105125427
+    },
+    {
+      "word": " fewer",
+      "start": 2.32,
+      "end": 2.66,
+      "probability": 0.2222004234790802
+    },
+    {
+      "word": " people",
+      "start": 2.66,
+      "end": 2.98,
+      "probability": 0.9971678853034973
+    },
+    {
+      "word": " would",
+      "start": 2.98,
+      "end": 3.18,
+      "probability": 0.988413393497467
+    },
+    {
+      "word": " die",
+      "start": 3.18,
+      "end": 3.52,
+      "probability": 0.990723192691803
+    },
+    {
+      "word": " you",
+      "start": 3.52,
+      "end": 3.86,
+      "probability": 0.6423531174659729
+    },
+    {
+      "word": " see",
+      "start": 3.86,
+      "end": 4.06,
+      "probability": 0.9979357719421387
+    },
+    {
+      "word": " this",
+      "start": 4.06,
+      "end": 4.44,
+      "probability": 0.9699979424476624
+    }
+  ]
+}

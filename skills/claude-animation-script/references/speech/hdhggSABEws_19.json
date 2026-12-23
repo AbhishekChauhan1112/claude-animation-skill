@@ -1,0 +1,74 @@
+{
+  "original": {
+    "id": "hdhggSABEws",
+    "token_index": "19",
+    "token": "Apparently,",
+    "start": "5.84",
+    "end": "5.84",
+    "reason": "invalid duration"
+  },
+  "clip_start": 3.84,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " Right",
+      "start": 3.84,
+      "end": 4.32,
+      "probability": 0.049938902258872986
+    },
+    {
+      "word": " before",
+      "start": 4.32,
+      "end": 4.64,
+      "probability": 0.9678506255149841
+    },
+    {
+      "word": " you",
+      "start": 4.64,
+      "end": 4.84,
+      "probability": 0.9974133372306824
+    },
+    {
+      "word": " die",
+      "start": 4.84,
+      "end": 5.14,
+      "probability": 0.9811772108078003
+    },
+    {
+      "word": " apparently",
+      "start": 5.14,
+      "end": 5.8,
+      "probability": 0.6027601361274719
+    },
+    {
+      "word": " when",
+      "start": 5.8,
+      "end": 6.22,
+      "probability": 0.9818834066390991
+    },
+    {
+      "word": " you're",
+      "start": 6.22,
+      "end": 6.4,
+      "probability": 0.9988663196563721
+    },
+    {
+      "word": " terrified",
+      "start": 6.4,
+      "end": 6.94,
+      "probability": 0.996356725692749
+    },
+    {
+      "word": " your",
+      "start": 6.94,
+      "end": 7.32,
+      "probability": 0.8963713645935059
+    },
+    {
+      "word": " brains",
+      "start": 7.32,
+      "end": 7.6,
+      "probability": 0.5375994443893433
+    }
+  ]
+}

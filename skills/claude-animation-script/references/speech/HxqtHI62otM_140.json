@@ -1,0 +1,122 @@
+{
+  "original": {
+    "id": "HxqtHI62otM",
+    "token_index": "140",
+    "token": "jails",
+    "start": "39.62",
+    "end": "39.62",
+    "reason": "invalid duration"
+  },
+  "clip_start": 37.62,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " Nobody",
+      "start": 37.62,
+      "end": 37.68,
+      "probability": 0.22752745449543
+    },
+    {
+      "word": " can",
+      "start": 37.68,
+      "end": 37.82,
+      "probability": 0.9933788776397705
+    },
+    {
+      "word": " explain",
+      "start": 37.82,
+      "end": 38.2,
+      "probability": 0.9843830466270447
+    },
+    {
+      "word": " it.",
+      "start": 38.2,
+      "end": 38.4,
+      "probability": 0.9896628260612488
+    },
+    {
+      "word": " But",
+      "start": 38.56,
+      "end": 38.62,
+      "probability": 0.9726886749267578
+    },
+    {
+      "word": " within",
+      "start": 38.62,
+      "end": 38.82,
+      "probability": 0.9644543528556824
+    },
+    {
+      "word": " a",
+      "start": 38.82,
+      "end": 39.0,
+      "probability": 0.9922014474868774
+    },
+    {
+      "word": " year,",
+      "start": 39.0,
+      "end": 39.2,
+      "probability": 0.9983904361724854
+    },
+    {
+      "word": " jails",
+      "start": 39.46,
+      "end": 39.64,
+      "probability": 0.9887843132019043
+    },
+    {
+      "word": " all",
+      "start": 39.64,
+      "end": 40.02,
+      "probability": 0.993014931678772
+    },
+    {
+      "word": " over",
+      "start": 40.02,
+      "end": 40.26,
+      "probability": 0.9819783568382263
+    },
+    {
+      "word": " the",
+      "start": 40.26,
+      "end": 40.38,
+      "probability": 0.9933493733406067
+    },
+    {
+      "word": " country",
+      "start": 40.38,
+      "end": 40.66,
+      "probability": 0.9923674464225769
+    },
+    {
+      "word": " are",
+      "start": 40.66,
+      "end": 40.88,
+      "probability": 0.9890163540840149
+    },
+    {
+      "word": " painting",
+      "start": 40.88,
+      "end": 41.12,
+      "probability": 0.983781099319458
+    },
+    {
+      "word": " their",
+      "start": 41.12,
+      "end": 41.36,
+      "probability": 0.8754538893699646
+    },
+    {
+      "word": " cell",
+      "start": 41.36,
+      "end": 41.6,
+      "probability": 0.35949069261550903
+    },
+    {
+      "word": "-",
+      "start": 41.6,
+      "end": 41.6,
+      "probability": 0.1746392846107483
+    }
+  ]
+}

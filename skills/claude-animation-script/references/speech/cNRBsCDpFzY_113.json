@@ -1,0 +1,116 @@
+{
+  "original": {
+    "id": "cNRBsCDpFzY",
+    "token_index": "113",
+    "token": "On",
+    "start": "33.38",
+    "end": "33.38",
+    "reason": "invalid duration"
+  },
+  "clip_start": 31.380000000000003,
+  "reviewed": false,
+  "candidates": [
+    {
+      "word": " the",
+      "start": 31.38,
+      "end": 31.5,
+      "probability": 0.48903197050094604
+    },
+    {
+      "word": " ferry",
+      "start": 31.5,
+      "end": 31.74,
+      "probability": 0.44251951575279236
+    },
+    {
+      "word": " to",
+      "start": 31.74,
+      "end": 31.94,
+      "probability": 0.9723603129386902
+    },
+    {
+      "word": " go",
+      "start": 31.94,
+      "end": 32.06,
+      "probability": 0.9667301774024963
+    },
+    {
+      "word": " pick",
+      "start": 32.06,
+      "end": 32.22,
+      "probability": 0.9809131026268005
+    },
+    {
+      "word": " up",
+      "start": 32.22,
+      "end": 32.38,
+      "probability": 0.9872825145721436
+    },
+    {
+      "word": " somebody",
+      "start": 32.38,
+      "end": 32.66,
+      "probability": 0.9229057431221008
+    },
+    {
+      "word": " normal.",
+      "start": 32.66,
+      "end": 33.08,
+      "probability": 0.9301888942718506
+    },
+    {
+      "word": " On",
+      "start": 33.36,
+      "end": 33.38,
+      "probability": 0.9513190984725952
+    },
+    {
+      "word": " the",
+      "start": 33.38,
+      "end": 33.48,
+      "probability": 0.9968339800834656
+    },
+    {
+      "word": " way",
+      "start": 33.48,
+      "end": 33.62,
+      "probability": 0.9967537522315979
+    },
+    {
+      "word": " back,",
+      "start": 33.62,
+      "end": 33.96,
+      "probability": 0.9975837469100952
+    },
+    {
+      "word": " fog",
+      "start": 34.32,
+      "end": 34.44,
+      "probability": 0.8743351101875305
+    },
+    {
+      "word": " rolls",
+      "start": 34.44,
+      "end": 34.76,
+      "probability": 0.9837784767150879
+    },
+    {
+      "word": " in",
+      "start": 34.76,
+      "end": 34.96,
+      "probability": 0.9829638004302979
+    },
+    {
+      "word": " so",
+      "start": 34.96,
+      "end": 35.28,
+      "probability": 0.8450775146484375
+    },
+    {
+      "word": "-",
+      "start": 35.28,
+      "end": 35.28,
+      "probability": 0.27242881059646606
+    }
+  ]
+}
