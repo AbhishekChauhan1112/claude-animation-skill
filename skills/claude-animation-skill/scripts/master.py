@@ -9,4 +9,4 @@ def measure(f):
 d=measure(flt)
 for k,v in [('measured_I','input_i'),('measured_TP','input_tp'),('measured_LRA','input_lra'),('measured_thresh','input_thresh'),('offset','target_offset')]:
  flt+=':'+k+'='+d[v]
-sp.run(args+['-map','0:v:0','-map','0:a:0','-af',flt+':linear=true,aresample=48000,asetpts=N/SR/TB,apad,atrim=end_sample='+str(int(sys.argv[3])*1600),'-ar','48000','-c:v','copy','-c:a','aac','-b:a','256k','-movflags','+faststart',dst],check=True)
+sp.run(args+['-map','0:v:0','-map','0:a:0','-af',flt+':linear=true,aresample=48000,asetpts=N/SR/TB,apad,atrim=end_sample='+str(int(sys.argv[3])*1600),'-ar','48000','-c:v','copy','-c:a','aac','-b:a','256k','-video_track_timescale','30','-movflags','+faststart',dst],check=True)

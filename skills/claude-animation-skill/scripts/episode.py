@@ -1,6 +1,7 @@
 """Create a fresh episode and run local narration, review and delivery stages."""
 import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, wave
 from pathlib import Path
+import gates
 
 HERE = Path(__file__).resolve().parents[1]
 FILM = HERE/'assets/film'
@@ -120,19 +121,37 @@ def verify_cues(n):
     need(normalize(' '.join(c[0] for c in cues))==normalize(Path('script.txt').read_text()),
          'Caption wording differs from script.txt. Verify ASR against audio and repair src/words.json.')
 
-def inspect_sample(n):
+def inspect_sample(n, current=True):
+    need(Path('sample.json').exists(),'No reviewed sample')
     meta=load('sample.json')
-    report=load(Path(meta['folder'])/'qa/check.json')
-    need(meta['frames']==n and meta['script']==digest('script.txt') and
-         report['sha256']==digest(Path(meta['folder'])/'movie.mp4') and report['missing']==0 and
-         report['frames']==meta['sample'] and report['reference_pairs']==20*meta['sample'],'Stale sample')
-    notes=Path(meta['folder'])/'qa/review.md'
-    need(notes.is_file() and notes.read_text().strip(),'Complete visual review first')
-    need(notes.read_text().splitlines()[-1].strip()=='PASS','Review has not passed')
-    return dict(meta=meta,movie=report['sha256'],review=digest(notes))
+    labels=meta.get('calibrations',[])
+    need(labels and str(gates.folder(labels[-1]))==meta['folder'] and meta['frames']==n,
+         'Missing calibration chain. Render a fresh sample.')
+    locked={k:digest(k) for k in gates.LOCK}
+    gates.series(labels,meta['sample'],locked)
+    p=Path(meta['folder'])
+    if current:
+        need(gates.inputs()==load(p/'manifest.json')['inputs'],'Source changed after sample review')
+    return dict(meta=meta,receipts=[digest(gates.folder(k)/'receipt.json') for k in labels])
 
 def approved(n):
-    need(Path('approval.json').exists() and load('approval.json')==inspect_sample(n),'Obtain approval for this sample first')
+    need(Path('approval.json').exists() and load('approval.json')==inspect_sample(n,False),
+         'Obtain approval for this sample first')
+
+def present(n):
+    save('presentation.json',inspect_sample(n))
+    print('READY FOR USER REVIEW',Path(load('sample.json')['folder'])/'movie.mp4')
+
+def deliver(label,n):
+    approved(n)
+    p=gates.folder(label)
+    m=gates.read(p/'manifest.json')
+    need(m['kind']=='full' and m['count']==n and m['inputs']==gates.inputs(),'Stale or incomplete final')
+    need(gates.receipt(label)['verdict']=='PASS' and load(p/'approval.json')==load('approval.json'),
+         'Review final against current approval')
+    save('delivery.json',dict(movie=str(p/'movie.mp4'),sha256=digest(p/'movie.mp4'),
+                              receipt=digest(p/'receipt.json')))
+    print('READY FOR DELIVERY',p/'movie.mp4')
 
 def render(a,n):
     sample=a.command=='sample'
@@ -148,6 +167,16 @@ def render(a,n):
         need(state==load('sample.json')['voice'],'Check a new sample after changing narration')
     cuts=load('cuts.json')
     need(cuts and cuts[0]==0 and sorted(set(cuts))==cuts and cuts[-1]<n,'Check cuts.json')
+    files=gates.preflight(n)
+    labels=[]
+    if sample and Path('sample.json').exists() and not a.new_series:
+        prev=load('sample.json')
+        labels=prev.get('calibrations',[])
+        need(labels and prev['sample']==count,'Start a new calibration with --new-series')
+        prior=gates.folder(labels[-1])
+        gates.receipt(labels[-1])
+        need(load(prior/'manifest.json')['locked']=={k:files[k] for k in gates.LOCK},
+             'Narration, cues or plan changed. Use --new-series')
     folder=Path('passes')/a.label
     need(re.fullmatch('[A-Za-z0-9_-]+',a.label),'Use a fresh simple pass name')
     folder.mkdir(parents=True)
@@ -157,12 +186,20 @@ def render(a,n):
         '--gl=swangle','--concurrency=3','--crf=11','--image-format=png','--timeout=120000')
     run(sys.executable,HERE/'scripts/master.py',raw,final,count)
     run(sys.executable,CHECK,final,folder/'qa',count,'--cuts',*[k for k in cuts if k<count])
+    gates.prepare(folder,a.command,count,files)
+    if not sample:
+        save(folder/'approval.json',load('approval.json'))
     if sample:
-        save('sample.json',dict(folder=str(folder),sample=count,frames=n,script=digest('script.txt'),voice=state))
+        candidate=gates.identity(files,list(gates.rows(folder/'qa/frames.csv')))
+        for label in labels:
+            earlier=gates.receipt(label)
+            need(all(earlier[k]!=candidate[k] for k in candidate),
+                 'Repeated pictures or unchanged design. Previous series retained. Make a visual revision.')
+        save('sample.json',dict(calibrations=labels+[a.label],folder=str(folder),sample=count,frames=n,script=digest('script.txt'),voice=state))
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('command',choices=['init','voice','align','sample','approve','full'])
+    p.add_argument('command',choices=['init','voice','align','sample','compare','seal','present','approve','full','deliver'])
     p.add_argument('job',type=Path)
     p.add_argument('--seconds',type=float,default=0)
     g=p.add_mutually_exclusive_group()
@@ -171,6 +208,7 @@ def main():
     g.add_argument('--espeak',action='store_true')
     g.add_argument('--elevenlabs',action='store_true')
     p.add_argument('--cloud-consent',action='store_true')
+    p.add_argument('--new-series',action='store_true')
     p.add_argument('--sample-approved',action='store_true')
     p.add_argument('--scale',type=float,default=1)
     p.add_argument('--asr',default='small.en')
@@ -191,9 +229,16 @@ def main():
         need(a.model or a.espeak or a.wav or a.elevenlabs,'Specify a Piper --model or local fallback')
         narration(a,n)
     elif a.command=='align':align(a,n)
+    elif a.command=='compare':gates.compare(a.label)
+    elif a.command=='seal':gates.seal(a.label)
+    elif a.command=='present':present(n)
+    elif a.command=='deliver':deliver(a.label,n)
     elif a.command=='approve':
         need(a.sample_approved,'Explicit sample approval required')
-        save('approval.json',inspect_sample(n))
+        shown=inspect_sample(n)
+        need(Path('presentation.json').is_file() and load('presentation.json')==shown,
+             'Run present and show the current sample before asking for approval')
+        save('approval.json',shown)
     else:render(a,n)
 
 if __name__=='__main__':main()

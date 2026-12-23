@@ -2,6 +2,12 @@
 
 Three cooperating skills for making original, narrated 1080 × 1920 shorts in Three.js and Remotion. The agent writes and stages each story. The Python tools prepare a project, generate local speech, align words, render, verify every frame and enforce the approval sequence.
 
+## Required review workflow
+
+Claude and Codex follow the same [production contract](skills/claude-animation-skill/WORKFLOW.md). Study the [approved opening](skills/claude-animation-skill/assets/bank-opening/README.md) and [regression cases](skills/claude-animation-skill/CASEBOOK.md). The workflow now requires three distinct reviewed sample renders, native reference pairs, event decisions, audio and shot observations, the user’s approval and a separately reviewed full export. Checks validate evidence and file identity. Visual judgment and actual consent remain human responsibilities. No tool guarantees identical artistic results.
+
+Legacy approvals do not satisfy this workflow. Preserve old projects and start a fresh labeled calibration with --new-series. The installer copies files, so existing host copies need updating too. Run `python install.py claude --update` or `python install.py codex --update` for an existing complete installation. This preserves the old folders outside the active skills directory. Reconcile local edits from the printed backup and start a fresh session. Never mix versions.
+
 ## Install
 
 Use Python 3.11+, FFmpeg and ffprobe, Node 20+, npm, and a WebGL2-capable Chromium runtime. Remotion may download its browser. From the repository root on Linux or macOS run the installer for the host you use.

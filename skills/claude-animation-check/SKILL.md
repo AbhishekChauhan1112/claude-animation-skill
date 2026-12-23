@@ -4,6 +4,8 @@ description: Review an animated Short or sample against 20 measured reference fi
 ---
 
 # Review an animation
+Follow M/WORKFLOW.md for every production pass. Select matching render frames in inspection.json and run compare. Inspect the generated pairs, complete the form and event notes, then seal. Use REVISE for an inspected pass with unresolved defects. Review prefix.csv for the final film. Only present or deliver can mark a movie ready to show.
+
 Use this skill directory as C and sibling claude-animation-skill as M. Read references/metrics.md, references/depth/Review.md and M/references/STYLE_BIBLE.md. History documents are superseded. Never sharpen.
 
 ## Run

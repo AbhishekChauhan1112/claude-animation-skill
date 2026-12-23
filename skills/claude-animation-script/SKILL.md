@@ -4,6 +4,8 @@ description: Develop original visual mystery ideas, hooks, scripts and timed sho
 ---
 
 # Write the reveal
+Read the production skill’s WORKFLOW.md before handoff. Record the earliest permissible payoff frame and every clue’s state. Audition the actual take with captions hidden. Resolve ambiguous verbs, names, amounts and negations before locking the calibration series.
+
 Use this directory as S. Read references/SCRIPT_FORMULA.md, Script-review.md and stories.csv. For a specific timing question consult sentences.csv, connectives.csv, Script-deltas.csv and review/README.md. The transcripts are uncertain ASR evidence. Never recycle dialogue or present inferred retention as watch-time data.
 
 1. Get the intended duration, topic constraints and language from the conversation. Subtract planned silent action time. Run `python "$S/scripts/budget.py" SPOKEN_SECONDS`. It scales the actual minimum, median and maximum observed token rates. Treat the result as an estimate, especially for other languages.
