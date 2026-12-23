@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "title": "The workshop visitor",
+  "frames": 120,
+  "environment": "district",
+  "cast": {
+    "captain": {
+      "style": "skipper",
+      "coat": "#225289",
+      "accent": "#f4af3a"
+    },
+    "woman": {
+      "style": "scarf",
+      "coat": "#aa3044",
+      "accent": "#ffe4a1"
+    },
+    "man": {
+      "style": "bowler",
+      "coat": "#148783",
+      "accent": "#f4bb4f"
+    },
+    "child": {
+      "style": "boy",
+      "coat": "#dc7223",
+      "accent": "#ffcf47"
+    }
+  },
+  "shots": [
+    {
+      "start": 0,
+      "light": "day",
+      "set": "road",
+      "actors": [
+        "child"
+      ],
+      "action": "walk",
+      "expression": "doubt",
+      "lens": "wide",
+      "camera": [
+        [
+          -0.34,
+          1.81,
+          4.96,
+          0,
+          1.13,
+          0
+        ],
+        [
+          0.32,
+          1.72,
+          4.83,
+          0,
+          1.13,
+          0
+        ]
+      ],
+      "move": [
+        0,
+        58
+      ],
+      "focus": "face",
+      "caption": 1615
+    },
+    {
+      "start": 60,
+      "light": "interior",
+      "set": "workshop",
+      "actors": [
+        "child",
+        "man"
+      ],
+      "action": "react",
+      "expression": "doubt",
+      "lens": "wide",
+      "camera": [
+        [
+          -0.18,
+          1.55,
+          6.32,
+          0,
+          1.26,
+          0
+        ],
+        [
+          0.19,
+          1.58,
+          6.16,
+          0,
+          1.26,
+          0
+        ]
+      ],
+      "move": [
+        63,
+        105
+      ],
+      "focus": "face",
+      "caption": 1615
+    }
+  ]
+}

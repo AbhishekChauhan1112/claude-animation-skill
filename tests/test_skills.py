@@ -111,6 +111,7 @@ class Workflow(unittest.TestCase):
             if not Path(f).exists():Path(f).write_text('fixture')
         Path('public/foley.wav').write_bytes(b'fixture')
         entry=Path('src/Episode.tsx')
+        entry.write_text((M/'assets/Episode.tsx').read_text())
         with self.assertRaises(SystemExit):g.preflight(1350)
         source=(M/'assets/bank-opening/src/Episode.tsx').read_text()
         entry.write_text(source)

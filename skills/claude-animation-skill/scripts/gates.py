@@ -51,7 +51,7 @@ def inputs():
     files = set(map(Path, LOCK))
     for name in ('src', 'public'):
         files.update(p for p in Path(name).rglob('*') if p.is_file())
-    files.update(p for p in [Path('package-lock.json'), *Path('.').glob('remotion.config.*')] if p.is_file())
+    files.update(p for p in [Path('package-lock.json'), Path('engine-lock.json'), Path('physics.csv'), Path('scene.json'), *Path('.').glob('remotion.config.*')] if p.is_file())
     return {str(p): sha(p) for p in sorted(files)}
 
 
@@ -161,6 +161,8 @@ def validate(form,count,cuts,events,final):
 
 def snapshot(p):
     files = [p/'movie.mp4',p/'manifest.json', *sorted((p/'qa').rglob('*'))]
+    if (p/'scene.json').exists():
+        files.append(p/'scene.json')
     if (p/'approval.json').exists():
         files.append(p/'approval.json')
     return {str(f.relative_to(p)):sha(f) for f in files if f.is_file()}
@@ -311,6 +313,6 @@ def compare(label):
 
 
 def identity(files,data):
-    design={k:v for k,v in files.items() if k.startswith('src/') and not k.endswith('.json')}
+    design={k:v for k,v in files.items() if k=='src/scene.json' or (k.startswith('src/') and not k.endswith('.json'))}
     pictures=hashlib.sha256(','.join(r['bgr_crc32'] for r in data).encode()).hexdigest()
     return dict(pictures=pictures,design=hashlib.sha256(json.dumps(design,sort_keys=True).encode()).hexdigest())

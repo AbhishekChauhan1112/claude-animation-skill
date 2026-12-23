@@ -1,0 +1,242 @@
+{
+  "version": 2,
+  "title": "The Ferryman",
+  "frames": 470,
+  "environment": "harbor",
+  "cast": {
+    "captain": {
+      "style": "skipper",
+      "coat": "#225289",
+      "accent": "#f4af3a"
+    },
+    "woman": {
+      "style": "scarf",
+      "coat": "#aa3044",
+      "accent": "#ffe4a1"
+    },
+    "man": {
+      "style": "bowler",
+      "coat": "#148783",
+      "accent": "#f4bb4f"
+    },
+    "child": {
+      "style": "boy",
+      "coat": "#dc7223",
+      "accent": "#ffcf47"
+    }
+  },
+  "shots": [
+    {
+      "start": 0,
+      "light": "dusk",
+      "set": "boat",
+      "actors": [
+        "captain"
+      ],
+      "action": "drill",
+      "expression": "focused",
+      "lens": "portrait",
+      "camera": [
+        [
+          -0.28,
+          2.25,
+          5.15,
+          0.06,
+          1.1,
+          0
+        ],
+        [
+          0.13,
+          1.96,
+          3.95,
+          0.13,
+          1.27,
+          0.14
+        ]
+      ],
+      "move": [
+        0,
+        87
+      ],
+      "focus": "face",
+      "caption": 1615
+    },
+    {
+      "start": 102,
+      "light": "dusk",
+      "set": "boat",
+      "actors": [
+        "captain"
+      ],
+      "action": "drill",
+      "expression": "focused",
+      "lens": "insert",
+      "camera": [
+        [
+          0.89,
+          1.47,
+          2.49,
+          0.32,
+          0.5,
+          0.51
+        ],
+        [
+          0.57,
+          1.45,
+          2.24,
+          0.4,
+          0.41,
+          0.59
+        ]
+      ],
+      "move": [
+        109,
+        150
+      ],
+      "focus": "bit",
+      "caption": 1590
+    },
+    {
+      "start": 188,
+      "light": "dusk",
+      "set": "quay",
+      "actors": [
+        "woman",
+        "man"
+      ],
+      "action": "react",
+      "expression": "doubt",
+      "lens": "wide",
+      "camera": [
+        [
+          -0.34,
+          1.81,
+          4.96,
+          0,
+          1.13,
+          0
+        ],
+        [
+          0.32,
+          1.72,
+          4.83,
+          0,
+          1.13,
+          0
+        ]
+      ],
+      "move": [
+        199,
+        243
+      ],
+      "focus": "face",
+      "caption": 1615
+    },
+    {
+      "start": 258,
+      "light": "night",
+      "set": "bank",
+      "actors": [
+        "child",
+        "captain"
+      ],
+      "action": "hide",
+      "expression": "surprise",
+      "lens": "wide",
+      "camera": [
+        [
+          -0.14,
+          1.42,
+          3.67,
+          0,
+          1.17,
+          0
+        ],
+        [
+          0.15,
+          1.36,
+          3.45,
+          0.08,
+          1.24,
+          0
+        ]
+      ],
+      "move": [
+        270,
+        326
+      ],
+      "focus": "reveal",
+      "caption": 1510
+    },
+    {
+      "start": 347,
+      "light": "night",
+      "set": "boat",
+      "actors": [
+        "captain"
+      ],
+      "action": "leak",
+      "expression": "focused",
+      "lens": "insert",
+      "camera": [
+        [
+          0.89,
+          1.27,
+          2.06,
+          0.35,
+          0.52,
+          0.56
+        ],
+        [
+          0.78,
+          1.44,
+          1.94,
+          0.4,
+          0.25,
+          0.6
+        ]
+      ],
+      "move": [
+        363,
+        402
+      ],
+      "focus": "bit",
+      "caption": 1590
+    },
+    {
+      "start": 415,
+      "light": "night",
+      "set": "boat",
+      "actors": [
+        "captain"
+      ],
+      "action": "smile",
+      "expression": "smile",
+      "lens": "portrait",
+      "camera": [
+        [
+          -0.12,
+          1.94,
+          3.45,
+          0.02,
+          1.65,
+          0.15
+        ],
+        [
+          -0.21,
+          1.95,
+          3.03,
+          -0.03,
+          1.77,
+          0.1
+        ]
+      ],
+      "move": [
+        416,
+        446
+      ],
+      "focus": "face",
+      "caption": 1530
+    }
+  ]
+}

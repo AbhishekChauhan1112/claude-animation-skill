@@ -4,6 +4,7 @@ description: Develop original visual mystery ideas, hooks, scripts and timed sho
 ---
 
 # Write the reveal
+For V2, read the sibling production ENGINE.md. Propose stories grounded in the available sets and actions. Name the contact, expression and lens purpose for each beat. Separate the planned full cut list from the compiled prefix.
 Read the production skill’s WORKFLOW.md before handoff. Record the earliest permissible payoff frame and every clue’s state. Audition the actual take with captions hidden. Resolve ambiguous verbs, names, amounts and negations before locking the calibration series.
 
 Use this directory as S. Read references/SCRIPT_FORMULA.md, Script-review.md and stories.csv. For a specific timing question consult sentences.csv, connectives.csv, Script-deltas.csv and review/README.md. The transcripts are uncertain ASR evidence. Never recycle dialogue or present inferred retention as watch-time data.

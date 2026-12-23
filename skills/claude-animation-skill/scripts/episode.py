@@ -2,6 +2,7 @@
 import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, wave
 from pathlib import Path
 import gates
+import engine
 
 HERE = Path(__file__).resolve().parents[1]
 FILM = HERE/'assets/film'
@@ -24,24 +25,21 @@ def need(ok, message):
     if not ok:
         raise SystemExit(message)
 
-def init(seconds):
+def init(seconds,environment='harbor'):
     n=round(seconds*30)
     need(n>2,'Choose a positive duration with room for a sample')
-    save('episode.json',dict(frames=n))
+    save('episode.json',dict(frames=n,engine=2,environment=environment))
     package=load(FILM/'package.json')
     package['name']='episode'
     del package['scripts']['render']
     save('package.json',package)
-    shutil.copytree(FILM/'src','src',ignore=shutil.ignore_patterns('Gatehouse.tsx','*.json'))
+    engine.initialize(n,environment)
     Path('public').mkdir()
     shutil.copy(FILM/'public/Lato-Black.ttf','public')
     shutil.copy(FILM/'Lato-license.txt','.')
-    root=(FILM/'src/index.tsx').read_text().replace('Gatehouse','Episode').replace('{615}','{'+str(n)+'}')
-    Path('src/index.tsx').write_text(root)
-    shutil.copy(HERE/'assets/Episode.tsx','src')
     Path('script.txt').touch()
     save('cuts.json',[0])
-    print(n,'frames. Write script.txt and replace starter blocking in src/Episode.tsx.')
+    print(n,'frames. Write script.txt, cuts.json and scene.json. Run compile before rendering.')
 
 def cloud(text,out):
     import http.client
@@ -167,6 +165,11 @@ def render(a,n):
         need(state==load('sample.json')['voice'],'Check a new sample after changing narration')
     cuts=load('cuts.json')
     need(cuts and cuts[0]==0 and sorted(set(cuts))==cuts and cuts[-1]<n,'Check cuts.json')
+    need(load('episode.json').get('engine')==2,'Start a new V2 job. Keep prior work in its original folder.')
+    plan=engine.compile_scene(n,check=True)
+    need(plan['frames']==count,'Compiled length must match the requested render')
+    if not sample:
+        engine.verify_opening(plan,load('sample.json'))
     files=gates.preflight(n)
     labels=[]
     if sample and Path('sample.json').exists() and not a.new_series:
@@ -186,6 +189,9 @@ def render(a,n):
         '--gl=swangle','--concurrency=3','--crf=11','--image-format=png','--timeout=120000')
     run(sys.executable,HERE/'scripts/master.py',raw,final,count)
     run(sys.executable,CHECK,final,folder/'qa',count,'--cuts',*[k for k in cuts if k<count])
+    shutil.copy('scene.json',folder)
+    shutil.copy('physics.csv',folder/'qa')
+    shutil.copy('engine-lock.json',folder/'qa')
     gates.prepare(folder,a.command,count,files)
     if not sample:
         save(folder/'approval.json',load('approval.json'))
@@ -199,8 +205,9 @@ def render(a,n):
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('command',choices=['init','voice','align','sample','compare','seal','present','approve','full','deliver'])
+    p.add_argument('command',choices=['init','compile','voice','align','sample','compare','seal','present','approve','full','deliver'])
     p.add_argument('job',type=Path)
+    p.add_argument('--environment',choices=['harbor','district'],default='harbor')
     p.add_argument('--seconds',type=float,default=0)
     g=p.add_mutually_exclusive_group()
     g.add_argument('--model',type=Path)
@@ -222,10 +229,12 @@ def main():
         need(a.seconds>0,'Supply --seconds')
         a.job.mkdir(parents=True)
         os.chdir(a.job)
-        return init(a.seconds)
+        return init(a.seconds,a.environment)
     os.chdir(a.job)
     n=load('episode.json')['frames']
-    if a.command=='voice':
+    if a.command=='compile':
+        print(engine.compile_scene(n)['frames'],'frames compiled. Inspect physics.csv.')
+    elif a.command=='voice':
         need(a.model or a.espeak or a.wav or a.elevenlabs,'Specify a Piper --model or local fallback')
         narration(a,n)
     elif a.command=='align':align(a,n)
