@@ -7,7 +7,8 @@ description: Create an original vertical Three.js and Remotion animated short fr
 Read WORKFLOW.md and CASEBOOK.md here before planning. Both hosts use the same commands. Treat every render as internal until present or deliver succeeds.
 Use this SKILL.md's directory as M. S and C are sibling claude-animation-script and claude-animation-check. Read both SKILL.md files at the stages below. Use their instructions directly. Work outside the installed skill tree in a fresh JOB directory. Use the Python environment with the repository requirements. Let E be the absolute path to M/scripts/episode.py. Commands below assume these shell variables have been set.
 
-## V2.2 production engine
+## V2.3 production engine
+Read assets/engine-v2/FRAMING.md. Use the shared slim rig for both environments. Stage full figures around the story props and review flagged frames in physics.csv before presenting a sample.
 Use the shared face contour in both packs. Check the cheeks and chin against assets/engine-v2/FACE.md in an unobstructed pose. Keep the slim framing guidance separate from face shape.
 Read ENGINE.md before proposing a story. Author scene.json. Never rewrite protected rendering modules in a job. Match an idea to supported sets and actions. Missing mechanics require an explicit engine extension in the source repository with tests before selecting them. Use the bank opening and pass 12 film for visual guidance. Keep narration local unless the user separately approves ElevenLabs.
 

@@ -3,7 +3,7 @@ import React,{useMemo} from 'react'
 import * as T from 'three'
 import {faceRadius,faceDistance} from './face.mjs'
 import {art,ink} from './paint'
-import {pose,shellFrame,stride} from './motion.mjs'
+import {pose,shellFrame,leg} from './motion.mjs'
 const gold='#ffca55',snow='#fff9ee'
 function paintActor(a,cast,p,head,night){
  const {g,grad,path,box,oval,glow}=a
@@ -100,10 +100,10 @@ function Shell({cast,p,head,night}){
  outgoingLight+=vec3(.19,.14,.08)*rim*band;
  #include <opaque_fragment>`)
  };return m},[])
- return <mesh position={rig.center} rotation-z={rig.rotation} geometry={geo} material={mat}/>
+ return <mesh position={rig.center} scale={rig.scale} rotation-z={rig.rotation} geometry={geo} material={mat}/>
 }
 // Camera-facing ink strip along a spatial Bezier. Width is independent of tessellation.
-function Ribbon({a,b,c,width=.048}){
+function Ribbon({a,b,c,width=.034}){
  const geo=useMemo(()=>new T.PlaneGeometry(1,1,1,18),[])
  const curve=new T.QuadraticBezierCurve3(...[a,b,c].map(v=>new T.Vector3(...v)))
  const pos=geo.attributes.position
@@ -120,17 +120,17 @@ export function Actor({cast,s,f,i=0,seated=false,position=[0,0,0],scale=1}:any){
  return <group position={[position[0]+(p.walk?time*p.speed:0),position[1],position[2]]} scale={scale}>
  {[false,true].map(h=><Shell key={String(h)} cast={cast} p={p} head={h} night={night}/>)}
  {[-1,1].map(side=>{
- const a=p.shoulder(side),b=p.wrist(side),shoe=stride(time,side,p.speed,p.step)
- const foot=[side*(seated?.208:.24)+(p.walk?shoe.x-time*p.speed:0),.064+(p.walk?shoe.y:0),seated?.31:.055]
- const knee=[side*(seated?.231:.317),.52,seated?.46:.11]
+ const a=p.shoulder(side),b=p.wrist(side)
+ const {hip,knee,foot}=leg(p,time,side,scale)
  return <group key={side}>
- <Ribbon a={a} b={[(a[0]+b[0])*.5+side*.27,Math.min(a[1],b[1])-.21,Math.max(.43,b[2])]} c={b}/>
- <mesh position={b} scale={[.086,.089,.088]}><sphereGeometry args={[1,18,12]}/><meshStandardMaterial color={ink}/></mesh>
- {[-1,0,1].map(j=><mesh key={j} position={[b[0]+j*.039,b[1]-.031,b[2]+.053]} scale={[.023,.048,.028]}><sphereGeometry args={[1,10,7]}/><meshBasicMaterial color={ink}/></mesh>)}
- <Ribbon a={[side*.21,.72,.055]} b={[side*.275,.59,knee[2]]} c={knee}/>
- <Ribbon a={knee} b={[foot[0]-.02,.295,foot[2]]} c={foot}/>
- <mesh position={foot} scale={[.101,.064,.15]}><sphereGeometry args={[1,18,10]}/><meshStandardMaterial color="#39212a"/></mesh>
- {[0,1,2].map(j=><mesh key={j} position={[foot[0],foot[1]+.059-j*.009,foot[2]+.05+j*.027]}><boxGeometry args={[.09,.009,.015]}/><meshBasicMaterial color={gold}/></mesh>)}
+ <Ribbon a={a} b={[(a[0]+b[0])*.5+side*(seated?.19:.105),Math.min(a[1],b[1])-.045,Math.max(.21,b[2])]} c={b}/>
+ <mesh position={b} scale={[.065,.067,.066]}><sphereGeometry args={[1,18,12]}/><meshStandardMaterial color={ink}/></mesh>
+ {[-1,0,1].map(j=><mesh key={j} position={[b[0]+j*.029,b[1]-.031,b[2]+.053]} scale={[.018,.036,.021]}><sphereGeometry args={[1,10,7]}/><meshBasicMaterial color={ink}/></mesh>)}
+ <Ribbon a={hip} b={[(hip[0]+knee[0])/2,(hip[1]+knee[1])/2,knee[2]]} c={knee}/>
+ <mesh position={knee}><sphereGeometry args={[.018,10,6]}/><meshBasicMaterial color={ink}/></mesh>
+ <Ribbon a={knee} b={[(knee[0]+foot[0])/2,(knee[1]+foot[1])/2,foot[2]]} c={foot}/>
+ <mesh position={foot} scale={[.081,.052,.125]}><sphereGeometry args={[1,18,10]}/><meshStandardMaterial color="#39212a"/></mesh>
+ {[0,1,2].map(j=><mesh key={j} position={[foot[0],foot[1]+.048-j*.009,foot[2]+.04+j*.022]}><boxGeometry args={[.072,.008,.013]}/><meshBasicMaterial color={gold}/></mesh>)}
  </group>})}
  </group>
 }

@@ -3,7 +3,7 @@ import {AbsoluteFill,Audio,staticFile,useCurrentFrame} from 'remotion'
 import {ThreeCanvas} from '@remotion/three'
 import * as T from 'three'
 import {useThree} from '@react-three/fiber'
-import {lens,ease} from './motion.mjs'
+import {lens,actorScale,pose} from './motion.mjs'
 import {Actor} from './Actor'
 import {Boat,Reeds,Harbor,Shadow} from './Harbor'
 import {Auger} from './Tool'
@@ -19,9 +19,9 @@ function Set({s,f}){
  return <>
  <Harbor s={s} f={f}/>
  {s.set==='boat'?<group rotation-z={.009*Math.sin(f*.082)}><Boat/>{person(0,{seated:true})}<Auger s={s} f={f}/></group>:
- s.set==='quay'?<><Boat dock/>{s.actors.map((id,i)=><group key={id} position={[(i-(s.actors.length-1)/2)*1.17,0,.04-i*.21]}><Shadow p={[0,.01,0]} w={1.52} d={1.13}/>{person(i,{scale:i?.97:.86})}</group>)}</>:
+ s.set==='quay'?<><Boat dock/>{s.actors.map((id,i)=><group key={id} position={[(i-(s.actors.length-1)/2)*1.17,0,.04-i*.21]}><Shadow p={[pose(s,f,i).walk?(f-s.start)*pose(s,f,i).speed:0,.01,0]} w={.97} d={.68}/>{person(i,{scale:actorScale(s,i)})}</group>)}</>:
  <><group position={[.68,.35,-3.8]}><Boat/><Actor cast={scene.cast[s.actors[1]]} s={{...s,action:'drill',expression:'focused'}} f={f-s.start} seated/><Auger s={{...s,action:'drill'}} f={f-s.start}/></group>
- <group position={[0,-.17,0]}><mesh position={[0,-.18,0]} scale={[2.4,.19,.92]}><sphereGeometry args={[1,32,14]}/><meshStandardMaterial color="#32583c"/></mesh><Reeds f={f}/>{person(0,{scale:.76,position:[-.39+.21*ease(f,s.start+12,s.start+46),0,0]})}</group></>}
+ <group position={[0,-.17,0]}><mesh position={[0,-.18,0]} scale={[2.4,.19,.92]}><sphereGeometry args={[1,32,14]}/><meshStandardMaterial color="#32583c"/></mesh><Reeds f={f}/>{person(0,{scale:actorScale(s,0),position:[-.38,0,0]})}</group></>}
  </>
 }
 export function Episode({preview}:any){

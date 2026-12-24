@@ -1,5 +1,6 @@
-# Animation engine V2.2
+# Animation engine V2.3
 
+See the [V2.3 framing study](assets/engine-v2/FRAMING.md) for rig dimensions, camera offsets and projected width checks.
 Use the same commands in Claude and Codex. The production control surface is scene.json. Artwork is generated in Three.js and @remotion/three at 1080 × 1920 and 30 fps. All dimensional, palette and timing parameters in this engine are authored choices. The reference tables measure rendered pixels.
 
 ## Start
