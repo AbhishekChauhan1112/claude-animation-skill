@@ -54,6 +54,21 @@ def railway_state(shot, q, check, vector):
     check(number(q.get('soot',1)) and 0<=q.get('soot',1)<=1, 'invalid soot')
 
 
+def island_state(shot, q, check, vector):
+    """Flight and sailing paths, islands, eyes and the chart of the island pack."""
+    for name,n in (('plane',7),('ship',4),('loose',4)):
+        if name in q:
+            keys=q[name]
+            check(isinstance(keys,list) and keys and all(vector(k,n) for k in keys) and all(a[0]<b[0] for a,b in zip(keys,keys[1:])), 'invalid '+name)
+    check('isles' not in q or q['isles']=='all' or isinstance(q['isles'],list) and len(q['isles'])<=14 and all(vector(p,4) and p[2]>0 for p in q['isles']), 'invalid islands')
+    for name in ('speed','shake','chain','veil','spin'):
+        check(name not in q or number(q[name]) or vector(q[name],4) and q[name][0]<q[name][2], 'invalid '+name)
+    check(isinstance(q.get('ride',[]),list) and set(q.get('ride',[]))<=set(shot['actors']), 'nobody of that name to fly')
+    check(not {'ride','mount','wing','wash'}&set(q) or 'plane' in q, 'an aircraft is needed')
+    check((shot['set']=='lap')==('lap' in q), 'the chart belongs to the lap')
+    check('bare' not in q or isinstance(q['bare'],list) and all(vector(b,2) or vector(b,3) for b in q['bare']), 'invalid opening in the jungle')
+
+
 def validate_pack(shot, end, cast, rules):
     """Keyframed staging for a self-contained pack. pack.json lists its sets, appearances, moods, props and state keys."""
     start=shot['start']
@@ -93,6 +108,8 @@ def validate_pack(shot, end, cast, rules):
     check(isinstance(warp,list) and len(warp)>1 and all(number(v) and v>=0 for v in warp) and all(b>=a for a,b in zip(warp,warp[1:])), 'film time must not run backwards')
     if rules['name']=='railway':
         railway_state(shot,q,check,vector)
+    if rules['name']=='island':
+        island_state(shot,q,check,vector)
 
 
 def validate(doc, frames, cuts):

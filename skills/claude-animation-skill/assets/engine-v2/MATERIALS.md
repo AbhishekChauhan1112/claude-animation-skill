@@ -68,6 +68,27 @@ Viewers notice these at once, and the owner of this film did each time. Measure 
 - Give the ending a second meaning for something already seen, and stop on it.
 - Around 52 seconds has worked best. Plan the word count for that length. Speeding up a finished film is possible (`scripts/retime.py`), but it pushes the voice above the reference pace.
 
+## Water, leaves and paper
+
+The `island` pack adds an open sea and everything on it. It was made from the railway pack by the steps below.
+
+![Frames from the island film](island.jpg)
+
+| Material | Use | What sells it |
+|---|---|---|
+| Sea | `Sea` | Reflects the real scene, drawn a second time from below the surface. Shallows turn turquoise over sand, foam at every shore, a wake behind a moving ship |
+| Sky and time of day | `Sky`, the table `TIME` | Sun, sky, fog, water and lamps change together for day, dawn, dusk and night |
+| Jungle | `Jungle`, `Palm` | About 30,000 separate leaves over a dark core, feathered fronds, some of them dead |
+| Painted steel | `Ship` with rocky 0 | Cliff texture as flat paint over rivets and seams, bare steel where the painters have not been |
+| Cloth in wind | `Ribbon` | One size everywhere: on a neck, in the air, in a tree |
+| Printed paper | `chartSheet` in `Chart.ts` | Soundings, contours, names, degree border, compass, worn folds. A simple cartoon map was refused |
+
+- **Known things need their real detail.** Everybody knows what a map, a paper or a sign looks like. Draw the print, the names, the folds and the wear.
+- **Draw a reflection wider than the picture.** Ripples look past the edge, and the last column of pixels turns into bars.
+- **Use solid noise for skies.** Noise laid around a cylinder shows a seam where it meets itself.
+- **Give one share name to one geometry.** `Part` keeps a shape by its share name. Two shapes under one name showed a propeller without blades.
+- **Place a thing once.** A position used by two drawings, such as an island on the sea and on a chart, belongs in `rig.mjs`.
+
 ## A film in another setting
 
 The railway pack is a set of parts, not a template for trains only.
@@ -83,6 +104,7 @@ The railway pack is a set of parts, not a template for trains only.
 
 ```bash
 export ANIMATION_GL=angle-egl ANIMATION_TABS=2   # Linux with a GPU. Use angle on macOS. The default swangle works everywhere, slowly.
+python "$M/scripts/probe.py" "$JOB"                              # every staging fault at once
 python "$M/scripts/stills.py" "$JOB" "$JOB/look" 0,48,120,300     # a numbered sheet in seconds
 python "$M/scripts/retime.py" "$JOB" 52.6                          # shorter film, same voice, nothing cut
 python "$M/scripts/hires.py" "$JOB" final --width 1440             # 2K, resumable
@@ -90,4 +112,4 @@ python "$M/scripts/hires.py" "$JOB" final --width 1440             # 2K, resumab
 
 Two GPU tabs were faster than six on a laptop, and six ran out of memory. Keep large working files off a memory-backed /tmp.
 
-The complete scene, sound script and shot plan are in [the worked example](../examples/never-came-out/README.md).
+The complete scenes, sound scripts and shot plans are in the worked examples: [the train](../examples/never-came-out/README.md) and [the island](../examples/the-island/README.md).

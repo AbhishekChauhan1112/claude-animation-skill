@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "title": "Island",
+  "environment": "island",
+  "frames": 2,
+  "cast": {
+    "pilot": {
+      "style": "pilot",
+      "coat": "#8a4f2b",
+      "accent": "#e0202c"
+    }
+  },
+  "shots": []
+}

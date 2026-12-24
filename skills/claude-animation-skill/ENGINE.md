@@ -1,4 +1,4 @@
-# Animation engine V2.4
+# Animation engine V2.5
 
 Read the [materials guide](assets/engine-v2/MATERIALS.md) first. It sets the look for new films and explains how to build a pack for another setting.
 
@@ -41,6 +41,7 @@ A folder with a pack.json is a pack. It brings its own components, motion and pr
 
 Shots in a pack use keyframed staging instead of named actions. Read `assets/examples/never-came-out/tools/scene.py` for the helpers.
 
+- `python scripts/probe.py JOB` lists every staging fault of a scene in one run. compile stops at the first.
 - An actor has a path from, to, a travel window, a step length gait in frames, a size k and keys. Each key gives a frame, a duration d and any of h0, h1 (hands, offsets from the hip), e (elbows), tilt, head, look, down, up, osc, prop, lean, lit and mood. Feet plant and never slide.
 - The camera has two endpoints, a move window, two fields of view, two focus points and an aperture. caption is the text height in pixels.
 - state holds everything else that changes. In the railway pack: train [frame, z, frame, z], front (the train in the valley), soot, edge, wet [first frame, last frame, from, to], bare, puddle, cloth {ripple, lift, lamps, push}, ribbon, hush, lantern, torch, steam, wisp, sun, far, out and dark.
@@ -48,6 +49,16 @@ Shots in a pack use keyframed staging instead of named actions. Read `assets/exa
 - probes.mjs stops a scene with a head over 31 percent of the width, a face cut by the edge, stretched limbs, sliding feet, people on the line or a camera inside the train. crop: true switches the head checks off, so use it only when no face is in the frame.
 
 Railway sets: mouth (day, both tunnel ends), vale (day, the whole train from above), car (dark, inside an armoured coach), bore (dark, the tunnel) and fork (dark, the branch behind the painted wall). Appearances: tec, master, guard, guard2 and driver. The brick arch in fork is smaller than the train. Never show the train passing it.
+
+Island sets: sea and deck (day, dawn, dusk, night), pier (day, dusk), harbour (day, dawn) and lap (day, the chart on a knee). Appearances: pilot, boss, captain, sailor, sailor2, digger and docker. Props: map, draw, branch, paint, sunhat. Its state keys:
+
+- plane is a list of [frame, x, y, z, yaw, pitch, roll], ship a list of [frame, x, z, yaw]. Motion runs smoothly through every key. ride lists who sits in the aircraft, with places given from its middle. mount true lets the camera fly along, its numbers are then distances from the aircraft. wing adds more aircraft, moored parks some, spin stops the propeller, wash adds spray.
+- isles lists true islands as [x, z, radius, shape], or "all" for the eleven on the chart. field fills the sea to the horizon.
+- speed, shake, chain, veil, spin and gun take one number, or [first frame, from, last frame, to].
+- rocky .62 is the daytime skin of the ship, 0 the painted hull. bare opens the jungle from z to z. patch leaves steel unpainted. ports lights the portholes, plank hangs the painters' stage, eyes opens eyes in the leaves.
+- scarf names who wears it, unwrap the frame it leaves, loose its flight, palm its angle on the tree and palmAt when it lands.
+- lap drives the chart: count [from, to] numbers the islands, draw [from, to] rings the place in at, tap rests a hand on the paper.
+- probes.mjs also keeps the aircraft clear of crowns and leaves, and the camera out of the jungle and above the water.
 
 ## Checks and extensions
 

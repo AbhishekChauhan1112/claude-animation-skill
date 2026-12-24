@@ -8,15 +8,15 @@ Read WORKFLOW.md and CASEBOOK.md here before planning. Both hosts use the same c
 Use this SKILL.md's directory as M. S and C are sibling claude-animation-script and claude-animation-check. Read both SKILL.md files at the stages below. Use their instructions directly. Work outside the installed skill tree in a fresh JOB directory. Use the Python environment with the repository requirements. Let E be the absolute path to M/scripts/episode.py. Commands below assume these shell variables have been set.
 
 ## V2.4 real materials, the standard for new films
-Read assets/engine-v2/MATERIALS.md before planning any new film and look at both of its pictures. New films use its surfaces, lens and cast: relief and gloss on every surface, metal that reflects, loose stones, soft shading, ink lines on characters only. Use `--environment railway` when the story fits its sets. For another setting build a new pack from those parts as the guide describes. Harbor and district remain for existing work and quick drafts.
+Read assets/engine-v2/MATERIALS.md before planning any new film and look at both of its pictures. New films use its surfaces, lens and cast: relief and gloss on every surface, metal that reflects, loose stones, soft shading, ink lines on characters only. Use `--environment railway` or `--environment island` when the story fits its sets. For another setting build a new pack from those parts as the guide describes. Harbor and district remain for existing work and quick drafts.
 
 1. Show one still of the main set and the cast, beside a reference frame, and wait for the user to accept the look before animating. Use scripts/stills.py.
 2. Before showing any still or movie, measure that moving things touch what they should and clear what they pass: wheels on rails, vehicles through openings, fingers on walls. Add a test for each.
-3. Check that every prop is how it would really be done, and give the title spectacle several shots.
+3. Check that every prop is how it would really be done, and give the title spectacle several shots. Things people know, such as maps, papers and signs, need their real print, names, folds and wear.
 4. Plan for about 52 seconds unless the user asks for another length.
 5. When the user is on a phone, send a copy under 30 MB beside the full file.
 
-Study assets/examples/never-came-out for a complete scene, sound script and shot plan. Never reuse its story.
+Study assets/examples/never-came-out and assets/examples/the-island for complete scenes, sound scripts and shot plans. Never reuse their stories. The island pack (`--environment island`) brings open sea, islands, a ship, a floatplane, a pier, a harbour and a printed chart in four times of day.
 
 ## V2.3 production engine
 Read assets/engine-v2/FRAMING.md. Use the shared slim rig for both environments. Stage full figures around the story props and review flagged frames in physics.csv before presenting a sample.
@@ -32,7 +32,7 @@ Read ENGINE.md before proposing a story. Author scene.json. Never rewrite protec
 5. Save duration, topic, chosen idea, language and next step in JOB/PROGRESS.md after initialization. Resume from the last confirmed step.
 
 ## Script and local audio
-1. Run `python "$E" init "$JOB" --seconds 30 --environment harbor` with the chosen seconds and an environment (railway for the V2.4 look, or a pack made from it), then `(cd "$JOB" && npm install)`. The composition uses round(seconds × 30) frames. Follow S through script and beat planning.
+1. Run `python "$E" init "$JOB" --seconds 30 --environment harbor` with the chosen seconds and an environment (railway or island for the V2.4 look, or a pack made from them), then `(cd "$JOB" && npm install)`. The composition uses round(seconds × 30) frames. Follow S through script and beat planning.
 2. Run `python "$E" voice "$JOB" --model "$PIPER_MODEL"`. Use a locally licensed Piper voice matching the language. Use --scale for speech length only after auditioning. When Piper is unavailable use --espeak or --wav LOCAL_WAV. Keep drafts local. Revise text or delivery when it exceeds the duration. Plan remaining time for visible action.
 3. Run `python "$E" align "$JOB"` with --offline for cached models and --asr for a suitable multilingual model if needed. Compare asr.json to script.txt and listen to the WAV. Correct every word and timing in src/words.json, including zero-length cues. Use [text, first frame, exclusive end]. Resolve differences in pronunciation, digits and abbreviations in the spoken script. Re-record and realign after text changes. Recheck S pacing and complete cuts.json.
 

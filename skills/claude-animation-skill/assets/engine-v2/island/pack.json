@@ -1,0 +1,105 @@
+{
+ "sets": {
+  "sea": [
+   "day",
+   "dawn",
+   "dusk",
+   "night"
+  ],
+  "deck": [
+   "day",
+   "dawn",
+   "dusk",
+   "night"
+  ],
+  "pier": [
+   "day",
+   "dusk"
+  ],
+  "harbour": [
+   "day",
+   "dawn"
+  ],
+  "lap": [
+   "day"
+  ]
+ },
+ "styles": [
+  "pilot",
+  "boss",
+  "captain",
+  "sailor",
+  "sailor2",
+  "digger",
+  "docker"
+ ],
+ "moods": [
+  "wary",
+  "stern",
+  "doubt",
+  "plain",
+  "smug",
+  "soft",
+  "kind",
+  "happy",
+  "oh",
+  "shock"
+ ],
+ "props": [
+  "none",
+  "map",
+  "draw",
+  "branch",
+  "paint",
+  "sunhat"
+ ],
+ "state": [
+  "isles",
+  "ship",
+  "speed",
+  "under",
+  "plane",
+  "spin",
+  "ride",
+  "crew",
+  "scarf",
+  "blow",
+  "palm",
+  "marks",
+  "rocky",
+  "steel",
+  "patch",
+  "bare",
+  "ports",
+  "gun",
+  "shake",
+  "chain",
+  "dense",
+  "lamps",
+  "swell",
+  "shadow",
+  "seed",
+  "far",
+  "tidy",
+  "dark",
+  "warp",
+  "mount",
+  "loose",
+  "unwrap",
+  "veil",
+  "lap",
+  "palmAt",
+  "sun",
+  "haze",
+  "plank",
+  "field",
+  "wash",
+  "drips",
+  "falling",
+  "eyes",
+  "wing",
+  "moored",
+  "hat",
+  "beacon"
+ ]
+}

@@ -30,3 +30,18 @@ Accepted by its owner after four rounds. Each refusal is a test for the next fil
 |Film too long|66 seconds with long pauses|Plan for about 52 seconds|
 
 Found by review before delivery: a colour boost that changed costumes in the tunnel, a finger 9 cm short of the wall, a black strip above the sky, close-ups hidden from the size check by `crop`, vault doors that crossed the frame in nine frames, and a first word covered by a sound effect. The scene is in assets/examples/never-came-out.
+
+## The Island That Wasn't There Yesterday
+
+Look and opening sample accepted at the first showing, after one correction to the map. Everything below was found by review before the owner saw it, except the first line.
+
+|What was wrong|Cause|Test now|
+|---|---|---|
+|The map looked like a toy|Green blobs on a plain sheet|Compare a known object with a photograph of a real one|
+|A wing hid the pilot in three shots|Camera placed without the aircraft in mind|Draw one still per shot before animating anything|
+|The counting hand could not be seen|Hand keyed at collar height, behind the body|A hand near a face belongs at 440 to 500 above the hip|
+|Two scarves, and later two hats, for one frame|One thing ended a frame after its double began|Hand over on one shared frame, look at both frames around it|
+|Scarf snapped when it landed|Flight and rest had different angles|Turn the moving thing into its resting pose over the last frames|
+|Bars at the bottom of the water|Reflection ended at the edge of the picture|Open water shots at full size|
+|Propeller without blades|Two geometries shared one name|Play the film through. Single stills did not show it|
+|The island hardly seemed to leave|It moved toward the lens|Move the spectacle across the frame against something that stands still|
