@@ -16,3 +16,17 @@ The supplied sample had 470 frames, six shots, zero missing frames and 9,400 num
 ## The Souvenir
 
 Preserve the dimensional opening technique throughout. The later illustrated scenes were flatter. Check both stair directions, especially tread contact and rail occlusion. Check the bottle in the shop window for an early reveal. Audition “laughed” without subtitles because the original local voice sounded close to “left.” The older intermediate had irregular timestamps. Verify the final MP4 after mastering. Contact sheets alone do not establish native crop review.
+
+## The Train That Never Came Out
+
+Accepted by its owner after four rounds. Each refusal is a test for the next film.
+
+|What was refused|Cause|Test now|
+|---|---|---|
+|Rails, train and walls without finish|Flat colours, ink on scenery, nothing for metal to reflect|Look at one still beside the materials guide before animating|
+|Wheels beside the rails|Track and axles had separate widths|One shared number, `test_track_and_wheels_share_one_gauge`|
+|Gold in open wagons, a short train|Prop chosen for the picture, not for belief|Ask how it is really done. Show the treasure from inside|
+|Train sticks at the tunnel mouth|Opening 2.73 high, coaches 2.87|`gap` for every opening, `test_train_clears_every_tunnel`|
+|Film too long|66 seconds with long pauses|Plan for about 52 seconds|
+
+Found by review before delivery: a colour boost that changed costumes in the tunnel, a finger 9 cm short of the wall, a black strip above the sky, close-ups hidden from the size check by `crop`, vault doors that crossed the frame in nine frames, and a first word covered by a sound effect. The scene is in assets/examples/never-came-out.

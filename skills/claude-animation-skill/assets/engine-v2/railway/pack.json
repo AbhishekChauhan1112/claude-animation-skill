@@ -1,0 +1,71 @@
+{
+ "sets": {
+  "mouth": [
+   "day"
+  ],
+  "vale": [
+   "day"
+  ],
+  "car": [
+   "dark"
+  ],
+  "bore": [
+   "dark"
+  ],
+  "fork": [
+   "dark"
+  ]
+ },
+ "styles": [
+  "tec",
+  "master",
+  "guard",
+  "guard2",
+  "driver"
+ ],
+ "moods": [
+  "wary",
+  "stern",
+  "doubt",
+  "plain",
+  "smug",
+  "soft",
+  "kind",
+  "happy",
+  "oh",
+  "shock"
+ ],
+ "props": [
+  "none",
+  "match",
+  "bottle",
+  "pour",
+  "kit",
+  "lantern",
+  "flag",
+  "greenlamp",
+  "scissors"
+ ],
+ "state": [
+  "far",
+  "out",
+  "soot",
+  "sun",
+  "train",
+  "ribbon",
+  "wisp",
+  "wet",
+  "bare",
+  "cloth",
+  "lantern",
+  "edge",
+  "torch",
+  "puddle",
+  "steam",
+  "dark",
+  "front",
+  "hush",
+  "cutin",
+  "warp"
+ ]
+}

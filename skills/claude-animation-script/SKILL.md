@@ -4,6 +4,7 @@ description: Develop original visual mystery ideas, hooks, scripts and timed sho
 ---
 
 # Write the reveal
+Unless the user asks for another length, write for about 52 finished seconds. Leave room for action without words: the title spectacle needs several seconds of its own. At the reference pace that is roughly 170 to 185 words. The example in the production skill under assets/examples/never-came-out has 211 words in that length, which is faster than every reference film.
 For V2, read the sibling production ENGINE.md. Propose stories grounded in the available sets and actions. Name the contact, expression and lens purpose for each beat. Separate the planned full cut list from the compiled prefix.
 Read the production skill’s WORKFLOW.md before handoff. Record the earliest permissible payoff frame and every clue’s state. Audition the actual take with captions hidden. Resolve ambiguous verbs, names, amounts and negations before locking the calibration series.
 

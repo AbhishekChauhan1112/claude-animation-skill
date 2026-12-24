@@ -11,6 +11,10 @@ import io
 ROOT = Path(__file__).resolve().parents[1] / 'assets/engine-v2'
 SRC = ROOT / 'src'
 PLAN = Path('scene.json')
+# A pack is a folder with its own pack.json, probes and components. Only these three files come from src.
+PACKS = tuple(sorted(p.parent.name for p in ROOT.glob('*/pack.json')))
+PACK_BASE = ('Lens.tsx','paint.ts','index.tsx')
+PACK_TOOLS = ('probes.mjs','pack.json')
 
 
 def require(value, message):
@@ -30,17 +34,79 @@ def number(x):
     return type(x) in (float, int) and math.isfinite(x)
 
 
+def pack_rules(name):
+    return dict(json.loads((ROOT/name/'pack.json').read_text()),name=name)
+
+
+def railway_state(shot, q, check, vector):
+    """The train, soot, ribbon, water and cloth of the railway pack."""
+    check('train' not in q or vector(q['train'],4) and q['train'][0]<q['train'][2], 'invalid train')
+    check('sun' not in q or vector(q['sun'],3), 'invalid sun')
+    check((shot['set']=='vale')==('front' in q) and ('front' not in q or vector(q['front'],4) and q['front'][0]<q['front'][2]), 'the valley needs a moving train')
+    check('hush' not in q or shot['set']=='car' and vector(q['hush'],2) and q['hush'][0]<q['hush'][1], 'invalid darkness')
+    check('lantern' not in q or vector(q['lantern'],3), 'invalid lantern')
+    check('wet' not in q or vector(q['wet'],4) and q['wet'][0]<q['wet'][1] and .4<=q['wet'][2]<q['wet'][3]<=1, 'invalid water')
+    check('puddle' not in q or vector(q['puddle'],5) and q['puddle'][2]<q['puddle'][3], 'invalid puddle')
+    cloth=q.get('cloth',{})
+    check(isinstance(cloth,dict) and set(cloth)<={'ripple','lamps','lift','push','lean'} and all(vector(cloth[k],n) for k,n in (('ripple',3),('lamps',2),('lift',2),('push',2)) if k in cloth), 'invalid cloth')
+    check(shot['set']=='fork' or not {'wet','bare','cloth','puddle','steam'}&set(q), 'water and cloth belong to the fork')
+    check('ribbon' not in q or number(q['ribbon']) and shot['set']=='mouth', 'invalid ribbon')
+    check(number(q.get('soot',1)) and 0<=q.get('soot',1)<=1, 'invalid soot')
+
+
+def validate_pack(shot, end, cast, rules):
+    """Keyframed staging for a self-contained pack. pack.json lists its sets, appearances, moods, props and state keys."""
+    start=shot['start']
+    def check(test, reason):
+        require(test, f'Shot {start} – {reason}')
+    def vector(p, n):
+        return isinstance(p,list) and len(p)==n and all(number(v) for v in p)
+    require(set(shot)==set('start set light actors staging camera move fov aperture focus caption state'.split()), f'Shot {start} – missing or unknown shot keys')
+    check(type(start) is int and start<end, 'invalid start')
+    check(shot['set'] in rules['sets'] and shot['light'] in rules['sets'][shot['set']], 'unknown set or lighting')
+    check(vector(shot['fov'],2) and all(18<=v<=75 for v in shot['fov']), 'fov outside 18-75')
+    check(number(shot['aperture']) and 0<=shot['aperture']<=9, 'invalid aperture')
+    for key,n in (('camera',6),('focus',3)):
+        check(isinstance(shot[key],list) and len(shot[key])==2 and all(vector(p,n) for p in shot[key]), 'invalid '+key)
+    move=shot['move']
+    check(isinstance(move,list) and len(move)==2 and all(type(i) is int for i in move) and start<=move[0]<move[1]<end, 'move outside shot')
+    check(type(shot['caption']) is int and 0<=shot['caption']<=1790, 'caption outside canvas')
+    staging=shot['staging']
+    check(isinstance(staging,list) and len(staging)<=4, 'invalid staging')
+    check(shot['actors']==[a.get('id') for a in staging] and len(set(shot['actors']))==len(staging), 'actors must match staging')
+    for a in staging:
+        require(set(a)==set('id role from to travel gait k keys seed prop hold back front open crop'.split()), f'Shot {start} – missing or unknown staging keys')
+        check(a['id'] in cast and a['role']==cast[a['id']]['style'], 'actor missing from cast')
+        check(vector(a['from'],3) and vector(a['to'],3) and number(a['k']) and .4<=a['k']<=1.2, 'invalid path or size')
+        check(isinstance(a['travel'],list) and len(a['travel'])==2 and all(type(i) is int for i in a['travel']) and a['travel'][0]<a['travel'][1], 'invalid travel')
+        check(type(a['gait']) is int and 5<=a['gait']<=24 and type(a['seed']) is int and a['prop'] in rules['props'], 'invalid gait or prop')
+        check(isinstance(a['keys'],list) and a['keys'] and all(isinstance(k,dict) and type(k.get('at')) is int and number(k.get('d')) and k['d']>0 for k in a['keys']), 'invalid keys')
+        check([k['at'] for k in a['keys']]==sorted(k['at'] for k in a['keys']), 'keys out of order')
+        for k in a['keys']:
+            check(set(k)<=set('at d h0 h1 e tilt head look up f0 f1 osc prop down lean lit mood'.split()), 'unknown key field')
+            check(k.get('mood','wary') in rules['moods'], 'unknown mood')
+        check(all(type(a[k]) is bool for k in ('hold','back','crop')), 'invalid flag')
+    q=shot['state']
+    check(isinstance(q,dict) and set(q)<=set(rules['state']), 'unknown state')
+    check('cutin' not in q or vector(q['cutin'],3), 'invalid second opening')
+    warp=q.get('warp',[0,1])
+    check(isinstance(warp,list) and len(warp)>1 and all(number(v) and v>=0 for v in warp) and all(b>=a for a,b in zip(warp,warp[1:])), 'film time must not run backwards')
+    if rules['name']=='railway':
+        railway_state(shot,q,check,vector)
+
+
 def validate(doc, frames, cuts):
     require(isinstance(doc, dict) and doc.get('version') == 2, 'Need a V2 scene document')
     require(set(doc) == {'version','title','frames','cast','shots','environment'}, 'Unknown or missing scene field')
     n = doc['frames']
     require(type(n) is int and 1 < n <= frames, 'Invalid compiled length')
-    require(doc['environment'] in ('harbor','district'), 'Unsupported environment. Use a registered set.')
+    require(doc['environment'] in ('harbor','district',*PACKS), 'Unsupported environment. Use a registered set.')
     require(isinstance(doc['title'], str) and doc['title'].strip(), 'Give the scene a title')
     require(isinstance(doc['cast'], dict) and doc['cast'], 'Empty cast')
     for key, actor in doc['cast'].items():
         require(isinstance(actor,dict) and set(actor)=={'style','coat','accent'}, 'Invalid actor '+key)
-        require(actor['style'] in ('skipper','boy','bowler','scarf'), 'Unknown appearance '+key)
+        styles=pack_rules(doc['environment'])['styles'] if doc['environment'] in PACKS else ('skipper','boy','bowler','scarf')
+        require(actor['style'] in styles, 'Unknown appearance '+key)
         for color in ('coat','accent'):
             require(re.fullmatch('#[0-9A-Fa-f]{6}', str(actor[color])), 'Use six-digit hex colors')
     shots = doc['shots']
@@ -49,6 +115,11 @@ def validate(doc, frames, cuts):
             sorted(set(cuts))==cuts and cuts[-1]<frames, 'Invalid cuts')
     starts = [s.get('start') for s in shots]
     require(starts == [f for f in cuts if f<n], 'Shot list must cover the compiled cuts exactly')
+    if doc['environment'] in PACKS:
+        rules=pack_rules(doc['environment'])
+        for shot,end in zip(shots,starts[1:]+[n]):
+            validate_pack(shot,end,doc['cast'],rules)
+        return
     for shot,end in zip(shots,starts[1:]+[n]):
         require(set(shot)==set('start light set actors action expression lens camera move focus caption'.split()),
                 'Missing or unknown shot keys')
@@ -86,9 +157,12 @@ def validate(doc, frames, cuts):
 
 def protected(frames,environment='harbor'):
     registry=json.loads((ROOT/'core.json').read_text())
-    actual={str(p.relative_to(ROOT)):digest(p.read_bytes()) for p in [*SRC.glob('*'),*(ROOT/'district').glob('*'),ROOT/'probes.mjs'] if p.is_file()}
+    actual={str(p.relative_to(ROOT)):digest(p.read_bytes()) for p in [*SRC.glob('*'),*(ROOT/'district').glob('*'),*(f for k in PACKS for f in (ROOT/k).glob('*')),ROOT/'probes.mjs'] if p.is_file()}
     require(actual==registry,'Installed V2 engine differs from its release manifest')
     result={p.name:p.read_bytes() for p in SRC.glob('*') if p.is_file()}
+    if environment in PACKS:
+        result={k:result[k] for k in PACK_BASE}
+        result.update({p.name:p.read_bytes() for p in (ROOT/environment).glob('*') if p.is_file() and p.name not in PACK_TOOLS})
     if environment=='district':
         result.update({p.name:p.read_bytes() for p in (ROOT/'district').glob('*') if p.is_file()})
     result['index.tsx']=result['index.tsx'].replace(b'durationInFrames={1800}',f'durationInFrames={{{frames}}}'.encode())
@@ -111,7 +185,7 @@ def initialize(frames,environment='harbor'):
     Path('src').mkdir()
     for name,data in protected(frames,environment).items():
         (Path('src')/name).write_bytes(data)
-    seed=json.loads((ROOT/'ferryman.json').read_text())
+    seed=json.loads((ROOT/(environment+'.json' if environment in PACKS else 'ferryman.json')).read_text())
     seed.update(environment=environment,title='New story',frames=frames,shots=[])
     PLAN.write_bytes(canonical(seed))
 
@@ -125,7 +199,7 @@ def compile_scene(frames, check=False):
     data=canonical(doc)
     generated=Path('src/scene.json')
     # Probe the locked implementation in the skill, never arbitrary job code.
-    raw=subprocess.check_output(['node',str(ROOT/'probes.mjs'),str(PLAN.resolve())],text=True)
+    raw=subprocess.check_output(['node',str(ROOT/(doc['environment']+'/probes.mjs' if doc['environment'] in PACKS else 'probes.mjs')),str(PLAN.resolve())],text=True)
     stats=json.loads(raw)
     require(len(stats)==doc['frames'] and all(r['frame']==i for i,r in enumerate(stats)), 'Probe gap')
     lock={'version':2,'scene':digest(data),'core':core,'physics':digest(canonical(stats))}

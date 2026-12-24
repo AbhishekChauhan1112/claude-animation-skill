@@ -1,4 +1,6 @@
-# Animation engine V2.3
+# Animation engine V2.4
+
+Read the [materials guide](assets/engine-v2/MATERIALS.md) first. It sets the look for new films and explains how to build a pack for another setting.
 
 See the [V2.3 framing study](assets/engine-v2/FRAMING.md) for rig dimensions, camera offsets and projected width checks.
 Use the same commands in Claude and Codex. The production control surface is scene.json. Artwork is generated in Three.js and @remotion/three at 1080 × 1920 and 30 fps. All dimensional, palette and timing parameters in this engine are authored choices. The reference tables measure rendered pixels.
@@ -33,13 +35,27 @@ Use [Ferryman](assets/engine-v2/ferryman.json) or [District](assets/engine-v2/di
 - District supports road and foundry in day light and workshop and shed with interior lighting. These stages adapt pass 12 scenery to the V2 actors. Use the quay action vocabulary. Walking advances along X. Keep the action short enough for the camera to cover the whole path. The lift gesture alone does not attach a new prop.
 - Ferryman uses one continuous drilling timeline across shots 0 and 102. Leak starts a new stroke at its shot start and breaks through 38 frames later. Smile is the held end state. Check that the camera is on the working tip and fingers remain visible. Reusing the mechanism for another interaction needs a tested extension.
 
+## Self-contained packs
+
+A folder with a pack.json is a pack. It brings its own components, motion and probes, and shares only paint.ts, index.tsx and the file name Lens.tsx with the rest. pack.json lists sets with their lights, appearances, moods, props and state keys, and the compiler checks scenes against it. `python scripts/register.py NAME` records a pack after a tested edit in the repository.
+
+Shots in a pack use keyframed staging instead of named actions. Read `assets/examples/never-came-out/tools/scene.py` for the helpers.
+
+- An actor has a path from, to, a travel window, a step length gait in frames, a size k and keys. Each key gives a frame, a duration d and any of h0, h1 (hands, offsets from the hip), e (elbows), tilt, head, look, down, up, osc, prop, lean, lit and mood. Feet plant and never slide.
+- The camera has two endpoints, a move window, two fields of view, two focus points and an aperture. caption is the text height in pixels.
+- state holds everything else that changes. In the railway pack: train [frame, z, frame, z], front (the train in the valley), soot, edge, wet [first frame, last frame, from, to], bare, puddle, cloth {ripple, lift, lamps, push}, ribbon, hush, lantern, torch, steam, wisp, sun, far, out and dark.
+- cutin [first frame, length, continue at] plays a passage from the end of the scene first. warp is a list with the film frame to draw for every output frame. scripts/retime.py writes it.
+- probes.mjs stops a scene with a head over 31 percent of the width, a face cut by the edge, stretched limbs, sliding feet, people on the line or a camera inside the train. crop: true switches the head checks off, so use it only when no face is in the frame.
+
+Railway sets: mouth (day, both tunnel ends), vale (day, the whole train from above), car (dark, inside an armoured coach), bore (dark, the tunnel) and fork (dark, the branch behind the painted wall). Appearances: tec, master, guard, guard2 and driver. The brick arch in fork is smaller than the train. Never show the train passing it.
+
 ## Checks and extensions
 
 Run `python -m unittest discover -s tests` from the repository root. Layout, voice licensing, event decisions and visual acceptance still need an actual reviewer. The numeric probes test the shared anchor model including local axial error, tip depth, head origin and stance drift. They do not see occlusion, camera clipping, hand silhouettes, fabric intersections or every possible contact. Inspect these in native frames. Actor shadows use painted contact patches. Spatial depth outlines and focus are in Lens.tsx. No sharpening.
 
 A legacy job needs a fresh V2 directory. Transfer script, locally authorized voice, foley, matching cues, alignment, ASR, voice state, beats and cuts. Keep the new index, config and engine. Do not copy old sample or approval receipts. Update both installed hosts after the repository release. A changed core requires fresh initialization and review.
 
-The release file assets/engine-v2/core.json pins renderer and probe bytes. Compiler checks also cover generated output, plan hash, approved cast and opening. Hashes detect drift, not adversarial modification. To extend support, author and test a new pack in the repository, update the allowed stage and action combinations, include per-frame anchor tests and example JSON, inspect native renders and refresh only the reviewed module hashes. Never regenerate the manifest to excuse job edits.
+The release file assets/engine-v2/core.json pins renderer and probe bytes. Compiler checks also cover generated output, plan hash, approved cast and opening. Hashes detect drift, not adversarial modification. To extend support, author and test a new pack in the repository, describe it in pack.json or update the allowed stage and action combinations, include per-frame anchor tests and example JSON, inspect native renders and refresh only the reviewed module hashes. Never regenerate the manifest to excuse job edits.
 
 ## Matched regression
 

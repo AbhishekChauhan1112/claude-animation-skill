@@ -186,7 +186,7 @@ def render(a,n):
     raw=folder/'raw.mp4'
     final=folder/'movie.mp4'
     run('node_modules/.bin/remotion','render','src/index.tsx','Episode',raw,'--frames=0-'+str(count-1),
-        '--gl=swangle','--concurrency=3','--crf=11','--image-format=png','--timeout=120000')
+        '--gl='+os.getenv('ANIMATION_GL','swangle'),'--concurrency='+os.getenv('ANIMATION_TABS','3'),'--crf=11','--image-format=png','--timeout=120000')
     run(sys.executable,HERE/'scripts/master.py',raw,final,count)
     run(sys.executable,CHECK,final,folder/'qa',count,'--cuts',*[k for k in cuts if k<count])
     shutil.copy('scene.json',folder)
@@ -207,7 +207,7 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('command',choices=['init','compile','voice','align','sample','compare','seal','present','approve','full','deliver'])
     p.add_argument('job',type=Path)
-    p.add_argument('--environment',choices=['harbor','district'],default='harbor')
+    p.add_argument('--environment',choices=['harbor','district',*engine.PACKS],default='harbor')
     p.add_argument('--seconds',type=float,default=0)
     g=p.add_mutually_exclusive_group()
     g.add_argument('--model',type=Path)

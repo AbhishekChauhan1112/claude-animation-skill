@@ -1,4 +1,8 @@
-# claude-animation-skill V2.3
+# claude-animation-skill V2.4
+
+![Frames from a film made with the V2.4 materials](skills/claude-animation-skill/assets/engine-v2/materials.jpg)
+
+V2.4 adds real materials: stone and brick with relief, metal that reflects, loose gravel, leaves and grass, running water, moving cloth, a lens with soft shading and glow, and a full railway set. Read the [materials guide](skills/claude-animation-skill/assets/engine-v2/MATERIALS.md) and the [worked example](skills/claude-animation-skill/assets/examples/never-came-out/README.md).
 
 [V2.3 framing comparison](skills/claude-animation-skill/assets/engine-v2/FRAMING.md) shows the slimmer standing rig, shot framing and projection checks in fresh jobs.
 
@@ -10,7 +14,7 @@ Three cooperating skills for making original, narrated 1080 × 1920 shorts in Th
 
 [Engine guide](skills/claude-animation-skill/ENGINE.md) · [Ferryman scene data](skills/claude-animation-skill/assets/engine-v2/ferryman.json) · [District example](skills/claude-animation-skill/assets/engine-v2/district.json)
 
-New jobs use protected Three.js components, JSON staging, deterministic frame probes and per-render provenance. Pick a supported environment with `init --environment harbor` or `init --environment district`. Run `compile` after scene edits. The packs support specific environments and mechanics. See the engine guide for limitations and extension tests.
+New jobs use protected Three.js components, JSON staging, deterministic frame probes and per-render provenance. Pick an environment with `init --environment railway`, `harbor` or `district`. New settings are packs described by a pack.json, see the materials guide. Run `compile` after scene edits. The packs support specific environments and mechanics. See the engine guide for limitations and extension tests.
 
 ## Required review workflow
 
@@ -56,6 +60,8 @@ Faster Whisper downloads small.en on first use unless --offline is selected. Alt
 3. [Visual recipe](skills/claude-animation-skill/references/STYLE_BIBLE.md) separates measured distributions from choices in the [editable pass 12 film](skills/claude-animation-skill/assets/film/README.md). The [frame index](skills/claude-animation-skill/assets/reference_frames/index.csv) identifies each native PNG.
 4. [Review](skills/claude-animation-check/SKILL.md) combines the 38,110-frame dataset, event crops, side-by-side inspection and the [depth and contour study](skills/claude-animation-check/references/depth/Review.md). Historical snapshots under references/history include code from passes 1–12. Gzip tables can be read with pandas.read_csv. Earlier processing instructions are superseded.
 5. The agent shows the checked sample. User acceptance unlocks full production. A changed voice requires renewed sample review. The CLI records the agent's attestation of consent. It cannot independently authenticate a chat reply.
+
+`scripts/stills.py` draws chosen frames in seconds, `scripts/hires.py` renders an approved film in 2K in resumable pieces, and `scripts/retime.py` shortens a finished film with voice, picture and captions together. Set ANIMATION_GL to angle-egl on Linux with a GPU or angle on macOS. The default swangle needs no GPU and is slow for the new materials.
 
 Run `python -m unittest discover -s tests` from the repository root to check integrity and workflow gates. Use fresh job and pass names. Run `python skills/claude-animation-skill/scripts/episode.py --help` for arguments.
 

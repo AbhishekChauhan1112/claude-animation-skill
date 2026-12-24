@@ -4,6 +4,8 @@ The commands below run from the same job on either host. Set E to the absolute p
 
 ## Before the sample
 
+For a new film first follow the V2.4 section of SKILL.md: accepted still, measured contacts and clearances, believable props. Read assets/engine-v2/MATERIALS.md. In a pack, warp and cutin change frame numbers, so review output frames.
+
 Use ENGINE.md. In V2 all creative edits go into scene.json and audio inputs. Engine source changes require a tested release. Preserve the frozen sample shots when extending the film.
 
 1. Confirm duration, then show the full numbered topic menu from the script skill and wait for a topic. Offer ideas within that choice and wait for the idea selection. Skip decisions already supplied or delegated. Confirm language. Finish script, spoken budget, local voice, timing and lint. Listen once with the text hidden. Write down the actual words you hear. Fix ambiguous names, amounts, negations and verbs before calibration. Listen again in the mix. A correct caption cannot repair the wrong spoken meaning.

@@ -1,0 +1,29 @@
+import {readFileSync} from 'node:fs'
+import {lens,staged,screen,gait,trainAt,trainSpeed,TRAIN} from './rig.mjs'
+import assert from 'node:assert/strict'
+const doc=JSON.parse(readFileSync(process.argv[2],'utf8')),rows=[],last=new Map(),dist=(a,b)=>Math.hypot(...a.map((v,i)=>v-b[i]))
+for(let f=0;f<doc.frames;f++){
+ const s=doc.shots.filter(s=>s.start<=f).at(-1),c=lens(s,f)
+ assert(c.focus>.1&&c.focus<60,'Focus outside clip range at '+f)
+ const row={frame:f,shot:s.start,actors:s.staging.length,slip:0,headWidth:0,headEdge:'',legStretch:0,armReach:0,trainZ:'',focus:c.focus},{list}=staged(s,f,c.eye)
+ s.staging.forEach((st,n)=>{
+  const p=list[n]
+  p.ground.forEach((q,i)=>{if(q.lift||!gait(st).n||q.id<0)return;const key=[s.start,st.id,i,q.id].join('/'),a=[q.x,q.z],m=last.has(key)?dist(a,last.get(key)):0;assert(m<1e-8,`Foot slides for ${st.id} at `+f);last.set(key,a);row.slip=Math.max(row.slip,m)})
+  if(!st.crop){
+   const wide=Math.tan(c.fov*Math.PI/360)*.5625
+   const w=.545*st.k/(2*dist(p.headWorld,c.eye)*wide),h=screen(p.headWorld,c)
+   row.headWidth=Math.max(row.headWidth,w)
+   assert(w<.31,`Head too large ${w.toFixed(2)} for ${st.id} at `+f);assert(h[2]>.45,'Camera inside a head at '+f)
+   if(h[0]>-.2&&h[0]<1.2){const e=Math.min(h[0]-w/2,1-h[0]-w/2);row.headEdge=row.headEdge===''?e:Math.min(row.headEdge,e);assert(e>-.02,`Head cut by the frame edge ${e.toFixed(2)} for ${st.id} at `+f)}
+   p.hands.forEach((h,i)=>{const r=Math.hypot(h[0]-p.hip[0]-(i?95:-95),h[1]-p.hip[1]+268);row.armReach=Math.max(row.armReach,r);assert(r<420,`Arm overstretched ${r.toFixed(0)} for ${st.id} at `+f)})
+   p.feet.forEach(q=>{const r=Math.hypot(q[0]-p.hip[0],q[1]-p.hip[1]);row.legStretch=Math.max(row.legStretch,r);assert(r<560,`Leg overstretched ${r.toFixed(0)} for ${st.id} at `+f)})
+  }
+  assert(p.hands.concat(p.feet).every(q=>q[0]>18&&q[0]<1082&&q[1]>30&&q[1]<1790),`Limb outside the card for ${st.id} at `+f)
+ })
+ const z=trainAt(s,f);if(z!==null&&s.set!=='vale'){row.trainZ=z;assert(Math.abs(trainSpeed(s))<.45,'Train too fast at '+f)
+  // The camera stays clear of the train body, 1.10 either side of the line
+  const back=s.set==='bore'?[z-TRAIN,z+.1]:[z-.1,z+TRAIN];assert(!(Math.abs(c.eye[0])<1.10&&c.eye[1]<2.8&&c.eye[2]>back[0]&&c.eye[2]<back[1]),'Camera inside the train at '+f)
+  s.staging.forEach((st,n)=>{const q=list[n].pos;assert(!(Math.abs(q[0])<1.15&&q[2]>back[0]&&q[2]<back[1]),`Train runs over ${st.id} at `+f)})}
+ rows.push(row)
+}
+console.log(JSON.stringify(rows))
