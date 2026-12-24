@@ -47,7 +47,7 @@ Faster Whisper downloads small.en on first use unless --offline is selected. Alt
 
 ## Workflow and evidence
 
-1. [Production](skills/claude-animation-skill/SKILL.md) asks for duration, proposes ideas and waits for selection. It documents every CLI command, sample approval and full delivery.
+1. [Production](skills/claude-animation-skill/SKILL.md) asks for duration, shows [120 numbered topics](skills/claude-animation-script/scripts/topics.py), waits for a topic and then offers story ideas within that topic. Pick an idea to begin scripting. Custom topics are welcome. It documents every CLI command, sample approval and full delivery.
 2. [Writing](skills/claude-animation-script/SKILL.md) uses the [script formula](skills/claude-animation-script/references/SCRIPT_FORMULA.md), word timings and 20 individual script reviews.
 3. [Visual recipe](skills/claude-animation-skill/references/STYLE_BIBLE.md) separates measured distributions from choices in the [editable pass 12 film](skills/claude-animation-skill/assets/film/README.md). The [frame index](skills/claude-animation-skill/assets/reference_frames/index.csv) identifies each native PNG.
 4. [Review](skills/claude-animation-check/SKILL.md) combines the 38,110-frame dataset, event crops, side-by-side inspection and the [depth and contour study](skills/claude-animation-check/references/depth/Review.md). Historical snapshots under references/history include code from passes 1–12. Gzip tables can be read with pandas.read_csv. Earlier processing instructions are superseded.

@@ -10,8 +10,13 @@ Use this SKILL.md's directory as M. S and C are sibling claude-animation-script 
 ## V2 production engine
 Read ENGINE.md before proposing a story. Author scene.json. Never rewrite protected rendering modules in a job. Match an idea to supported sets and actions. Missing mechanics require an explicit engine extension in the source repository with tests before selecting them. Use the bank opening and pass 12 film for visual guidance. Keep narration local unless the user separately approves ElevenLabs.
 
-## Brief and idea
-First ask “How long should the Short be — 30, 45, 60 seconds, or another length?” Skip answered questions. Accept a user topic or propose original ideas following S. Show the visible hook and payoff of each. Wait for the choice unless asked to decide. Record decisions, review status and paths in JOB/PROGRESS.md after initialization. On resume check the conversation and saved evidence before proceeding.
+## Duration → topic → idea
+
+1. Ask for duration (30, 45, 60 seconds or a custom length) and wait. Skip questions the user has answered.
+2. Once duration is known, if the user has not supplied a topic or story, run `python "$S/scripts/topics.py"`. Display all 120 numbered choices, grouped as printed, directly in chat. If execution is unavailable, read GROUPS from that file and number every item in order. Ask for a number, topic name or custom topic. End this turn before proposing stories. Never shorten the list to examples unless the user asks.
+3. Resolve the response against the current menu. For example, 60s followed by 11 means a 60-second film about China. Accept punctuation such as 11. and ask again for an out-of-range number. Keep the chosen duration. If the user explicitly asks you to choose, do so.
+4. Only after topic selection, follow the script skill to offer distinct original ideas within that topic. Show the visible hook and payoff for each. Number the ideas starting at 1 and wait for an idea selection. A number now selects an idea. If given a specific premise, proceed directly with that premise. Respect explicit requests to delegate selection.
+5. Save duration, topic, chosen idea, language and next step in JOB/PROGRESS.md after initialization. Resume from the last confirmed step.
 
 ## Script and local audio
 1. Run `python "$E" init "$JOB" --seconds 30 --environment harbor` with the chosen seconds and either harbor or district, then `(cd "$JOB" && npm install)`. The composition uses round(seconds × 30) frames. Follow S through script and beat planning.
