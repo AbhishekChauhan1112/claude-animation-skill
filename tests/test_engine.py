@@ -46,7 +46,7 @@ class EngineTests(unittest.TestCase):
 
     def test_changed_code(self):
         engine.compile_scene(1800)
-        for key in ('Actor.tsx','Lens.tsx','motion.mjs','index.tsx'):
+        for key in ('Actor.tsx','face.mjs','Lens.tsx','motion.mjs','index.tsx'):
             path=Path('src')/key
             saved=path.read_bytes()
             path.write_bytes(saved+b'// changed')

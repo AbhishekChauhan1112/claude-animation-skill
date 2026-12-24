@@ -1,6 +1,7 @@
 // Bank drawing conventions on a normalized curved patch with a single origin.
 import React,{useMemo} from 'react'
 import * as T from 'three'
+import {faceRadius,faceDistance} from './face.mjs'
 import {art,ink} from './paint'
 import {pose,shellFrame,stride} from './motion.mjs'
 const gold='#ffca55',snow='#fff9ee'
@@ -20,8 +21,18 @@ function paintActor(a,cast,p,head,night){
  path('M-90 -86 Q-12 -16 98 -84 L43 -15 L14 -3 L29 63 L-6 44 L-12 1 L-92 -28Z',kid?'#11755f':'#c6382c',5)
  path('M-69 -53 Q-26 -26 22 -30 M3 -10 L11 27',null,4,'#ff9351')
  }else{
- oval(0,0,183,184,grad(-85,-70,86,168,'#fffef7','#fff8ed','#d5c8de'),12)
- path('M-177 13 Q-157 160 17 155 Q122 149 179 41 Q151 182 0 183 Q-152 175 -177 13','#74496645',0)
+ // Keep the original head bounds and expression coordinates. Only the contour changes.
+ const face=new Path2D()
+ face.roundRect(-183,-184,366,368,{x:183*faceRadius,y:184*faceRadius})
+ g.save()
+ g.fillStyle=grad(-85,-70,86,168,'#fffef7','#fff8ed','#d5c8de')
+ g.fill(face)
+ g.clip(face)
+ path('M-183 13 Q-157 160 17 155 Q122 149 183 41 V190 H-183Z','#74496645',0)
+ g.restore()
+ g.strokeStyle=ink
+ g.lineWidth=12
+ g.stroke(face)
  if(skipper){
  path('M-181 13 Q-173 74 -116 77 Q-41 28 3 58 Q63 28 133 75 L177 22 Q188 110 122 149 L124 165 L82 159 Q33 210 -1 209 L-44 190 L-43 202 Q-173 159 -181 13Z',grad(-100,72,88,178,'#fffbe0','#fffbed','#aeabc5'),9)
  path('M-131 103 Q-106 143 -82 144 M-85 137 L-61 154 M16 172 L49 151 M55 160 L85 134',null,4,'#afa2b8')
@@ -70,7 +81,8 @@ function Shell({cast,p,head,night}){
   const m=new T.PlaneGeometry(1.68,1.68,64,64),pos=m.attributes.position
   for(let i=0;i<pos.count;i++){
    const x=pos.getX(i)/rig.rx,y=pos.getY(i)/rig.ry
-   const dome=Math.pow(Math.max(0,1-.85*(x*x+y*y)),1.26)
+   const radial2=head?faceDistance(x,y)**2:x*x+y*y
+   const dome=Math.pow(Math.max(0,1-.85*radial2),1.26)
    pos.setZ(i,rig.depth*dome+(head?.036*Math.exp(-(((y-.4)/.18)**2))*Math.max(0,1-x*x):0))
   }
   m.computeVertexNormals();return m

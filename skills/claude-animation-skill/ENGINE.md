@@ -1,4 +1,4 @@
-# Animation engine V2
+# Animation engine V2.2
 
 Use the same commands in Claude and Codex. The production control surface is scene.json. Artwork is generated in Three.js and @remotion/three at 1080 × 1920 and 30 fps. All dimensional, palette and timing parameters in this engine are authored choices. The reference tables measure rendered pixels.
 
@@ -18,6 +18,8 @@ python "$E" sample "$JOB" --frames 470 --label draft1
 Change the length to the compiled prefix. Keep the rest unbuilt. Complete compare, seal and the approval sequence in WORKFLOW.md. Do not mark an engineering comparison as an approved production pass.
 
 ## Scene contract
+
+Read the [face study](assets/engine-v2/FACE.md) for the default V2.2 silhouette. Use a fresh job for the updated protected modules. Existing rendered films and custom rigs remain unchanged.
 
 Use [Ferryman](assets/engine-v2/ferryman.json) or [District](assets/engine-v2/district.json) as syntax examples. The job's episode.json fixes the pack and duration. A plan has version 2, title, environment, frames, cast and shots. The compile step checks every shot, writes a normalized copy into src and records engine-lock.json and physics.csv. No expressions, URLs or executable code in scene data.
 

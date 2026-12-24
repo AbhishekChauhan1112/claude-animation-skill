@@ -1,8 +1,10 @@
-# claude-animation-skill V2
+# claude-animation-skill V2.2
 
 Three cooperating skills for making original, narrated 1080 × 1920 shorts in Three.js and Remotion. The agent writes and stages each story. The Python tools prepare a project, generate local speech, align words, render, verify every frame and enforce the approval sequence.
 
 ## Engine first
+
+[V2.2 face study](skills/claude-animation-skill/assets/engine-v2/FACE.md) covers the shared cheek and chin contour, measurements and visual comparison. The topic picker, framing workflow and scene schema remain unchanged.
 
 [Engine guide](skills/claude-animation-skill/ENGINE.md) · [Ferryman scene data](skills/claude-animation-skill/assets/engine-v2/ferryman.json) · [District example](skills/claude-animation-skill/assets/engine-v2/district.json)
 
