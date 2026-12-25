@@ -1,4 +1,4 @@
-# Animation engine V2.5
+# Animation engine V2.6
 
 Read the [materials guide](assets/engine-v2/MATERIALS.md) first. It sets the look for new films and explains how to build a pack for another setting.
 
@@ -59,6 +59,15 @@ Island sets: sea and deck (day, dawn, dusk, night), pier (day, dusk), harbour (d
 - scarf names who wears it, unwrap the frame it leaves, loose its flight, palm its angle on the tree and palmAt when it lands.
 - lap drives the chart: count [from, to] numbers the islands, draw [from, to] rings the place in at, tap rests a hand on the paper.
 - probes.mjs also keeps the aircraft clear of crowns and leaves, and the camera out of the jungle and above the water.
+
+Palace sets: hall and cell, each in night and dawn. Appearances: taster, emperor, prince, heir (the prince in his father's robe), guard, guard2 and alch. Extra moods: chew, sleep and dead. Props: sticks (lit 0 when the food is eaten), clean (bare sticks with a glint, lit sets its strength), leg, cup, bowl, pill, box (lit 0 to 1 opens it), halberd in the right hand and halberdL in the left, where lean 1 shortens the grip for crossing. On an emperor lean 1 takes the crown off, and open[0] from -.55 to .55 sets the length of his beard. Its state keys:
+
+- box is how far the lid is open, a number or [first frame, from, last frame, to]. gone lists the frame at which each of the nine pills disappears.
+- pick moves chopsticks in close view: keys [frame, x, y, z, gap] for the tips and food [from, to, duck, fish or bun]. grab does the same for a hand that takes a pill at frame take. stick 1 clears the emperor's own pair from the table.
+- pill [x, z, frame] splits a pill. drop is a list of [frame, x, z, radius, gap], a gap opens the mercury into two halves. trail leaves small beads, grains lays rice in its way. Give the camera and the drop one shared path.
+- crown [leaves, lands] throws the crown onto the roast duck, coronet [first, last] lowers it onto the heir. aura adds gold smoke at a point, swing moves the lamps.
+- bars closes the cell, door [first, last] swings it shut, dawn [first, last] turns moon into morning. shake [frame, size] is a blow that dies within seven frames.
+- probes.mjs also keeps people and the camera out of the table.
 
 ## Checks and extensions
 

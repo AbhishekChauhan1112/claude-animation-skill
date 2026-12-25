@@ -89,6 +89,27 @@ The `island` pack adds an open sea and everything on it. It was made from the ra
 - **Give one share name to one geometry.** `Part` keeps a shape by its share name. Two shapes under one name showed a propeller without blades.
 - **Place a thing once.** A position used by two drawings, such as an island on the sea and on a chart, belongs in `rig.mjs`.
 
+## Lacquer, gold, food and mercury
+
+The `palace` pack is an imperial Chinese throne hall with a feast, and a prison cell. Use it for rich interiors, meals, close work on a table and anything that shines.
+
+![Frames from the palace film](palace.jpg)
+
+| Material | Use | What sells it |
+|---|---|---|
+| Mirror floor or table | `Gloss` around any flat mesh | The room is drawn a second time from below the surface. Weak from above, strong at a flat angle, blurred by the roughness of the material |
+| Lacquer, gold, silver, porcelain | `metal('lacquer')`, `'gold'`, `'silver'`, `'china'` in `Part` | `Air kind="hall"` gives them rows of warm lamps to reflect |
+| Food | `metal('glaze')` for roast and wet, `'food'` for dry, `egg` and `lump` | No two pieces alike, hundreds of loose grains and seeds, steam |
+| Liquid metal | `Mercury` | Roughness .02, a flat underside, it stretches as it rolls and quivers when it stops |
+| Engraving | `engraved` | One drawing gives height, colour and gloss |
+| Painted wood, screens, carpets | `caihua`, `landscape`, `rug` | Real patterns of the period, several colours, gold lines |
+| Night to morning | `dawn` in the cell | Window, beam, fog and lamps change together inside one shot |
+
+- **Dark lacquer needs almost no light of its own.** With normal reflections it looked lilac. Turn the sky reflection down to .06 and let the mirror do the work.
+- **Rich colour needs a calm backdrop.** The first gold screen was as bright as the emperor's robe. Darken what stands behind faces.
+- **Light a night cell more than feels right.** The first one was darker than nine in ten reference frames.
+- **One small sign places a scene.** The owner asked for chopsticks holding food and thin moustaches hanging from the corners of the soldiers' lips. Look for such signs before showing a look. Never stand chopsticks upright in rice, it is a funeral sign.
+
 ## A film in another setting
 
 The railway pack is a set of parts, not a template for trains only.
@@ -112,4 +133,4 @@ python "$M/scripts/hires.py" "$JOB" final --width 1440             # 2K, resumab
 
 Two GPU tabs were faster than six on a laptop, and six ran out of memory. Keep large working files off a memory-backed /tmp.
 
-The complete scenes, sound scripts and shot plans are in the worked examples: [the train](../examples/never-came-out/README.md) and [the island](../examples/the-island/README.md).
+The complete scenes, sound scripts and shot plans are in the worked examples: [the train](../examples/never-came-out/README.md), [the island](../examples/the-island/README.md) and [the taster](../examples/the-taster/NOTES.md).

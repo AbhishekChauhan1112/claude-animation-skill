@@ -69,6 +69,27 @@ def island_state(shot, q, check, vector):
     check('bare' not in q or isinstance(q['bare'],list) and all(vector(b,2) or vector(b,3) for b in q['bare']), 'invalid opening in the jungle')
 
 
+def palace_state(shot, q, check, vector):
+    """The table, the box, the mercury and the cell door of the palace pack."""
+    hall={'box','crack','stick','swing','pick','crown','gone','grab','pill','drop','trail','grains','coronet','aura'}&set(q)
+    check(shot['set']=='hall' or not hall, 'the table belongs to the hall')
+    check(shot['set']=='cell' or not {'door','dawn','bars'}&set(q), 'bars and dawn belong to the cell')
+    check('box' not in q or number(q['box']) or vector(q['box'],4) and q['box'][0]<q['box'][2], 'invalid box')
+    for name in ('door','dawn','coronet'):
+        check(name not in q or vector(q[name],2) and q[name][0]<q[name][1], 'invalid '+name)
+    check('door' not in q or q.get('bars'), 'a door needs its bars')
+    check('crown' not in q or vector(q['crown'],2) and q['crown'][0]<=q['crown'][1], 'invalid crown')
+    check('shake' not in q or vector(q['shake'],2), 'invalid shake')
+    check('pill' not in q or vector(q['pill'],3), 'invalid pill')
+    check('aura' not in q or vector(q['aura'],3), 'invalid smoke')
+    check('gone' not in q or isinstance(q['gone'],list) and len(q['gone'])<=9 and all(number(v) for v in q['gone']), 'nine pills at most')
+    def path(keys, n):
+        return isinstance(keys,list) and len(keys)>1 and all(vector(k,n) for k in keys) and all(a[0]<b[0] for a,b in zip(keys,keys[1:]))
+    check('drop' not in q or path(q['drop'],5), 'invalid drop')
+    check('pick' not in q or isinstance(q['pick'],dict) and path(q['pick'].get('keys'),5) and isinstance(q['pick'].get('food'),list) and all(len(k)==3 and k[2] in ('duck','fish','bun') for k in q['pick']['food']), 'invalid chopsticks')
+    check('grab' not in q or isinstance(q['grab'],dict) and path(q['grab'].get('keys'),4) and number(q['grab'].get('take')), 'invalid hand')
+
+
 def validate_pack(shot, end, cast, rules):
     """Keyframed staging for a self-contained pack. pack.json lists its sets, appearances, moods, props and state keys."""
     start=shot['start']
@@ -110,6 +131,8 @@ def validate_pack(shot, end, cast, rules):
         railway_state(shot,q,check,vector)
     if rules['name']=='island':
         island_state(shot,q,check,vector)
+    if rules['name']=='palace':
+        palace_state(shot,q,check,vector)
 
 
 def validate(doc, frames, cuts):

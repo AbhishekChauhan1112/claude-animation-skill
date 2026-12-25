@@ -45,3 +45,19 @@ Look and opening sample accepted at the first showing, after one correction to t
 |Bars at the bottom of the water|Reflection ended at the edge of the picture|Open water shots at full size|
 |Propeller without blades|Two geometries shared one name|Play the film through. Single stills did not show it|
 |The island hardly seemed to leave|It moved toward the lens|Move the spectacle across the frame against something that stands still|
+
+## The Emperor's Taster
+
+Look, script and opening sample accepted at the first showing. The owner added two things to the look: chopsticks holding food, and thin moustaches from the corners of the soldiers' lips. Everything below was found by review.
+
+|What was wrong|Cause|Test now|
+|---|---|---|
+|Food touched the nose|Hand placed by eye from a small still|Tip of the tool minus its length gives the hand. Check the contact frame at full size|
+|Two round chest plates looked wrong on armour|Copied without looking at the whole figure|Look at every costume once as a silhouette|
+|Halberds ended in the air|Longer than the drawing card|Slide a long prop along its own axis before turning it far|
+|The lens overtook the drop|Camera eased, drop did not|Write one function for the path and use it for both|
+|The drop shrank for one frame as it split|Size switched with the split|Let size follow the gap|
+|A hand left the picture in the final voice|Camera and hand were retimed by different rules|Inside one shot, stretch everything by the same factor|
+|Clash and slam covered the ends of words|Effects placed on the action only|Transcribe the finished mix, move or lower the effect|
+|The son was hidden behind the pill maker|Two people on one line of sight|Split the shot|
+|A reviewed pass could not be recorded|The pack was edited before the seal|Seal first, then edit|

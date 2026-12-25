@@ -1,0 +1,71 @@
+{
+ "sets": {
+  "hall": [
+   "night",
+   "dawn"
+  ],
+  "cell": [
+   "night",
+   "dawn"
+  ]
+ },
+ "styles": [
+  "taster",
+  "emperor",
+  "prince",
+  "heir",
+  "guard",
+  "guard2",
+  "alch"
+ ],
+ "moods": [
+  "wary",
+  "stern",
+  "doubt",
+  "plain",
+  "smug",
+  "soft",
+  "kind",
+  "happy",
+  "oh",
+  "shock",
+  "chew",
+  "sleep",
+  "dead"
+ ],
+ "props": [
+  "none",
+  "sticks",
+  "leg",
+  "cup",
+  "bowl",
+  "halberd",
+  "pill",
+  "halberdL",
+  "clean",
+  "box"
+ ],
+ "state": [
+  "box",
+  "crack",
+  "stick",
+  "swing",
+  "dark",
+  "cutin",
+  "warp",
+  "pick",
+  "crown",
+  "door",
+  "dawn",
+  "bars",
+  "shake",
+  "gone",
+  "grab",
+  "pill",
+  "drop",
+  "trail",
+  "grains",
+  "coronet",
+  "aura"
+ ]
+}

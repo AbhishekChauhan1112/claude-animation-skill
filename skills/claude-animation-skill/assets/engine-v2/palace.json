@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "title": "Palace",
+ "environment": "palace",
+ "frames": 2,
+ "cast": {
+  "taster": {
+   "style": "taster",
+   "coat": "#1fa08a",
+   "accent": "#ffffff"
+  }
+ },
+ "shots": []
+}
