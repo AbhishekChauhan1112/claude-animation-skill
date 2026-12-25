@@ -32,6 +32,7 @@ Take the first row that fits. Say which one you took.
 | Sea, islands, ship, floatplane, pier, harbour | `--environment island`, no new code |
 | Throne hall, feast, treasure box, prison cell | `--environment palace`, no new code |
 | A big city from above, rooftops, a skyscraper, street with trucks, office, workshop under a roof, newspaper | `--environment skyline`, no new code |
+| Washington in the 1970s: White House, Oval Office, presidential plane and helicopter, motel room, diner, stairwell, office, garage | `--environment watergate`, no new code |
 | One of these places with another prop or costume | New pack from it, see below. Add only the prop or costume |
 | Another place | New pack from the nearest one. Replace one set at a time |
 
@@ -63,6 +64,7 @@ Open the file, copy the function with its imports and change its numbers.
 | Riveted machine, wheels, lamps, doors | railway/Engine.tsx. Truck: skyline/Street.tsx |
 | Mirror floor, lacquer, gold, food | `Gloss` and `Table` in palace |
 | Sea, foam, palms, jungle | island/Sea.tsx and island/Island.tsx |
+| Banknotes, television, aircraft, car, burger, telephone, address book, handwriting | the table in assets/examples/the-tape/NOTES.md |
 | Print on paper, signs, banners | `blueprint` in skyline/Office.tsx, `Banner` in Places.tsx, `Paper` in Extras.tsx, `chartSheet` in island |
 
 ## 3. Plan each picture
@@ -70,7 +72,7 @@ Open the file, copy the function with its imports and change its numbers.
 Open these files with the Read tool, all of them, at full size. Not opening them was the largest mistake in the test.
 
 - assets/engine-v2/materials-before-after.jpg, what was refused and what was accepted
-- the picture of the nearest pack: materials.jpg, island.jpg, palace.jpg or skyline.jpg
+- the picture of the nearest pack: materials.jpg, island.jpg, palace.jpg, skyline.jpg or watergate.jpg
 - three files of assets/reference_frames
 
 Write scene.json with one shot per picture, then `look.py plan "$JOB"` and fill look/plan.json. For a real building, vehicle, animal or object, look it up when you can and write down:

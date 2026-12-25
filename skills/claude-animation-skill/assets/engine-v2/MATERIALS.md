@@ -128,6 +128,29 @@ The `skyline` pack is New York in 1929. Use it for cities, rooftops, skyscrapers
 - **Use one real scale.** A miniature city shows it at once.
 - **A roof tells the story through its props.** Banner with print, set table, camera on a tripod.
 
+## Money, screens, aircraft and famous rooms
+
+The `watergate` pack is Washington in the early 1970s. Use it for banknotes, a television, the president's plane and helicopter, the White House, the Oval Office, food, paper and ordinary offices.
+
+![Approved objects of the watergate pack](watergate.jpg)
+
+| Object | Use | What sells it |
+|---|---|---|
+| Banknotes | `note`, `Bill` | Engraved border, seals, serial numbers that run on, folds, fibres |
+| Television | `Television`, `news` | Bulged glass, moving highlight, scan lines, a real photograph with channel name and ticker |
+| Aircraft | `Jet`, `Helicopter` | Real outline and paint, window rows, lettering, wheels, stairs |
+| White House, Oval Office | `House`, `Oval`, `seal` | The few shapes everybody remembers, built with depth |
+| Food in the hand | `Burger`, `Crumbs` | Every layer modelled, bites that cut through all of them |
+| Paper that lives | `Page`, `logWriting` | A page that bends as it turns, writing that grows stroke by stroke |
+
+- **A screen needs a real programme.** A drawing on the glass was refused. A public-domain photograph with graphics around it was accepted.
+- **Printed money stays a prop.** Write FOR MOTION PICTURE USE ONLY on it and invent the face.
+- **Wind the faces of a hand-made hull outward.** Otherwise its light is wrong and the far windows show through. The top must be brighter than the belly.
+- **Keep a torch weak on frosted glass.** Normal power turned the pane white and hid the hand behind it.
+- **Give a changing shape its own key.** `Part` kept the old latch after a cut until its key changed with its share name.
+
+The [object samples](../examples/the-tape/NOTES.md) list every object with its picture, code and scene settings.
+
 ## A film in another setting
 
 The railway pack is a set of parts, not a template for trains only.
@@ -151,4 +174,4 @@ python "$M/scripts/hires.py" "$JOB" final --width 1440             # 2K, resumab
 
 Two GPU tabs were faster than six on a laptop, and six ran out of memory. Keep large working files off a memory-backed /tmp.
 
-The complete scenes, sound scripts and shot plans are in the worked examples: [the train](../examples/never-came-out/README.md), [the island](../examples/the-island/README.md), [the taster](../examples/the-taster/NOTES.md) and the look pictures of [the spire](../examples/the-spire/README.md).
+The complete scenes, sound scripts and shot plans are in the worked examples: [the train](../examples/never-came-out/README.md), [the island](../examples/the-island/README.md), [the taster](../examples/the-taster/NOTES.md) the look pictures of [the spire](../examples/the-spire/README.md) and the objects of [the tape](../examples/the-tape/NOTES.md).

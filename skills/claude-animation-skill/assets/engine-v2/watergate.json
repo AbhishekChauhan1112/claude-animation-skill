@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "title": "Watergate",
+ "environment": "watergate",
+ "frames": 2,
+ "cast": {
+  "frank": {
+   "style": "frank",
+   "coat": "#6f9ac8",
+   "accent": "#ffffff"
+  }
+ },
+ "shots": []
+}

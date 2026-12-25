@@ -37,6 +37,10 @@ def init(seconds,environment='harbor'):
     Path('public').mkdir()
     shutil.copy(FILM/'public/Lato-Black.ttf','public')
     shutil.copy(FILM/'Lato-license.txt','.')
+    # Files a pack needs in every job, such as a photograph
+    own=engine.ROOT/environment/'public'
+    if own.is_dir():
+        shutil.copytree(own,'public',dirs_exist_ok=True)
     Path('script.txt').touch()
     save('cuts.json',[0])
     print(n,'frames. Write script.txt, cuts.json and scene.json. Run compile before rendering.')

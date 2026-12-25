@@ -1,4 +1,4 @@
-# Animation engine V2.7
+# Animation engine V2.8
 
 Read the [materials guide](assets/engine-v2/MATERIALS.md) first. It sets the look for new films and explains how to build a pack for another setting.
 
@@ -79,6 +79,16 @@ Skyline sets: air (the towers from outside), ledge (beside the eagles), terrace 
 - office: tear is the frame the drawing gives way, both men hold it. dome: stack lists the landing frame of up to five needle sections. paper: land is the frame the page falls, its photograph is public/print.jpg of the job.
 - Effects: birds [frame, how many], spark [frame, x, y, z], pop [frame, x, y, z] a flash, party [[frame, x, y], ...] fireworks on the far roof, airship [x, y, z, size, speed along x, speed along z], rule draws the measuring line, scope the binocular view, white a flash over the whole picture.
 - probes.mjs also checks that the needle fits its opening.
+
+Watergate sets: garage (a level with the taped door), lobby, motel, avenue, office, table (papers and small things in close view), diner, stairs and house at night, lawn and field by day, oval in day and night. Appearances: frank, hip1, hip2, hip3, watch, nixon, staff and spy1 to spy5. Props: torch, handset, burger, glasses, radio, strip, strips, badge. init also copies the pack's photograph to public/anchor.jpg of the job. Its state keys take a number, [first frame, from, last frame, to] or a track [[frame, value], ...]:
+
+- garage: open is the door angle in radians. tape {mode side or up, peel 0 to 1, hand [who, 0 or 1], drift, at, off, loose}. beam {id, hand, o, to} is a torch in a hand, spot [[frame, x, y, z, power], ...] its light on the door. glove brings in a gloved hand, toss throws a strip, level names another floor, second is the frame the second strip goes up. flick [[frame, power], ...] makes the lamps flicker, also in the motel.
+- office: dark is how strongly the ceiling lights burn, from just above 0 to 1. frost clouds the glass, palm presses a hand against it, lampPower is the strength of the torches, dim darkens the figures, peek lifts a ceiling tile. lamps [[who or a point, [[frame, x, y, z], ...]], ...] aims torches in office and stairs. shade darkens people by name.
+- table and lobby: show holds bills with deal and marks (five frames each), book with flip [from, to], turn, finger [[frame, x, y, z], ...] and spot [[frame, x, z, power], ...], bug, log with write, and off for the lifted telephone.
+- diner: burger {id, bites, turn, up, size} sits between both hands of that figure. lit is the frame the window across the street lights up, or 1 in motel and avenue. car {x, z, ry, lit} drives in motel and avenue.
+- stairs: first is the lowest floor number. lobby: time is the clock in minutes. lawn: rotor is the turn per frame. field: fly [[frame, x, y, z, pitch], ...] lifts the plane and shuts its door. stage [x, y, z, half size] is the area with sharp shadows.
+- reach {who: [hand, [[frame, x, y, z], ...]]} puts a hand on a point of the room. held {who: frame} takes a prop out at that frame, a minus sign puts it away. extras adds people beyond the four of staging. run {who: {path, period, side, fast}} is a run without planted feet, seed moves the clouds, shake [frame, size] is a short blow, tint colours the figures.
+- probes.mjs also keeps people out of the wall, the swinging door and the partition, and fingers on the tape.
 
 ## Checks and extensions
 

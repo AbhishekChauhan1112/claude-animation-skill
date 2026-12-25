@@ -1,0 +1,18 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=Photo of Douglas Edwards on "Douglas Edwards With the News".  This was the first CBS network evening news television program, beginning in 1950.
+|Source=[http://www.ebay.com/itm/1952-Douglas-Edwards-Radio-Announcer-Stage-Set-Press-Photo-/390597216752?pt=Art_Photo_Images&hash=item5af16889f0 eBay]
+[http://argenta.anydns.com/ImageShare/MIAMI/EMIA-1090/4_3_732_10-10262012-10002721A.jpg front]
+[http://argenta.anydns.com/ImageShare/MIAMI/EMIA-1090/4_3_732_10-10262012-10002721B.jpg back]
+|Date=1952-11-18
+|Author=CBS Television
+|Permission=Pre-1978, no mark
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-Pre1978}}
+
+[[Category:Douglas Edwards]]
+[[Category:CBS News]]
+[[Category:CBS publicity photos]]

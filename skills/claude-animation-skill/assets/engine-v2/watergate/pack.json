@@ -1,0 +1,117 @@
+{
+ "sets": {
+  "garage": [
+   "night"
+  ],
+  "lobby": [
+   "night"
+  ],
+  "motel": [
+   "night"
+  ],
+  "avenue": [
+   "night"
+  ],
+  "office": [
+   "night"
+  ],
+  "table": [
+   "night"
+  ],
+  "lawn": [
+   "day"
+  ],
+  "house": [
+   "night"
+  ],
+  "oval": [
+   "day",
+   "night"
+  ],
+  "field": [
+   "day"
+  ],
+  "diner": [
+   "night"
+  ],
+  "stairs": [
+   "night"
+  ]
+ },
+ "styles": [
+  "frank",
+  "hip1",
+  "hip2",
+  "hip3",
+  "watch",
+  "nixon",
+  "staff",
+  "spy1",
+  "spy2",
+  "spy3",
+  "spy4",
+  "spy5"
+ ],
+ "moods": [
+  "wary",
+  "stern",
+  "doubt",
+  "plain",
+  "smug",
+  "kind",
+  "happy",
+  "oh",
+  "shock",
+  "sly",
+  "squint",
+  "tired",
+  "wave"
+ ],
+ "props": [
+  "none",
+  "torch",
+  "handset",
+  "burger",
+  "glasses",
+  "radio",
+  "strip",
+  "badge",
+  "strips"
+ ],
+ "state": [
+  "stage",
+  "seed",
+  "shake",
+  "warp",
+  "run",
+  "extras",
+  "reach",
+  "held",
+  "tint",
+  "open",
+  "tape",
+  "flick",
+  "lit",
+  "car",
+  "show",
+  "dark",
+  "beam",
+  "rotor",
+  "peek",
+  "time",
+  "shade",
+  "spot",
+  "glove",
+  "toss",
+  "burger",
+  "first",
+  "lamps",
+  "level",
+  "frost",
+  "palm",
+  "lampPower",
+  "fly",
+  "second",
+  "dim"
+ ]
+}

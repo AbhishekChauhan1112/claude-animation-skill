@@ -113,6 +113,44 @@ def skyline_state(shot, q, check, vector):
     check('party' not in q or isinstance(q['party'],list) and all(vector(v,3) for v in q['party']), 'invalid fireworks')
 
 
+def watergate_state(shot, q, check, vector):
+    """The door and its tape, torches, papers on the table, burger, office lights and flying machines of the watergate pack."""
+    def track(k,n):
+        return isinstance(k,list) and len(k)>0 and all(vector(v,n) for v in k) and all(a[0]<b[0] for a,b in zip(k,k[1:]))
+    def amount(v):
+        return number(v) or vector(v,4) and v[0]<v[2] or track(v,2)
+    def frames(v,most):
+        return isinstance(v,list) and 0<len(v)<=most and all(number(x) for x in v) and v==sorted(v)
+    def only(v,names):
+        return isinstance(v,dict) and set(v)<=set(names.split())
+    homes=dict(garage={'open','beam','spot','glove','toss','level','second'},office={'dark','frost','palm','dim','lampPower','peek'},diner={'burger'},stairs={'first'},field={'fly'},lawn={'rotor'},lobby={'time'})
+    for home,names in homes.items():
+        check(shot['set']==home or not names&set(q), f'{", ".join(sorted(names))} belong to the {home}')
+    for name in ('open','dark','frost','dim','lampPower','rotor','time'):
+        check(name not in q or amount(q[name]), 'invalid '+name)
+    for name in ('seed','lit','second','peek','first'):
+        check(name not in q or number(q[name]), 'invalid '+name)
+    for name,n in (('stage',4),('shake',2),('toss',7)):
+        check(name not in q or vector(q[name],n), 'invalid '+name)
+    check('level' not in q or isinstance(q['level'],str) and 0<len(q['level'])<4, 'invalid floor name')
+    check('flick' not in q or track(q['flick'],2), 'invalid flicker')
+    check('spot' not in q or track(q['spot'],5), 'invalid light spot')
+    check('fly' not in q or track(q['fly'],5), 'invalid flight')
+    check('car' not in q or shot['set'] in ('motel','avenue') and only(q['car'],'x z ry lit') and amount(q['car'].get('x')), 'invalid car')
+    check('tape' not in q or shot['set'] in ('garage','lobby') and only(q['tape'],'mode peel drift at off loose hand') and q['tape'].get('mode','side') in ('side','up'), 'invalid tape')
+    check('burger' not in q or only(q['burger'],'id bites turn up size') and q['burger'].get('id') in shot['actors'] and amount(q['burger'].get('turn',0)) and ('bites' not in q['burger'] or frames(q['burger']['bites'],2)), 'invalid burger')
+    check('lamps' not in q or shot['set'] in ('stairs','office') and isinstance(q['lamps'],list) and all(isinstance(v,list) and len(v)==2 and (v[0] in shot['actors'] or shot['set']=='office' and vector(v[0],3)) and track(v[1],4) for v in q['lamps']), 'invalid torches')
+    show=q.get('show',{})
+    check(shot['set'] in ('table','lobby') or not show, 'papers lie on the table')
+    check(only(show,'off bills deal marks book flip turn finger spot bug log write'), 'unknown thing on the table')
+    for name in ('deal','marks'):
+        check(name not in show or 'bills' in show and frames(show[name],5) and len(show[name])==5, 'five notes need five frames')
+    check('flip' not in show or 'book' in show and vector(show['flip'],2) and show['flip'][0]<show['flip'][1], 'invalid page')
+    check('finger' not in show or track(show['finger'],4), 'invalid finger')
+    check('spot' not in show or track(show['spot'],4), 'invalid light on the page')
+    check('write' not in show or 'log' in show and track(show['write'],2) and all(0<=v[1]<=1 for v in show['write']), 'invalid writing')
+
+
 def validate_pack(shot, end, cast, rules):
     """Keyframed staging for a self-contained pack. pack.json lists its sets, appearances, moods, props and state keys."""
     start=shot['start']
@@ -158,6 +196,8 @@ def validate_pack(shot, end, cast, rules):
         palace_state(shot,q,check,vector)
     if rules['name']=='skyline':
         skyline_state(shot,q,check,vector)
+    if rules['name']=='watergate':
+        watergate_state(shot,q,check,vector)
 
 
 def validate(doc, frames, cuts):

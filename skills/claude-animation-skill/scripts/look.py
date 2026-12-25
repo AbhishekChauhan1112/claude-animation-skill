@@ -10,8 +10,8 @@ from pathlib import Path
 import engine
 
 HERE=Path(__file__).resolve().parents[1];V2=HERE/'assets/engine-v2'
-BOARDS={'railway':'materials.jpg','island':'island.jpg','palace':'palace.jpg','skyline':'skyline.jpg'}
-PANELS={'materials.jpg':(6,2),'island.jpg':(6,2),'palace.jpg':(7,2),'skyline.jpg':(5,1)}
+BOARDS={'railway':'materials.jpg','island':'island.jpg','palace':'palace.jpg','skyline':'skyline.jpg','watergate':'watergate.jpg'}
+PANELS={'materials.jpg':(6,2),'island.jpg':(6,2),'palace.jpg':(7,2),'skyline.jpg':(5,1),'watergate.jpg':(7,2)}
 # Lower half of the picture, 160 frames of four accepted films: about one in five is below these
 DETAIL,FILLED=5.1,.38
 ASK=dict(
