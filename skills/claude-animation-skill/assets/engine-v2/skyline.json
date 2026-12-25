@@ -1,0 +1,14 @@
+{
+ "version": 2,
+ "title": "Skyline",
+ "environment": "skyline",
+ "frames": 2,
+ "cast": {
+  "will": {
+   "style": "will",
+   "coat": "#b9682e",
+   "accent": "#ffffff"
+  }
+ },
+ "shots": []
+}

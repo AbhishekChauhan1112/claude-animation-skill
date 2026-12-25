@@ -110,6 +110,24 @@ The `palace` pack is an imperial Chinese throne hall with a feast, and a prison 
 - **Light a night cell more than feels right.** The first one was darker than nine in ten reference frames.
 - **One small sign places a scene.** The owner asked for chopsticks holding food and thin moustaches hanging from the corners of the soldiers' lips. Look for such signs before showing a look. Never stand chopsticks upright in rice, it is a funeral sign.
 
+## A city, a landmark and steel
+
+The `skyline` pack is New York in 1929. Use it for cities, rooftops, skyscrapers and riveted steel.
+
+![Approved pictures of the skyline pack](skyline.jpg)
+
+| Material | Use | What sells it |
+|---|---|---|
+| City | `City` | A real street grid with stepped towers, cornices, roofs, tanks, traffic and steam, merged into a few meshes |
+| Fronts | `front`, `wallMat` | Whole windows only, sills, sash bars, blinds, some lit at night |
+| Stainless steel | `metal('nirosta')` | Soft reflections, seams, rivets, rolled edges |
+| Landmark | `Crown` | The real proportion and count of arches and windows |
+| Sculpture | `loft` and laid feathers | Rings along a path, then hundreds of separate plates |
+
+- **People know a landmark by its proportion.** Write down width and height before building.
+- **Use one real scale.** A miniature city shows it at once.
+- **A roof tells the story through its props.** Banner with print, set table, camera on a tripod.
+
 ## A film in another setting
 
 The railway pack is a set of parts, not a template for trains only.
@@ -133,4 +151,4 @@ python "$M/scripts/hires.py" "$JOB" final --width 1440             # 2K, resumab
 
 Two GPU tabs were faster than six on a laptop, and six ran out of memory. Keep large working files off a memory-backed /tmp.
 
-The complete scenes, sound scripts and shot plans are in the worked examples: [the train](../examples/never-came-out/README.md), [the island](../examples/the-island/README.md) and [the taster](../examples/the-taster/NOTES.md).
+The complete scenes, sound scripts and shot plans are in the worked examples: [the train](../examples/never-came-out/README.md), [the island](../examples/the-island/README.md), [the taster](../examples/the-taster/NOTES.md) and the look pictures of [the spire](../examples/the-spire/README.md).

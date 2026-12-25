@@ -1,0 +1,103 @@
+{
+ "sets": {
+  "air": [
+   "day",
+   "dawn",
+   "night"
+  ],
+  "ledge": [
+   "day",
+   "dawn",
+   "night"
+  ],
+  "terrace": [
+   "day",
+   "dawn",
+   "night"
+  ],
+  "dome": [
+   "day",
+   "night"
+  ],
+  "race": [
+   "day",
+   "dawn"
+  ],
+  "office": [
+   "day",
+   "dawn"
+  ],
+  "street": [
+   "day",
+   "dawn",
+   "night"
+  ],
+  "paper": [
+   "day"
+  ]
+ },
+ "styles": [
+  "will",
+  "craig",
+  "photo",
+  "worker",
+  "worker2",
+  "lady",
+  "driver"
+ ],
+ "moods": [
+  "wary",
+  "stern",
+  "doubt",
+  "plain",
+  "smug",
+  "soft",
+  "kind",
+  "happy",
+  "oh",
+  "shock",
+  "sly"
+ ],
+ "props": [
+  "none",
+  "coupe",
+  "plan",
+  "flash",
+  "wrench",
+  "glasses",
+  "hanky",
+  "phone"
+ ],
+ "state": [
+  "rise",
+  "open",
+  "stage",
+  "seed",
+  "banner",
+  "nobanner",
+  "table",
+  "camera",
+  "shake",
+  "cutin",
+  "warp",
+  "lid",
+  "grow",
+  "crane",
+  "tear",
+  "party",
+  "hide",
+  "airship",
+  "rule",
+  "pop",
+  "truck",
+  "truck2",
+  "birds",
+  "spark",
+  "cork",
+  "scope",
+  "white",
+  "pole",
+  "stack",
+  "land"
+ ]
+}

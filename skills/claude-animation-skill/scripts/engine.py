@@ -90,6 +90,29 @@ def palace_state(shot, q, check, vector):
     check('grab' not in q or isinstance(q['grab'],dict) and path(q['grab'].get('keys'),4) and number(q['grab'].get('take')), 'invalid hand')
 
 
+def skyline_state(shot, q, check, vector):
+    """The needle, the lid, the race, the trucks and the things on the roof of the skyline pack."""
+    def track(k):
+        return isinstance(k,list) and len(k)>0 and all(vector(v,2) for v in k) and all(a[0]<b[0] for a,b in zip(k,k[1:]))
+    homes=dict(terrace={'banner','nobanner','table','camera','cork','pole'},race={'grow'},office={'tear'},street={'truck','truck2'},dome={'stack'},paper={'land'})
+    for home,names in homes.items():
+        check(shot['set']==home or not names&set(q), f'{", ".join(sorted(names))} belong to the {home}')
+    check('rise' not in q or number(q['rise']) or track(q['rise']), 'invalid needle')
+    for name in ('open','pole'):
+        check(name not in q or number(q[name]) or vector(q[name],4) and q[name][0]<q[name][2], 'invalid '+name)
+    for name,n in (('stage',4),('banner',3),('table',3),('camera',4),('shake',2),('lid',2),('airship',6),('birds',2),('spark',4)):
+        check(name not in q or vector(q[name],n), 'invalid '+name)
+    for name in ('crane','truck','truck2'):
+        check(name not in q or track(q[name]), 'invalid '+name)
+    for name in ('seed','tear','rule','white','land'):
+        check(name not in q or number(q[name]), 'invalid '+name)
+    check('pop' not in q or vector(q['pop'],4) or vector(q['pop'],5), 'invalid flash')
+    check('cork' not in q or isinstance(q['cork'],list) and len(q['cork'])==3 and number(q['cork'][0]) and all(vector(v,3) for v in q['cork'][1:]), 'invalid cork')
+    check('stack' not in q or isinstance(q['stack'],list) and len(q['stack'])<=5 and all(number(v) for v in q['stack']), 'five sections at most')
+    check('grow' not in q or isinstance(q['grow'],dict) and set(q['grow'])<={'will','craig'} and all(track(v) for v in q['grow'].values()), 'invalid floors')
+    check('party' not in q or isinstance(q['party'],list) and all(vector(v,3) for v in q['party']), 'invalid fireworks')
+
+
 def validate_pack(shot, end, cast, rules):
     """Keyframed staging for a self-contained pack. pack.json lists its sets, appearances, moods, props and state keys."""
     start=shot['start']
@@ -133,6 +156,8 @@ def validate_pack(shot, end, cast, rules):
         island_state(shot,q,check,vector)
     if rules['name']=='palace':
         palace_state(shot,q,check,vector)
+    if rules['name']=='skyline':
+        skyline_state(shot,q,check,vector)
 
 
 def validate(doc, frames, cuts):

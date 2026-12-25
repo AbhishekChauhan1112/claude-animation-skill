@@ -1,4 +1,4 @@
-# Animation engine V2.6
+# Animation engine V2.7
 
 Read the [materials guide](assets/engine-v2/MATERIALS.md) first. It sets the look for new films and explains how to build a pack for another setting.
 
@@ -41,6 +41,7 @@ A folder with a pack.json is a pack. It brings its own components, motion and pr
 
 Shots in a pack use keyframed staging instead of named actions. Read `assets/examples/never-came-out/tools/scene.py` for the helpers.
 
+- `python scripts/look.py` plans and checks still pictures against accepted films, see [the Sonnet helper](SONNET.md).
 - `python scripts/probe.py JOB` lists every staging fault of a scene in one run. compile stops at the first.
 - An actor has a path from, to, a travel window, a step length gait in frames, a size k and keys. Each key gives a frame, a duration d and any of h0, h1 (hands, offsets from the hip), e (elbows), tilt, head, look, down, up, osc, prop, lean, lit and mood. Feet plant and never slide.
 - The camera has two endpoints, a move window, two fields of view, two focus points and an aperture. caption is the text height in pixels.
@@ -68,6 +69,16 @@ Palace sets: hall and cell, each in night and dawn. Appearances: taster, emperor
 - crown [leaves, lands] throws the crown onto the roast duck, coronet [first, last] lowers it onto the heir. aura adds gold smoke at a point, swing moves the lamps.
 - bars closes the cell, door [first, last] swings it shut, dawn [first, last] turns moon into morning. shake [frame, size] is a blow that dies within seven frames.
 - probes.mjs also keeps people and the camera out of the table.
+
+Skyline sets: air (the towers from outside), ledge (beside the eagles), terrace (the rival's roof), street, race (two towers growing), office, dome (inside the crown) and paper (a front page). air, ledge, terrace and street have day, dawn and night, race and office day and dawn, dome day and night, paper day. Appearances: will, craig, photo, worker, worker2, lady and driver. Extra mood: sly. Props: coupe, plan, flash, wrench, glasses, hanky, phone. One unit is 3.85 feet, the ledge is height 0 and the street -190. Its state keys:
+
+- rise is how far the needle stands above the lid, a number up to 31.5 or a track [[frame, height], ...]. open is the lid, 0 to 1 or [first frame, from, last frame, to]. lid [first frame, frame of the clang] drops it shut.
+- stage [x, y, z, half size] is the area with sharp shadows. Put it round the action in every shot. seed moves the clouds, hide leaves out both towers, shake [frame, size] is a short blow.
+- terrace: banner, table [x, y, z], camera [x, y, z, turn], nobanner, pole [first frame, from, last frame, to], cork [frame, from, to].
+- street: truck and truck2 are tracks [[frame, x], ...]. race: grow {will, craig} lists [frame, floors], a figure rides up with his tower. crane [[frame, height], ...] lifts the camera in any set.
+- office: tear is the frame the drawing gives way, both men hold it. dome: stack lists the landing frame of up to five needle sections. paper: land is the frame the page falls, its photograph is public/print.jpg of the job.
+- Effects: birds [frame, how many], spark [frame, x, y, z], pop [frame, x, y, z] a flash, party [[frame, x, y], ...] fireworks on the far roof, airship [x, y, z, size, speed along x, speed along z], rule draws the measuring line, scope the binocular view, white a flash over the whole picture.
+- probes.mjs also checks that the needle fits its opening.
 
 ## Checks and extensions
 
